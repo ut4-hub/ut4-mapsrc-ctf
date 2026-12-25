@@ -1,0 +1,13 @@
+{
+ "file": "DM-CastleStrike.mapsrc-bundle.tar.gz",
+ "files": 31,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f4d7ba1d93b6848e3e5af154145c58103dbd578276991390fb22cf566fc51839",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm-castlestrike-v1"
+ },
+ "sha256": "8a7a74b5efc6729e7822280fe70d8c0a2e4e3304241ee13a97692e96dcbce6bb",
+ "size": 6651080
+}
