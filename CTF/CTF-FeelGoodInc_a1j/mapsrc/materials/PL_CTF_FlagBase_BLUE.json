@@ -1,0 +1,45 @@
+{
+  "name": "PL_CTF_FlagBase_BLUE",
+  "target": "/Game/MegaUnreal/Mutators/Flags/Textures/PL_CTF_FlagBase_BLUE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "PL_CTF_FlagBase_BLUE",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CTF_FlagBase'",
+        "ObjectPath": "/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagBase"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EmissivePower",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "0089F65A-4A9EDE45-DC8F94A6-18EF56E0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.2,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "007CFF"
+          },
+          "ExpressionGUID": "C0A5BF94-42616006-B400CCA6-51D6DA0C"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

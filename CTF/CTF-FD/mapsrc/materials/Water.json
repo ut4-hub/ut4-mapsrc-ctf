@@ -1,0 +1,57 @@
+{
+  "name": "Water",
+  "target": "/Game/FantasyDungeon/Materials/Sewerage/Water",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Water",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Water'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Water.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "3AD93458-47670D34-91FE9485-9183BFCA"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": -0.982569,
+          "ExpressionGUID": "3539BB63-4BAF80AB-50224C86-A981E3F4"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": 0.006,
+          "ExpressionGUID": "C5D22B0D-4F5E24B2-F4091B84-B3FC2745"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "915D92E8-49FDF420-65505C86-E91D98AE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.050179,
+            "G": 0.065,
+            "B": 0.0377,
+            "A": 0.0,
+            "Hex": "3F4836"
+          },
+          "ExpressionGUID": "CE0F869D-416BC815-3F73AABC-F1AFC531"
+        }
+      ]
+    }
+  }
+}

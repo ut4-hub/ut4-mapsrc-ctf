@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Fragtion.mapsrc-bundle.tar.gz",
+ "files": 234,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:6ae27f8144016cb7b031d0fdd9c06f5afdb40108c501373add786fbad7bc69cc",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-fragtion-v1"
+ },
+ "sha256": "3b33f0825a96f97ba0a88577ba190ba5a719fb381cfe89972a3de3a2ac05df0b",
+ "size": 69101505
+}

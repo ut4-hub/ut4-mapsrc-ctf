@@ -1,0 +1,49 @@
+{
+  "name": "M_Buttercup_Patch_01_Inst_NoWPO",
+  "target": "/Game/KiteDemo/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01_Inst_NoWPO",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Buttercup_Patch_01_Inst_NoWPO",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Buttercup_Patch_01'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "606CFC39-41B7CB65-79C507B7-3B8BA4AB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseWPO",
+        "value": false,
+        "overridden": true,
+        "guid": "2F668F8641E392778A7738BD2757FE36"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-FestiveWorlds-wip.mapsrc-bundle.tar.gz",
+ "files": 280,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f1c5c7e5c36909698e5c81e5b2fba0dcc16af6ba1a90b3bd3705eced6aac5269",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-festiveworlds-wip-v1"
+ },
+ "sha256": "e166cbab70392fbf8c27fc074083be5613f75aeb32b50d72a4ffa71080d4ecf1",
+ "size": 83358589
+}

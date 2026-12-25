@@ -1,0 +1,42 @@
+{
+  "name": "boards",
+  "target": "/Game/Cynosure/Meshes/boards",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cynosure/Meshes/wood_panelsOldGnarly_2k_alb.wood_panelsOldGnarly_2k_alb"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "boards",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'boards:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Meshes/boards.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "052E89B2-49F43A57-FE4332A6-D1698426"
+    }
+  }
+}

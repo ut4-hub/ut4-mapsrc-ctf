@@ -1,0 +1,281 @@
+{
+  "name": "M_BaseHolo",
+  "target": "/Game/HoloVfx2/Materials/M_BaseHolo",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/HoloVfx2/Textures/T_Handpod_04.T_Handpod_04",
+    "/Game/HoloVfx2/Textures/T_techNoiseTest.T_techNoiseTest"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BaseHolo",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1520,
+      "EditorY": 592,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseHolo:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BaseHolo:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BaseHolo:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BaseHolo:MaterialExpressionMaterialFunctionCall_35'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseHolo:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BaseHolo:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseHolo:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseHolo:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseHolo:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseHolo:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseHolo:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BaseHolo:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BaseHolo:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseHolo:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseHolo:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseHolo:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_BaseHolo:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_BaseHolo:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_BaseHolo:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_BaseHolo:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseHolo:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseHolo:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseHolo:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseHolo:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24C19923-473B0BD2-F08EE8B1-CF96289E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Glitch'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/MFs/MF_Glitch.6"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "0731DC4C-4BB22DAC-90EA4C96-46B128E9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CPanner'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/MFs/MF_CPanner.1"
+          }
+        },
+        {
+          "StateId": "24C19923-473B0BD2-F08EE8B1-CF96289E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Glitch'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/MFs/MF_Glitch.6"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "0731DC4C-4BB22DAC-90EA4C96-46B128E9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CPanner'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/MFs/MF_CPanner.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "85D8F8F4-4F37E00E-85215180-1A7B01BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CollapsePack_AppVC'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/MFs/MF_CollapsePack_AppVC.0"
+          }
+        },
+        {
+          "StateId": "85D8F8F4-4F37E00E-85215180-1A7B01BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CollapsePack_AppVC'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/MFs/MF_CollapsePack_AppVC.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8B540217-46A6ACF2-6993DB8C-E4739FD6"
+    }
+  }
+}

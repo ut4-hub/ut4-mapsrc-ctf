@@ -1,0 +1,76 @@
+{
+  "name": "SpiderWeb2",
+  "target": "/Game/FantasyDungeon/Materials/SpiderWeb/SpiderWeb2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/SpiderWeb/SpiderWeb_D.SpiderWeb_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "SpiderWeb2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'SpiderWeb'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "4EC7FC5B-4C16EFCF-22E725B9-B8336403"
+        },
+        {
+          "ParameterName": "wind intensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "0AEBA5A5-4B87AA1C-4A989D98-30082AA1"
+        },
+        {
+          "ParameterName": "wind speed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "CF884D24-460A1E10-AD8373BB-FB1A3C06"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SpiderWeb_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/SpiderWeb/SpiderWeb_D.0"
+          },
+          "ExpressionGUID": "009AAF46-499F8E31-C0E5399E-DDD0906C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffuseColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "73842E25-42F16A6C-3CA8F586-634E4FBC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Switch diff chanel",
+        "value": true,
+        "overridden": true,
+        "guid": "68F39F9A4DE9E5C0F315699F3B3A7560"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "M_HoloLightFunction",
+  "target": "/Game/SuperGrid/Tutorial/Utility/Materials/M_HoloLightFunction",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SuperGrid/Source/Textures/T_DotGrid_M.T_DotGrid_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HoloLightFunction",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HoloLightFunction:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_HoloLightFunction.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HoloLightFunction:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_HoloLightFunction.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HoloLightFunction:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_HoloLightFunction.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "36CA476F-472E8A6B-BA46869E-E89F2A32"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "AlleriaTerrain_ground_snow01AL_groundsheet",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/AlleriaTerrain_ground_snow01AL_groundsheet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/AlleriaTerrain_ground_snow01AL.AlleriaTerrain_ground_snow01AL"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AlleriaTerrain_ground_snow01AL_groundsheet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaTerrain_ground_snow01AL_groundsheet:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/AlleriaTerrain_ground_snow01AL_groundsheet.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C5E070C2-45C1BD20-957E02B0-DBEC3D62"
+    }
+  }
+}

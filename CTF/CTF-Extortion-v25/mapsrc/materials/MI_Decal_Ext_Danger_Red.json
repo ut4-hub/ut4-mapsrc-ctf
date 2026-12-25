@@ -1,0 +1,57 @@
+{
+  "name": "MI_Decal_Ext_Danger_Red",
+  "target": "/Game/EigeneDateien/Materials/Decals/Decals_Instances/MI_Decal_Ext_Danger_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Danger.T_Decal_Danger"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_Ext_Danger_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_ROTATE_MIRROR_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Decals/M_Decal_ROTATE_MIRROR_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Danger'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Danger"
+          },
+          "ExpressionGUID": "DB5AC695-4B519061-15074CA0-1B2ADBF8"
+        },
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Danger'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Danger"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.2,
+            "B": 0.2,
+            "A": 1.0,
+            "Hex": "FF7C7C"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

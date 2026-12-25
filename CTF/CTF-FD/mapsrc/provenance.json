@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "supsun",
+ "counts": {
+  "actors": 3626,
+  "bundle_files": 851,
+  "exports": 7626,
+  "external_packages": 20,
+  "materials": 62
+ },
+ "exported_utc": "2026-12-25T05:23:14Z",
+ "map": "CTF-FD",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "5b72acf86bda82ab6589c8d2615a2e81",
+  "name": "CTF-FD-WindowsNoEditor.pak",
+  "sha256": "adb7aa6f38223dc0db47898985c97904083766ef0b20d891df2cc522d96a92c7"
+ },
+ "source_url": "https://utcustomcontent.com/version/2298/file",
+ "title": "CTF-FantasyDungeon",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

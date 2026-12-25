@@ -1,0 +1,83 @@
+{
+  "name": "PL_CTF_BlueFlag",
+  "target": "/Game/MegaUnreal/Mutators/Flags/Textures/PL_CTF_BlueFlag",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MegaUnreal/Mutators/Flags/Textures/MULogo2.MULogo2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "PL_CTF_BlueFlag",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CTF_Flag_2'",
+        "ObjectPath": "UnrealTournament/Content/MegaUnreal/Mutators/Flags/Textures/M_CTF_Flag_2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Fade Distance",
+          "ParameterValue": 6000.0,
+          "ExpressionGUID": "C7444F20-4C69A3DC-138E93BF-CB0F4337"
+        },
+        {
+          "ParameterName": "Icon Multiply",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "AA2EE3C7-4874AD7A-98D39F93-A0078F6D"
+        },
+        {
+          "ParameterName": "Tiling X",
+          "ParameterValue": 1.870134,
+          "ExpressionGUID": "438B08FE-45C453DC-CBD34491-6AF9764A"
+        },
+        {
+          "ParameterName": "Tiling y",
+          "ParameterValue": 1.621698,
+          "ExpressionGUID": "055F5183-4D678007-274DE293-FBE71BF8"
+        },
+        {
+          "ParameterName": "XOffset",
+          "ParameterValue": -0.33,
+          "ExpressionGUID": "B2039906-43ECD537-8B97C5AC-2206F70F"
+        },
+        {
+          "ParameterName": "YOffset",
+          "ParameterValue": -0.073098,
+          "ExpressionGUID": "3DBF560E-4617F691-66D71AB9-80D22636"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "TeamSymbol",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MULogo2'",
+            "ObjectPath": "UnrealTournament/Content/MegaUnreal/Mutators/Flags/Textures/MULogo2.0"
+          },
+          "ExpressionGUID": "F9F298AC-4156BB4A-BBEB34A4-04AA7EA5"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FlagColor",
+          "ParameterValue": {
+            "R": 0.21,
+            "G": 0.568,
+            "B": 2.0,
+            "A": 1.0,
+            "Hex": "7EC7FF"
+          },
+          "ExpressionGUID": "A68B8A68-4AA7FE44-9CF487B9-7373FCFF"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Masked"
+      }
+    }
+  }
+}

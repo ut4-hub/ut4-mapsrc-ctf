@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Entropic-v04.mapsrc-bundle.tar.gz",
+ "files": 108,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:30289a5a01587b199140bdc64bb03828ec06e2b5a40048aee1383af90cb7000d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-entropic-v04-v1"
+ },
+ "sha256": "1d9e8e5c79ad1e718c017a6aed104c20aef25c545bc52a0a9634976edcdb1de5",
+ "size": 53534346
+}

@@ -1,0 +1,86 @@
+{
+  "name": "underWater",
+  "target": "/Game/RealityWater/Material/underWater",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RealityWater/Texture/noise01_N.noise01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "underWater",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_41",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_PostProcess",
+      "bGenerateSphericalParticleNormals": true,
+      "bUseEmissiveForDynamicAreaLighting": true,
+      "EditorX": 1424,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'underWater:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RealityWater/Material/underWater.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'underWater:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RealityWater/Material/underWater.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'underWater:MaterialExpressionVectorParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/RealityWater/Material/underWater.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'underWater:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/RealityWater/Material/underWater.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'underWater:MaterialExpressionVectorParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/RealityWater/Material/underWater.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'underWater:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RealityWater/Material/underWater.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7AF9A8C9-46A47F91-78E77485-1A7ED54D"
+    }
+  }
+}

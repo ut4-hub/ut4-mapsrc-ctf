@@ -1,0 +1,42 @@
+{
+  "name": "bricks",
+  "target": "/Game/Cynosure/Meshes/bricks",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cynosure/Meshes/UE4Brick_ScorchedBrick2_Base_Color.UE4Brick_ScorchedBrick2_Base_Color"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bricks",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bricks:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Meshes/bricks.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2CF63DBB-453E415A-B19B5098-D5D419F6"
+    }
+  }
+}

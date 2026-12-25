@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Narayana",
+ "counts": {
+  "actors": 106,
+  "bundle_files": 409,
+  "exports": 4750,
+  "external_packages": 31,
+  "materials": 30
+ },
+ "exported_utc": "2026-12-25T05:23:36Z",
+ "map": "CTF-FeelGoodInc_a1j",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d57339487732f42abba4f18d1a912448",
+  "name": "CTF-FeelGoodInc_a1j-WindowsNoEditor.pak",
+  "sha256": "46e8ca12c8a68d53bd0f579a80820315d2cd0570fc877682bd31db58c078b3e5"
+ },
+ "source_url": "https://utcustomcontent.com/version/4195/file",
+ "title": "Feel Good Inc",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

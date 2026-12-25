@@ -1,0 +1,131 @@
+{
+  "name": "MI_LowerVista_Extortion",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Meshes/Background/lowerVista/MI_LowerVista_Extortion",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_LowerVista_Extortion",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LowerVista'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Meshes/Background/lowerVista/M_LowerVista"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ErosionCon",
+          "ParameterValue": 9.561656,
+          "ExpressionGUID": "D323CF4F-474FB3C5-EAB17E99-C6F4B4A1"
+        },
+        {
+          "ParameterName": "ErosionTr",
+          "ParameterValue": 0.639408,
+          "ExpressionGUID": "664EEC59-494A31EE-FA8A7782-A1FB53AC"
+        },
+        {
+          "ParameterName": "ErossionR",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FB30BA76-4F972EDF-FB889E9E-D3794546"
+        },
+        {
+          "ParameterName": "MossCon",
+          "ParameterValue": -1.291025,
+          "ExpressionGUID": "90DAC6A5-4F6E63FC-1D998090-F7F77266"
+        },
+        {
+          "ParameterName": "MossR",
+          "ParameterValue": 0.862385,
+          "ExpressionGUID": "2D4C2016-40744C25-B28A4986-E62E8B0A"
+        },
+        {
+          "ParameterName": "MossTrans",
+          "ParameterValue": 0.566557,
+          "ExpressionGUID": "87314133-49FDFFC7-A7A659AF-BD7F17E1"
+        },
+        {
+          "ParameterName": "RocksR",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CF40C079-4EE9FC53-A45AB092-CBE3BDD3"
+        },
+        {
+          "ParameterName": "s",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "73B79554-40D897BA-49A31691-5C836CCD"
+        },
+        {
+          "ParameterName": "UV2",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "7D29D099-41BAD54B-BDC3548C-848338EF"
+        },
+        {
+          "ParameterName": "WaterR",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "AF063329-4350B315-B8EFA38A-7163E3B7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Erossion",
+          "ParameterValue": {
+            "R": 0.06,
+            "G": 0.013532,
+            "B": 0.0018,
+            "A": 1.0,
+            "Hex": "451E05"
+          },
+          "ExpressionGUID": "95BBE16D-48EB5F82-BD1016B7-D9D227F5"
+        },
+        {
+          "ParameterName": "Moss",
+          "ParameterValue": {
+            "R": 0.064928,
+            "G": 0.09,
+            "B": 0.03195,
+            "A": 1.0,
+            "Hex": "485432"
+          },
+          "ExpressionGUID": "1DC1498B-4C430D0A-DD4DEB9C-24E82D2A"
+        },
+        {
+          "ParameterName": "Rocks",
+          "ParameterValue": {
+            "R": 0.03,
+            "G": 0.020738,
+            "B": 0.017721,
+            "A": 1.0,
+            "Hex": "302724"
+          },
+          "ExpressionGUID": "0A0F80EF-4B0AE598-DFAA5696-C8546D62"
+        },
+        {
+          "ParameterName": "Water",
+          "ParameterValue": {
+            "R": 0.045,
+            "G": 0.019531,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "3C2600"
+          },
+          "ExpressionGUID": "CDB9D8A9-4C7F0CEB-05671598-4EE270A7"
+        },
+        {
+          "ParameterName": "Water2",
+          "ParameterValue": {
+            "R": 0.02,
+            "G": 0.00868,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "261700"
+          },
+          "ExpressionGUID": "389007EB-426A1E72-C4FFE095-FA5C2DD7"
+        }
+      ]
+    }
+  }
+}

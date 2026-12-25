@@ -1,0 +1,59 @@
+{
+  "name": "M_FG_GrassInst1",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/M_FG_GrassInst1",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_FG_GrassInst1",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Grass_FaceMaster'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/FacingWorlds/Foliage/Grass/Materials/M_Grass_FaceMaster"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 0.977896,
+            "G": 1.7,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FDFF00"
+          },
+          "ExpressionGUID": "B1820CD4-456496FE-3E9F06A5-6CFBAE72"
+        },
+        {
+          "ParameterName": "GrassDeadColor",
+          "ParameterValue": {
+            "R": 0.147279,
+            "G": 0.81,
+            "B": 0.011777,
+            "A": 1.0,
+            "Hex": "6BE91C"
+          },
+          "ExpressionGUID": "DCDA0F9D-437518F4-F5E0D699-A46E58A5"
+        },
+        {
+          "ParameterName": "GrassTipColor",
+          "ParameterValue": {
+            "R": 0.213865,
+            "G": 0.99,
+            "B": 0.05445,
+            "A": 1.0,
+            "Hex": "7FFE42"
+          },
+          "ExpressionGUID": "F65333C3-46052DCE-FF9A6687-4D077BA9"
+        }
+      ]
+    }
+  }
+}

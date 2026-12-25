@@ -1,0 +1,93 @@
+{
+  "name": "DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-CompressedITE-UT3/DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-CompressedITE-UT3/DM-Compressed_I_TE_HU_Deco_SM_Materials_T_HU_Deco_SM_Concretebase01_N.DM-Compressed_I_TE_HU_Deco_SM_Materials_T_HU_Deco_SM_Concretebase01_N",
+    "/Game/RestrictedAssets/Maps/WIP/DM-CompressedITE-UT3/DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D.DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CompressedITE-UT3/DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CompressedITE-UT3/DM-Compressed_I_TE_HU_Floor2_BSP_Materials_T_HU_Floor_BSP_ConcreteB_D_Mat.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3DBDCC3C-446E230A-B9A5D1A7-C7370370"
+    }
+  }
+}

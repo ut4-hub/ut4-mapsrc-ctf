@@ -1,0 +1,42 @@
+{
+  "name": "Cyno_BlueTeamStripeDecal",
+  "target": "/Game/Cynosure/Decals/Cyno_BlueTeamStripeDecal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Cyno_BlueTeamStripeDecal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_Stripe'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Stripe"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rough",
+          "ParameterValue": 0.929203,
+          "ExpressionGUID": "90366838-48D99031-41128681-7679A469"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.085307,
+            "G": 0.097277,
+            "B": 0.17,
+            "A": 0.4,
+            "Hex": "66525872"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

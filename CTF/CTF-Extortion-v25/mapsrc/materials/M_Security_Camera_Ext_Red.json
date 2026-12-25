@@ -1,0 +1,37 @@
+{
+  "name": "M_Security_Camera_Ext_Red",
+  "target": "/Game/Assets/Materials/M_Security_Camera_Ext_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Security_Camera_Ext_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Security_Camera_Master'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Security_Camera_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Lens color 1",
+          "ParameterValue": {
+            "R": 0.745,
+            "G": 0.03725,
+            "B": 0.053934,
+            "A": 0.0,
+            "Hex": "E03641"
+          },
+          "ExpressionGUID": "B55E035B-400120BB-CE76258A-E054CD4F"
+        }
+      ]
+    }
+  }
+}

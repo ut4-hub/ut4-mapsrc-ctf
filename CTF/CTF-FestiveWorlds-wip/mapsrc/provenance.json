@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Narayana",
+ "counts": {
+  "actors": 964,
+  "bundle_files": 280,
+  "exports": 18708,
+  "external_packages": 32,
+  "materials": 63
+ },
+ "exported_utc": "2026-12-25T05:23:39Z",
+ "map": "CTF-FestiveWorlds-wip",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b278581b8cd2a0c93ea8025121a9488a",
+  "name": "CTF-FestiveWorlds-wip-WindowsNoEditor.pak",
+  "sha256": "9dd52b6dea03cee490987569046e40f17ebabd4beb7782fcb9e2d883d87e6564"
+ },
+ "source_url": "https://utcustomcontent.com/version/4042/file",
+ "title": "Festive Worlds",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

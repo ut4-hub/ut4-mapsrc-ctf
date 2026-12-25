@@ -1,0 +1,263 @@
+{
+  "name": "M_CynosureMASTER",
+  "target": "/Game/Cynosure/Materials/M_CynosureMASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Base_Color.UE4Brick_ScorchedBrick2_Base_Color",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Height.UE4Brick_ScorchedBrick2_Height",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Metallic.UE4Brick_ScorchedBrick2_Metallic",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Normal.UE4Brick_ScorchedBrick2_Normal",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Roughness.UE4Brick_ScorchedBrick2_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CynosureMASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 1056,
+      "EditorY": 336,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CynosureMASTER:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CynosureMASTER:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CynosureMASTER:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CynosureMASTER:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CynosureMASTER:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.17"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "00247402-4B45F547-D5744D83-F243948D"
+    }
+  }
+}

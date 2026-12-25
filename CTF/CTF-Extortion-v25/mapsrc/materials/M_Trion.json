@@ -1,0 +1,324 @@
+{
+  "name": "M_Trion",
+  "target": "/Game/SpringLandscape/Materials/Landscape/M_Trion",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SpringLandscape/Textures/Bakes/T_Trion_N.T_Trion_N",
+    "/Game/SpringLandscape/Textures/Masks/T_Variation_Masks_01.T_Variation_Masks_01",
+    "/Game/SpringLandscape/Textures/SplatMaps/T_Trion_Splat.T_Trion_Splat"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Trion",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 864,
+      "EditorY": 320,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Trion:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Trion:MaterialExpressionStaticSwitchParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Trion:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Trion:MaterialExpressionStaticSwitchParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Trion:MaterialExpressionLandscapeLayerBlend_6'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Trion:MaterialExpressionLandscapeLayerBlend_7'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Trion:MaterialExpressionLandscapeLayerBlend_8'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Trion:MaterialExpressionLandscapeLayerBlend_9'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Trion:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Trion:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Trion:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Trion:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Trion:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Trion:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Trion:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Trion:MaterialExpressionLandscapeLayerCoords_11'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Trion:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Trion:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Trion:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeGrassOutput'M_Trion:MaterialExpressionLandscapeGrassOutput_0'",
+          "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8B217B71-4FA52DBF-9908CE94-78DB710E",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Grass_01'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Seamless/Functions/F_Grass_01.29"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "398EAA28-44E9C087-2455D69C-648A0E97",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Rock_01'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Seamless/Functions/F_Rock_01.13"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "421C49FC-4C877A4E-4D632B85-38B4E4A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Snow_01'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Seamless/Functions/F_Snow_01.15"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "F20B09A3-45F5F843-B454B0BC-E0759745",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Mud_01'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Seamless/Functions/F_Mud_01.15"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A3B8C939-43946918-29A448BC-1900A347"
+    }
+  }
+}

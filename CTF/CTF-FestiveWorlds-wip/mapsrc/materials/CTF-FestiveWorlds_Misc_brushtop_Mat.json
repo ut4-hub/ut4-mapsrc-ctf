@@ -1,0 +1,44 @@
+{
+  "name": "CTF-FestiveWorlds_Misc_brushtop_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/CTF-FestiveWorlds_Misc_brushtop_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/CTF-FestiveWorlds_Misc_brushtop.CTF-FestiveWorlds_Misc_brushtop"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF-FestiveWorlds_Misc_brushtop_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-FestiveWorlds_Misc_brushtop_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/CTF-FestiveWorlds_Misc_brushtop_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "41EA9EC1-47D2FA5C-876DDEAA-17F4DF08"
+    }
+  }
+}

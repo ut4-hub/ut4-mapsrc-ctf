@@ -1,0 +1,66 @@
+{
+  "name": "MI_Background_Trion",
+  "target": "/Game/SpringLandscape/Materials/Backgrounds/MI_Background_Trion",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Background_Trion",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Trion'",
+        "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/MI_Trion.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Grass_01 - Far Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "99CEAC90-4B65F547-F814F288-327CFB13"
+        },
+        {
+          "ParameterName": "Macro 1 - Color Tiling",
+          "ParameterValue": 1.443452,
+          "ExpressionGUID": "3930115C-43FAE04C-9F736E84-610B4AD8"
+        },
+        {
+          "ParameterName": "Mud_01 - Far Tiling",
+          "ParameterValue": 4.287604,
+          "ExpressionGUID": "13F27F8A-40F7868B-834AE6A0-DAB68205"
+        },
+        {
+          "ParameterName": "Rock_01 - Far Tiling",
+          "ParameterValue": 19.81591,
+          "ExpressionGUID": "13F27F8A-40F7868B-834AE6A0-DAB68205"
+        },
+        {
+          "ParameterName": "Snow_01 - Far Tiling",
+          "ParameterValue": 13.969645,
+          "ExpressionGUID": "13F27F8A-40F7868B-834AE6A0-DAB68205"
+        },
+        {
+          "ParameterName": "WPO - Snow",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "42B3478E-456E7618-F04324A8-54379B3F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use for background mesh",
+        "value": true,
+        "overridden": true,
+        "guid": "B00B98154B4AC74A01911C9948D01559"
+      }
+    ],
+    "componentMasks": []
+  }
+}

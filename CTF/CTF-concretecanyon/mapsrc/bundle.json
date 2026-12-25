@@ -1,0 +1,13 @@
+{
+ "file": "CTF-concretecanyon.mapsrc-bundle.tar.gz",
+ "files": 435,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:16613ab1631f56501493b8e139c9864fc262634ac8c201d3e635b4079519b6d0",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-concretecanyon-v1"
+ },
+ "sha256": "914543ea2ec8d0258c4328c088e4a5a2c519503f5e0401d135f610d5e8a54976",
+ "size": 236693725
+}

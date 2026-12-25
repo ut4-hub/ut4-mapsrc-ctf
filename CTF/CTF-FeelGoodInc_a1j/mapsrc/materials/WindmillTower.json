@@ -1,0 +1,128 @@
+{
+  "name": "WindmillTower",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/WindmillTower",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/WindMillTower2/MainWindMillTower5_DefaultMaterial_BaseColor.MainWindMillTower5_DefaultMaterial_BaseColor",
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/WindMillTower2/MainWindMillTower5_DefaultMaterial_Normal.MainWindMillTower5_DefaultMaterial_Normal",
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/WindMillTower2/MainWindMillTower5_DefaultMaterial_OcclusionRoughnessMetallic.MainWindMillTower5_DefaultMaterial_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WindmillTower",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 320,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WindmillTower:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/WindmillTower.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WindmillTower:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/WindmillTower.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WindmillTower:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/WindmillTower.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WindmillTower:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/WindmillTower.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WindmillTower:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/WindmillTower.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WindmillTower:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/WindmillTower.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C93EB36E-47A9E40B-ADD01BB3-5C3BA25E"
+    }
+  }
+}

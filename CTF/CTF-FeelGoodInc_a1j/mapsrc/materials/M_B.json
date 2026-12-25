@@ -1,0 +1,108 @@
+{
+  "name": "M_B",
+  "target": "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_B",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/T_Beam_EnergyScroll_02.T_Beam_EnergyScroll_02",
+    "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/T_EFX_Beam_EnergyScroll_01.T_EFX_Beam_EnergyScroll_01",
+    "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/T_EFX_Flare_Burst_01.T_EFX_Flare_Burst_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_B",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_272",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_B:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_B.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_B:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_B.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_B:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_B.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_B:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_B.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_B:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_B.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_B:MaterialExpressionDynamicParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_B.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4C5DCF4C-4DCAFEB9-1FCA41AC-8F8CCB83"
+    }
+  }
+}

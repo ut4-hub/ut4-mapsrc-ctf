@@ -1,0 +1,59 @@
+{
+  "name": "M_FG_GrassInst1_Inst",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/M_FG_GrassInst1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_FG_GrassInst1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_FG_GrassInst1'",
+        "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/M_FG_GrassInst1.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 1.725698,
+            "G": 3.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "B1820CD4-456496FE-3E9F06A5-6CFBAE72"
+        },
+        {
+          "ParameterName": "GrassDeadColor",
+          "ParameterValue": {
+            "R": 0.727298,
+            "G": 4.0,
+            "B": 0.058156,
+            "A": 1.0,
+            "Hex": "DEFF44"
+          },
+          "ExpressionGUID": "DCDA0F9D-437518F4-F5E0D699-A46E58A5"
+        },
+        {
+          "ParameterName": "GrassTipColor",
+          "ParameterValue": {
+            "R": 0.648075,
+            "G": 3.0,
+            "B": 0.165,
+            "A": 1.0,
+            "Hex": "D3FF71"
+          },
+          "ExpressionGUID": "F65333C3-46052DCE-FF9A6687-4D077BA9"
+        }
+      ]
+    }
+  }
+}

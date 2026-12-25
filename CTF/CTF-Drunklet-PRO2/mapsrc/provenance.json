@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "garuDa",
+ "counts": {
+  "actors": 1065,
+  "bundle_files": 226,
+  "exports": 4232,
+  "external_packages": 37,
+  "materials": 57
+ },
+ "exported_utc": "2026-12-25T05:19:44Z",
+ "map": "CTF-Drunklet-PRO2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "9f3974939fb7b0769dd3ad48022a357b",
+  "name": "CTF-Drunklet-PRO2-WindowsNoEditor.pak",
+  "sha256": "3c5675fbb2ddf6b8225665dd762c0d841007a3b7579f65ce591f088d36e62909"
+ },
+ "source_url": "https://utcustomcontent.com/version/3929/file",
+ "title": "CTF-Drunklet-PRO2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

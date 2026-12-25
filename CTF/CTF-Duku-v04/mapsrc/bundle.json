@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Duku-v04.mapsrc-bundle.tar.gz",
+ "files": 132,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a537cbe8b5d8272eb04ab58dc7ae70179b1acc9a401340899b1c240184451efe",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-duku-v04-v1"
+ },
+ "sha256": "a511b3cfd4d712d18354f9d8d428668929b68be1ab995d99e2cd293984c34a5a",
+ "size": 100154520
+}

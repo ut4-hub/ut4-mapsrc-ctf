@@ -1,0 +1,53 @@
+{
+  "name": "M_BrazierCoals_InstDUPLICATE",
+  "target": "/Game/RestrictedAssets/Environments/Outside/FX/Materials/M_BrazierCoals_InstDUPLICATE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BrazierCoals_InstDUPLICATE",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BrazierCoals'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/FX/Materials/M_BrazierCoals"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Heat",
+          "ParameterValue": 15.497134,
+          "ExpressionGUID": "213E36C5-42A97A48-371914A1-130F0AFF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "C1",
+          "ParameterValue": {
+            "R": 0.098525,
+            "G": 0.141628,
+            "B": 1.030511,
+            "A": 0.0,
+            "Hex": "5869FF"
+          },
+          "ExpressionGUID": "30213B6C-461E2B50-E8B50E80-93E56A04"
+        },
+        {
+          "ParameterName": "C2",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.084201,
+            "B": 1.030511,
+            "A": 0.0,
+            "Hex": "0052FF"
+          },
+          "ExpressionGUID": "83390339-4772E1BD-4F953DA1-8EF1F46B"
+        }
+      ]
+    }
+  }
+}

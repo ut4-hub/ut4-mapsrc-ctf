@@ -1,0 +1,406 @@
+{
+  "name": "M_Landscape1",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/T_Sand_M.T_Sand_M",
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/T_TilingRocks_M.T_TilingRocks_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Landscape1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BlendMode": "BLEND_Masked",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 3520,
+      "EditorY": 400,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape1:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.48"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.47"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.53"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.54"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape1:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape1:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.33"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.34"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape1:MaterialExpressionLandscapeLayerBlend_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.35"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.36"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.39"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape1:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'M_Landscape1:MaterialExpressionLandscapeLayerWeight_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape1:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape1:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape1:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'M_Landscape1:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "4E6BD460-492C3427-4C88C0AC-9CC75FE2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_OverrideBaseColor'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideBaseColor"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        },
+        {
+          "StateId": "A110A13A-4C3F1CAA-5084588E-F2C4340F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Sand'",
+            "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/MF_Sand.6"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "0BE78054-4307274D-4BB99DBC-FA5DBB05",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Rock'",
+            "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/MF_Rock.5"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "F341AB39-43F05B82-5C54DB8D-AE706579",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pebbles'",
+            "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/MF_Pebbles.3"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "9671775F-407E57CB-9E00DE9F-91A5BABC"
+    }
+  }
+}

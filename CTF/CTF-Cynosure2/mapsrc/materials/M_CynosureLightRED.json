@@ -1,0 +1,54 @@
+{
+  "name": "M_CynosureLightRED",
+  "target": "/Game/Cynosure/Materials/M_CynosureLightRED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CynosureLightRED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_CynosureLight'",
+        "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureLight.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": 10.945066,
+          "ExpressionGUID": "4A942FAA-47CC2207-1B91D49F-773CB198"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveTint",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.287,
+            "B": 0.342184,
+            "A": 1.0,
+            "Hex": "DA929E"
+          },
+          "ExpressionGUID": "7AF2778A-4A6023E2-3A1B4FBB-638924A8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseEmissiveTint",
+        "value": true,
+        "overridden": true,
+        "guid": "EF500BDD4610DEBCB8F767BBACF9525F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

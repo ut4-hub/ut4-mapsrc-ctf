@@ -1,0 +1,170 @@
+{
+  "name": "PharaohWall",
+  "target": "/Game/PharaohWall/PharaohWall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/PharaohWall/PharaohWall_AmbientOcclusion.PharaohWall_AmbientOcclusion",
+    "/Game/PharaohWall/PharaohWall_BaseColor.PharaohWall_BaseColor",
+    "/Game/PharaohWall/PharaohWall_Emissive.PharaohWall_Emissive",
+    "/Game/PharaohWall/PharaohWall_Height.PharaohWall_Height",
+    "/Game/PharaohWall/PharaohWall_Metallic.PharaohWall_Metallic",
+    "/Game/PharaohWall/PharaohWall_Normal.PharaohWall_Normal",
+    "/Game/PharaohWall/PharaohWall_Roughness.PharaohWall_Roughness",
+    "/Game/PharaohWall/PharaohWall_Specular.PharaohWall_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PharaohWall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PharaohWall:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/PharaohWall/PharaohWall.3"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0036CB9B-4328E924-E3F1D994-F1B25510"
+    }
+  }
+}

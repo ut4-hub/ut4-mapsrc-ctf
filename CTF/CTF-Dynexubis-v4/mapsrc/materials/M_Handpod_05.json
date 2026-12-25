@@ -1,0 +1,92 @@
+{
+  "name": "M_Handpod_05",
+  "target": "/Game/HoloVfx2/Materials/MIs/M_Handpod_05",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HoloVfx2/Textures/T_Handpod_05.T_Handpod_05"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Handpod_05",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CircleWiggle'",
+        "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_CircleWiggle.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "GlobalOpacity",
+          "ParameterValue": 9.362467,
+          "ExpressionGUID": "DC9381FA-49C82784-14B4AD8A-C304DA07"
+        },
+        {
+          "ParameterName": "RadialOpacity",
+          "ParameterValue": 12.0,
+          "ExpressionGUID": "0B31EE37-4E49791C-893FDBBD-31EDA602"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "TexturePack",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Handpod_05'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Textures/T_Handpod_05.0"
+          },
+          "ExpressionGUID": "01607463-40A41DFB-729635A6-187EEBAE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBlue",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0AC6028F-400E4A1C-4227F2AB-B3526E3D"
+        },
+        {
+          "ParameterName": "ColorGreen",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B784F45B-47FFBAE9-A54D7FB7-8F4349BE"
+        },
+        {
+          "ParameterName": "ColorRed",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "E32AE0D1-4CDA7C56-6152CA87-0221687E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Translucent",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

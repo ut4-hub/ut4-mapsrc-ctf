@@ -1,0 +1,73 @@
+{
+  "name": "M_HDR_Sky_Chill_RK3",
+  "target": "/Game/M_HDR_Sky_Chill_RK3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/DS360_0122_2048.DS360_0122_2048"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_HDR_Sky_Chill_RK3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_HDR_Sky_CTF_Outside2'",
+        "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Contrast",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "7277A157-4EB88916-E8EEFF9A-2179AB82"
+        },
+        {
+          "ParameterName": "SkyBrightness",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "848A8F74-47A26811-9807DE84-F35AF5AB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'DS360_0122_2048'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Skies/DS360_0122_2048"
+          },
+          "ExpressionGUID": "4F46966C-4831FFF2-F146FABE-3C0CCE59"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "nonuniform scale",
+          "ParameterValue": {
+            "R": 0.753392,
+            "G": 1.161656,
+            "B": 1.209895,
+            "A": 1.0,
+            "Hex": "E1FFFF"
+          },
+          "ExpressionGUID": "14573AB7-4025224B-CCE52082-2BE5803A"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.849329,
+            "G": 0.718557,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "EEDDFF"
+          },
+          "ExpressionGUID": "3000A4E6-4ECB98C0-237D43BC-4C3D4527"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

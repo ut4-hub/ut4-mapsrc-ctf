@@ -1,0 +1,109 @@
+{
+  "name": "MI_PlantLeaf_3",
+  "target": "/Game/Realistic_Tropical_Plants_1/Materials/Trees/Palmleafs/Plants/MI_PlantLeaf_3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Realistic_Tropical_Plants_1/Textures/Trees/Palmleafs/T_TropicalLeaves_3_BC.T_TropicalLeaves_3_BC",
+    "/Game/Realistic_Tropical_Plants_1/Textures/Trees/Palmleafs/T_TropicalLeaves_3_N.T_TropicalLeaves_3_N",
+    "/Game/Realistic_Tropical_Plants_1/Textures/Trees/Palmleafs/T_TropicalLeaves_3_R.T_TropicalLeaves_3_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_PlantLeaf_3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tree'",
+        "ObjectPath": "UnrealTournament/Content/Realistic_Tropical_Plants_1/Materials/Trees/MasterMaterials/M_Tree.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Leave Wind Strenght",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "9681BC24-44B0EFD1-8146B3BE-3A7C8F1F"
+        },
+        {
+          "ParameterName": "Color Variation",
+          "ParameterValue": 0.008,
+          "ExpressionGUID": "BF493B94-47F2C5BF-4ADC0F95-FE0A4B4B"
+        },
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "F4D46212-4FA7FFEA-51ABF19A-EF6BA764"
+        },
+        {
+          "ParameterName": "Roughness Strength",
+          "ParameterValue": 1.12709,
+          "ExpressionGUID": "DD5D2205-4C3980E7-26F8B583-1EA4ACAC"
+        },
+        {
+          "ParameterName": "Tree Sway Amount",
+          "ParameterValue": 0.07,
+          "ExpressionGUID": "A5E72DD6-4E9196D3-A083BDB2-9BEDAF54"
+        },
+        {
+          "ParameterName": "Tree Sway Speed",
+          "ParameterValue": 1.7,
+          "ExpressionGUID": "D4B50668-4407D265-4E616A92-79ACCE72"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TropicalLeaves_3_BC'",
+            "ObjectPath": "UnrealTournament/Content/Realistic_Tropical_Plants_1/Textures/Trees/Palmleafs/T_TropicalLeaves_3_BC.0"
+          },
+          "ExpressionGUID": "BDC5084B-40528750-C2BAD59C-DF89C1BE"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TropicalLeaves_3_N'",
+            "ObjectPath": "UnrealTournament/Content/Realistic_Tropical_Plants_1/Textures/Trees/Palmleafs/T_TropicalLeaves_3_N.0"
+          },
+          "ExpressionGUID": "130F68CB-4D9A0A08-A3FB2585-7D399A7B"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TropicalLeaves_3_R'",
+            "ObjectPath": "UnrealTournament/Content/Realistic_Tropical_Plants_1/Textures/Trees/Palmleafs/T_TropicalLeaves_3_R.0"
+          },
+          "ExpressionGUID": "F36784D8-4A23E52F-6CCBD6B1-097F870A"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_ShadingModel": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_TwoSidedFoliage"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Is Leaves",
+        "value": true,
+        "overridden": true,
+        "guid": "8421C0D24529B77272040CBA1C7684AD"
+      },
+      {
+        "name": "Is Roughness Map",
+        "value": true,
+        "overridden": true,
+        "guid": "6525ABBD4CA4A9EF80E6948E36D1417D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

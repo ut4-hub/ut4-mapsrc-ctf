@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 392,
+  "bundle_files": 47,
+  "exports": 7098,
+  "external_packages": 38,
+  "materials": 1
+ },
+ "exported_utc": "2026-12-25T05:20:00Z",
+ "map": "CTF-Empire_",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ed10ef9bc9e591606f5f0d7a6d6f710e",
+  "name": "CTF-Empire_-WindowsNoEditor.pak",
+  "sha256": "cc87c92e5b1ca5091cb5263d09f389d100b0df7668a33f82380cef39b01b7880"
+ },
+ "source_url": "https://utcustomcontent.com/version/3919/file",
+ "title": "CTF-Empire",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

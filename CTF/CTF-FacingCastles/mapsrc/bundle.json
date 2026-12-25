@@ -1,0 +1,13 @@
+{
+ "file": "CTF-FacingCastles.mapsrc-bundle.tar.gz",
+ "files": 110,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d276d5d27363aa00a0eebdd7449b8b18afbaa05806c8df7ca1d50c5f4fb74bc1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-facingcastles-v1"
+ },
+ "sha256": "07e9fb6b205d7bd07a71f793df333d8356f767b5070878695ca82c5891bfdfe4",
+ "size": 50745588
+}

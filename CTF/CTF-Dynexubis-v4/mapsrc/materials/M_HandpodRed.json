@@ -1,0 +1,135 @@
+{
+  "name": "M_HandpodRed",
+  "target": "/Game/HoloVfx2/Materials/MIs/M_HandpodRed",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HoloVfx2/Textures/T_Handpod_02.T_Handpod_02"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_HandpodRed",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BaseHolo'",
+        "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/M_BaseHolo.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "GlitchAlpha",
+          "ParameterValue": 0.005,
+          "ExpressionGUID": "51932A40-454B92A1-30514A8F-DB8F3228"
+        },
+        {
+          "ParameterName": "GlitchColor",
+          "ParameterValue": 0.005,
+          "ExpressionGUID": "9E024CE5-4020E811-1559BA89-D345D6CE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "TexturePack",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Handpod_02'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Textures/T_Handpod_02.0"
+          },
+          "ExpressionGUID": "A93E6A59-478E12B2-46F984B9-F89347CF"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BlueCH_Colors",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 2.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "2C33AD67-4037923A-57043199-E266DCB5"
+        },
+        {
+          "ParameterName": "Color2",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 2.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "C89351E4-4AC92A69-DDAB5D81-A2917881"
+        },
+        {
+          "ParameterName": "GreenCH_Colors",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 2.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "35C408F0-45CE7579-8F608097-367AC12C"
+        },
+        {
+          "ParameterName": "Holo_Colors",
+          "ParameterValue": {
+            "R": 0.86902,
+            "G": 1.427958,
+            "B": 5.0,
+            "A": 1.0,
+            "Hex": "F0FFFF"
+          },
+          "ExpressionGUID": "5F4325AC-43C7DE22-55FCEF9A-7B22319C"
+        },
+        {
+          "ParameterName": "RedCH_Colors",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 2.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "AD5235A0-4947351A-0E0AFFB2-0930B453"
+        },
+        {
+          "ParameterName": "GlitchSpeed",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 3.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "EF7F0BEA-40E4E702-864F31B2-8930B9A5"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "MoreOpacityElement",
+        "value": false,
+        "overridden": true,
+        "guid": "2448EF0D48BC1C9601E95F9D165DF94D"
+      },
+      {
+        "name": "SoloColor",
+        "value": false,
+        "overridden": true,
+        "guid": "546093744AEE5940E238B3A27E0E52F2"
+      }
+    ],
+    "componentMasks": []
+  }
+}

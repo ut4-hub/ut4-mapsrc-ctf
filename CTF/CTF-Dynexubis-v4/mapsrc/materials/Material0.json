@@ -1,0 +1,43 @@
+{
+  "name": "Material0",
+  "target": "/Game/Material0",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/sketchfabTemp.sketchfabTemp"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Material0",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material0:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Material0.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "070A18E9-43810A23-37CC9AB7-8DC32B2C"
+    }
+  }
+}

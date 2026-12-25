@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Extortion-v25.mapsrc-bundle.tar.gz",
+ "files": 306,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5341d67abdc1d22b9a315979a7776a30bf1c7d8e983ed5903f7c446e0eb8aefb",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-extortion-v25-v1"
+ },
+ "sha256": "6442deeaa8ad421c22f1d1dda95e3d3a7548fe6a96dfe6de06a265d3390f3531",
+ "size": 186608466
+}

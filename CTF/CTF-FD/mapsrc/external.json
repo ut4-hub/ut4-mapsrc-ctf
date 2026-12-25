@@ -1,0 +1,24 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"CurveFloat","path":"/Game/FantasyDungeon/Blueprints/D4"},
+  {"class":"CurveFloat","path":"/Game/FantasyDungeon/Blueprints/D6L"},
+  {"class":"CurveFloat","path":"/Game/FantasyDungeon/Blueprints/D6R"},
+  {"class":"ParticleSystem","path":"/Game/FantasyDungeon/FX/Fire1"},
+  {"class":"ParticleSystem","path":"/Game/FantasyDungeon/FX/Fire2"},
+  {"class":"ParticleSystem","path":"/Game/FantasyDungeon/FX/GodRay"},
+  {"class":"ParticleSystem","path":"/Game/FantasyDungeon/FX/Rain2"},
+  {"class":"ParticleSystem","path":"/Game/FantasyDungeon/FX/Splash"},
+  {"class":"ParticleSystem","path":"/Game/FantasyDungeon/FX/WaterFall"},
+  {"class":"ParticleSystem","path":"/Game/FantasyDungeon/FX/mist"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Generic_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Lift/Meshes/SM_GenericLift"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagBase_BLUE"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

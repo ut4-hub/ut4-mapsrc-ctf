@@ -1,0 +1,84 @@
+{
+  "name": "CTF-Fragtion-CB3_Walls_teddie_barnwood1e_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/CTF-Fragtion-CB3_Walls_teddie_barnwood1e_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/CTF-Fragtion-CB3_Detail_Textures_teddie_DetailWood.CTF-Fragtion-CB3_Detail_Textures_teddie_DetailWood",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/CTF-Fragtion-CB3_Walls_teddie_barnwood1e.CTF-Fragtion-CB3_Walls_teddie_barnwood1e"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF-Fragtion-CB3_Walls_teddie_barnwood1e_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bFullyRough": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-Fragtion-CB3_Walls_teddie_barnwood1e_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/CTF-Fragtion-CB3_Walls_teddie_barnwood1e_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-Fragtion-CB3_Walls_teddie_barnwood1e_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/CTF-Fragtion-CB3_Walls_teddie_barnwood1e_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "75DDE206-470194E4-4B07598F-CCB6E272"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "name": "M_CTF_FlagStand",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagStand",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/T_CTF_Flag_IG_Pole_D.T_CTF_Flag_IG_Pole_D",
+    "/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/T_CTF_Flag_IG_Pole_N.T_CTF_Flag_IG_Pole_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CTF_FlagStand",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CTF_FlagStand:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagStand.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CTF_FlagStand:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagStand.2"
+        },
+        null,
+        null
+      ],
+      "StateId": "65A16080-4806C108-8DBEACAA-01F96F43"
+    }
+  }
+}

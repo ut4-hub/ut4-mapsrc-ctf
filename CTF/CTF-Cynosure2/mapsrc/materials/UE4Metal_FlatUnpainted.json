@@ -1,0 +1,119 @@
+{
+  "name": "UE4Metal_FlatUnpainted",
+  "target": "/Game/Cynosure/Materials/UE4Metal_FlatUnpainted",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Ambient_Occlusion.UE4Metal_FlatUnpainted_pbr_Ambient_Occlusion",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Base_Color.UE4Metal_FlatUnpainted_pbr_Base_Color",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Metallic.UE4Metal_FlatUnpainted_pbr_Metallic",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Normal.UE4Metal_FlatUnpainted_pbr_Normal",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Roughness.UE4Metal_FlatUnpainted_pbr_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UE4Metal_FlatUnpainted",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_113",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_114",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_116",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_115",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_FlatUnpainted:MaterialExpressionTextureSample_113'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/UE4Metal_FlatUnpainted.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_FlatUnpainted:MaterialExpressionTextureSample_114'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/UE4Metal_FlatUnpainted.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_FlatUnpainted:MaterialExpressionTextureSample_116'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/UE4Metal_FlatUnpainted.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_FlatUnpainted:MaterialExpressionTextureSample_115'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/UE4Metal_FlatUnpainted.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_FlatUnpainted:MaterialExpressionTextureSample_112'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/UE4Metal_FlatUnpainted.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "59EF3216-4675ADB5-B3BD50BE-DAF206CD"
+    }
+  }
+}

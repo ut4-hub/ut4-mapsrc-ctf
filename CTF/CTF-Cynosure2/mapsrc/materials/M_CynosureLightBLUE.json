@@ -1,0 +1,134 @@
+{
+  "name": "M_CynosureLightBLUE",
+  "target": "/Game/Cynosure/Materials/M_CynosureLightBLUE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Base_Color.UE4ceiling_officeceilingwithlightsderelict_pro_Base_Color",
+    "/Game/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Emissive.UE4ceiling_officeceilingwithlightsderelict_pro_Emissive",
+    "/Game/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Height.UE4ceiling_officeceilingwithlightsderelict_pro_Height",
+    "/Game/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Metallic.UE4ceiling_officeceilingwithlightsderelict_pro_Metallic",
+    "/Game/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Normal.UE4ceiling_officeceilingwithlightsderelict_pro_Normal",
+    "/Game/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Roughness.UE4ceiling_officeceilingwithlightsderelict_pro_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CynosureLightBLUE",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CynosureMASTER'",
+        "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": 4.086081,
+          "ExpressionGUID": "4A942FAA-47CC2207-1B91D49F-773CB198"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4ceiling_officeceilingwithlightsderelict_pro_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Base_Color.0"
+          },
+          "ExpressionGUID": "0CCEBC40-4513F45C-888D6694-807C0D92"
+        },
+        {
+          "ParameterName": "EmissiveTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4ceiling_officeceilingwithlightsderelict_pro_Emissive'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Emissive.0"
+          },
+          "ExpressionGUID": "8F69A641-4867256D-7EE40BAF-EA486A7C"
+        },
+        {
+          "ParameterName": "MetallicTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4ceiling_officeceilingwithlightsderelict_pro_Metallic'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Metallic.0"
+          },
+          "ExpressionGUID": "FF266F74-425AE90A-ACA1E784-D5581F3D"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4ceiling_officeceilingwithlightsderelict_pro_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Normal.0"
+          },
+          "ExpressionGUID": "51611B13-46BE599E-0BC82680-DC6A5DFE"
+        },
+        {
+          "ParameterName": "ParalaxTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4ceiling_officeceilingwithlightsderelict_pro_Height'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Height.0"
+          },
+          "ExpressionGUID": "50225DD0-4842BCBC-74DAB3B6-D3F07446"
+        },
+        {
+          "ParameterName": "RoughnessTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4ceiling_officeceilingwithlightsderelict_pro_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4ceiling_officeceilingwithlightsderelict_pro_Roughness.0"
+          },
+          "ExpressionGUID": "2351B913-435ECE19-3F829DB0-7CE2CC0D"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffuseTint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "77058F35-4E0F8DCD-9570AFB7-0BDE319A"
+        },
+        {
+          "ParameterName": "EmissiveTint",
+          "ParameterValue": {
+            "R": 0.18055,
+            "G": 0.209818,
+            "B": 0.785,
+            "A": 1.0,
+            "Hex": "767EE6"
+          },
+          "ExpressionGUID": "7AF2778A-4A6023E2-3A1B4FBB-638924A8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseEmissiveTex",
+        "value": true,
+        "overridden": true,
+        "guid": "BAED61F64C2612A808F058A45238C31B"
+      },
+      {
+        "name": "UseEmissiveTint",
+        "value": true,
+        "overridden": true,
+        "guid": "EF500BDD4610DEBCB8F767BBACF9525F"
+      },
+      {
+        "name": "UseMetallicTex",
+        "value": false,
+        "overridden": true,
+        "guid": "3DB2F8304FE9EE61F3A03DAA0D891EE7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

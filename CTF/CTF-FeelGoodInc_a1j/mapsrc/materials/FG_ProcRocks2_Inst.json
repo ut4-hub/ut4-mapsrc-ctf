@@ -1,0 +1,44 @@
+{
+  "name": "FG_ProcRocks2_Inst",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Statics/Rocks/FG_ProcRocks2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "FG_ProcRocks2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'FG_ProcRocks2'",
+        "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Statics/Rocks/FG_ProcRocks2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Gradient Max",
+          "ParameterValue": 1.459622,
+          "ExpressionGUID": "85F15625-4860AA93-6CD4D7B4-D4AAA8A9"
+        },
+        {
+          "ParameterName": "Gradient Min",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "71C4217E-460CD563-4C49A3AD-4DB47425"
+        },
+        {
+          "ParameterName": "Leak Value",
+          "ParameterValue": 0.960492,
+          "ExpressionGUID": "47DD41FC-4F86F322-4969F1B2-2B8E537E"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 2.375161,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

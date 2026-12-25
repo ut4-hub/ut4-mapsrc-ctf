@@ -1,0 +1,82 @@
+{
+  "name": "M_Concrete_plate_01_small",
+  "target": "/Game/Assets/Materials/M_Concrete_plate_01_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_concrete_plate_01_D_small.T_concrete_plate_01_D_small",
+    "/Game/Assets/Textures/T_concrete_plate_01_N_small.T_concrete_plate_01_N_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Concrete_plate_01_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_plate_01_small:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_plate_01_small.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_plate_01_small:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_plate_01_small.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2B85D8F9-4DEA0EC3-F6D777A8-8FD7B297"
+    }
+  }
+}

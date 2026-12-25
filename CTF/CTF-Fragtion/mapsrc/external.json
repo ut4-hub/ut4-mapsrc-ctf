@@ -1,0 +1,19 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Curves/EaseIn-Out"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Generic_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Glass_Thick"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_Banner"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/TeamDecos/Meshes/SM_TeamDeco_Banner"},
+  {"class":"Texture2D","path":"/Game/RestrictedAssets/Environments/TeamDecos/Textures/I_TeamB"},
+  {"class":"Texture2D","path":"/Game/RestrictedAssets/Environments/TeamDecos/Textures/I_TeamR"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Epic/ParticleEffects/Particles/Water/P_Drips_Splash_Ripples"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/IndoorAmbience_clank1_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/IndoorAmbience_door14_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Fragtion-CB3-UT2004/IndoorAmbience_leak1_Cue"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagBase_BLUE"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

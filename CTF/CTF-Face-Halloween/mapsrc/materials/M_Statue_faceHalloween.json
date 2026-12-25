@@ -1,0 +1,86 @@
+{
+  "name": "M_Statue_faceHalloween",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Halloween/M_Statue_faceHalloween",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone03_A.T_Stone03_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Statue_faceHalloween",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Statue_Test'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Castle_Misc/M_Statue_Test"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A2DFC557-404BBAA5-1193B0BD-EFC7B373"
+        },
+        {
+          "ParameterName": "CavitySpec",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "26F842A9-451B00AD-7B8EE585-AD410DAE"
+        },
+        {
+          "ParameterName": "Diffuse tile",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FAE8A18D-4F84FDAE-1F178381-F114E197"
+        },
+        {
+          "ParameterName": "Rough Max",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "50DEC610-46FCB2F1-ACAEF291-AD7F939D"
+        },
+        {
+          "ParameterName": "Rough Min",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "B664DFF3-4F42394C-2D25B985-3D110367"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse 1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone03_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone03_A"
+          },
+          "ExpressionGUID": "5D2B0677-4FBA46F0-657F45B5-5A6F09DA"
+        },
+        {
+          "ParameterName": "Diffuse 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone03_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone03_A"
+          },
+          "ExpressionGUID": "C04ACB13-445D9634-F62BE694-8039D29F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.46,
+            "G": 0.453884,
+            "B": 0.422576,
+            "A": 1.0,
+            "Hex": "B5B4AE"
+          },
+          "ExpressionGUID": "C3636105-431CC41D-BE9BE99F-856108BC"
+        }
+      ]
+    }
+  }
+}

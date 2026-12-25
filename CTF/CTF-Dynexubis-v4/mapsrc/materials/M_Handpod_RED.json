@@ -1,0 +1,76 @@
+{
+  "name": "M_Handpod_RED",
+  "target": "/Game/HoloVfx2/Materials/MIs/M_Handpod_RED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HoloVfx2/Textures/T_Handpod_06.T_Handpod_06"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Handpod_RED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Handpod_05'",
+        "ObjectPath": "UnrealTournament/Content/HoloVfx2/Materials/MIs/M_Handpod_05.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Period_Blue",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "235CAA42-498BA820-8E8C2680-E0D67E89"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "TexturePack",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Handpod_06'",
+            "ObjectPath": "UnrealTournament/Content/HoloVfx2/Textures/T_Handpod_06.0"
+          },
+          "ExpressionGUID": "01607463-40A41DFB-729635A6-187EEBAE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBlue",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0AC6028F-400E4A1C-4227F2AB-B3526E3D"
+        },
+        {
+          "ParameterName": "ColorGreen",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B784F45B-47FFBAE9-A54D7FB7-8F4349BE"
+        },
+        {
+          "ParameterName": "ColorRed",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "E32AE0D1-4CDA7C56-6152CA87-0221687E"
+        }
+      ]
+    }
+  }
+}

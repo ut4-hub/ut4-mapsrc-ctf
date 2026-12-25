@@ -1,0 +1,144 @@
+{
+  "name": "WhiteBrick3",
+  "target": "/Game/RandomSizeWhiteBrick/WhiteBrick3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RandomSizeWhiteBrick/WhiteBrickBrick_RandomSizeWhiteBrick_Ambient_Occlusion.WhiteBrickBrick_RandomSizeWhiteBrick_Ambient_Occlusion",
+    "/Game/RandomSizeWhiteBrick/WhiteBrickBrick_RandomSizeWhiteBrick_Base_Color.WhiteBrickBrick_RandomSizeWhiteBrick_Base_Color",
+    "/Game/RandomSizeWhiteBrick/WhiteBrickBrick_RandomSizeWhiteBrick_Height.WhiteBrickBrick_RandomSizeWhiteBrick_Height",
+    "/Game/RandomSizeWhiteBrick/WhiteBrickBrick_RandomSizeWhiteBrick_Metallic.WhiteBrickBrick_RandomSizeWhiteBrick_Metallic",
+    "/Game/RandomSizeWhiteBrick/WhiteBrickBrick_RandomSizeWhiteBrick_Normal.WhiteBrickBrick_RandomSizeWhiteBrick_Normal",
+    "/Game/RandomSizeWhiteBrick/WhiteBrickBrick_RandomSizeWhiteBrick_Roughness.WhiteBrickBrick_RandomSizeWhiteBrick_Roughness",
+    "/Game/RandomSizeWhiteBrick/WhiteBrickBrick_RandomSizeWhiteBrick_Specular.WhiteBrickBrick_RandomSizeWhiteBrick_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WhiteBrick3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_18",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WhiteBrick3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RandomSizeWhiteBrick/WhiteBrick3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WhiteBrick3:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RandomSizeWhiteBrick/WhiteBrick3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WhiteBrick3:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RandomSizeWhiteBrick/WhiteBrick3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WhiteBrick3:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RandomSizeWhiteBrick/WhiteBrick3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WhiteBrick3:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RandomSizeWhiteBrick/WhiteBrick3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WhiteBrick3:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RandomSizeWhiteBrick/WhiteBrick3.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WhiteBrick3:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/RandomSizeWhiteBrick/WhiteBrick3.7"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D147A296-42F7B06C-B3F1419B-A78AE3E7"
+    }
+  }
+}

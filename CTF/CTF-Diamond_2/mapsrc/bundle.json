@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Diamond_2.mapsrc-bundle.tar.gz",
+ "files": 251,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:89fe36cb8443188214f39ebbb1dc548b0a8393d4ec66906807a1c47b099906f6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-diamond_2-v1"
+ },
+ "sha256": "6d529b44a9ab270811199103d4104a595c15d003549c15790dc61e4602943c01",
+ "size": 51157300
+}

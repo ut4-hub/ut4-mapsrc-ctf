@@ -1,0 +1,43 @@
+{
+  "name": "01_-_Default",
+  "target": "/Game/Cynosure/Meshes/01_-_Default",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cynosure/Meshes/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Base_Color-noscrewsnoborders.UE4Metal_CorrugatedMetalVerticalColumns_pbr_Base_Color-noscrewsnoborders"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "01_-_Default",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'01_-_Default:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Meshes/01_-_Default.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4E83EF6A-4512BE2D-B9D16C97-C7163C2B"
+    }
+  }
+}

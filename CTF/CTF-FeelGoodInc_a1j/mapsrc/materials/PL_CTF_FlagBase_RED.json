@@ -1,0 +1,32 @@
+{
+  "name": "PL_CTF_FlagBase_RED",
+  "target": "/Game/MegaUnreal/Mutators/Flags/Textures/PL_CTF_FlagBase_RED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "PL_CTF_FlagBase_RED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CTF_FlagBase'",
+        "ObjectPath": "/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagBase"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EmissivePower",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "0089F65A-4A9EDE45-DC8F94A6-18EF56E0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

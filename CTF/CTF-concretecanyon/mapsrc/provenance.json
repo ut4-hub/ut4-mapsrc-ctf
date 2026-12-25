@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Genesislozenge",
+ "counts": {
+  "actors": 4771,
+  "bundle_files": 435,
+  "exports": 23471,
+  "external_packages": 98,
+  "materials": 27
+ },
+ "exported_utc": "2026-12-25T05:45:17Z",
+ "map": "CTF-concretecanyon",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7866d1972a107b541955cb1228456dc7",
+  "name": "CTF-concretecanyon-WindowsNoEditor.pak",
+  "sha256": "6ab6b1755652fb76bf56566646cedfef18e2a7210bb843588f90d6738c69b303"
+ },
+ "source_url": "https://utcustomcontent.com/version/788/file",
+ "title": "CTF-ConcreteCanyon",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

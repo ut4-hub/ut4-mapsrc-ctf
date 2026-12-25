@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Drunklet-PRO2.mapsrc-bundle.tar.gz",
+ "files": 226,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:433cf6063aed99bb9c7cf50b6ba91ae983fceced93e0845bab6f521a54b280b5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-drunklet-pro2-v1"
+ },
+ "sha256": "7288da438e7b6f2bf321b2861b0d9fcb6911fe86cf994e6019e0dc2b346dc77b",
+ "size": 119629110
+}

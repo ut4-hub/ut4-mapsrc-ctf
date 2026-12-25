@@ -1,0 +1,203 @@
+{
+  "name": "M_Landscape1_Inst",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Landscape1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Grass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Grass"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Landscape1'",
+        "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/Landscape/Material/M_Landscape1.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "HeightLerpContrast",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F6313705-43360FF4-229B7BB4-2074E4D2"
+        },
+        {
+          "ParameterName": "DunesBlendBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "58CB34D4-491D464D-A0522B86-6AAC502D"
+        },
+        {
+          "ParameterName": "DunesBlendPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8A314017-4A84A195-E551E49F-4CA2B635"
+        },
+        {
+          "ParameterName": "DunesNormalIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8B8E22E3-47774029-32276CA7-11FA6537"
+        },
+        {
+          "ParameterName": "DunesScaleNormal",
+          "ParameterValue": 128.0,
+          "ExpressionGUID": "A0D69E9F-48B2277C-E277BC93-9BB817FB"
+        },
+        {
+          "ParameterName": "PebblesBaseScale",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "B9F0DE21-42117106-147BE4BA-B68F539D"
+        },
+        {
+          "ParameterName": "RockmaskBrightness",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "E5A80967-4F58D7CF-D788DA8D-7C9F9F6A"
+        },
+        {
+          "ParameterName": "RockmaskContrast",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "C189167A-42817973-E697C4AC-D20821D0"
+        },
+        {
+          "ParameterName": "RockmaskThreshold",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "38842AC4-492BD224-94C78AB3-25651F3B"
+        },
+        {
+          "ParameterName": "AOPowerRocks",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "0D7C7D8E-49D3A748-6FAA67A3-51D12623"
+        },
+        {
+          "ParameterName": "DetailNormalIntensityRocks",
+          "ParameterValue": 1.4,
+          "ExpressionGUID": "EBF6CF81-4B5FEF3D-E65D13A5-CF1FB4FF"
+        },
+        {
+          "ParameterName": "DetailNormalScaleRocks",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "D29F37CB-4930794B-3626469C-15C0EA1D"
+        },
+        {
+          "ParameterName": "RoughnessRocksHigh",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "06B71F8D-4C370355-44FCC88B-4A44C094"
+        },
+        {
+          "ParameterName": "RoughnessRocksLow",
+          "ParameterValue": 0.77,
+          "ExpressionGUID": "1EBA0966-4E0ACC7F-5A4D98BD-A630AC9A"
+        },
+        {
+          "ParameterName": "ScaleRocks",
+          "ParameterValue": 0.18,
+          "ExpressionGUID": "95CABE89-4C15B207-8BB1D5BE-D762571C"
+        },
+        {
+          "ParameterName": "ScaleRocks2",
+          "ParameterValue": 0.18,
+          "ExpressionGUID": "EDDAFDB3-4D841771-B07DF7A3-AE88834D"
+        },
+        {
+          "ParameterName": "AOIntensity",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "1DFA3DBE-47051425-58EFA7B6-53C4DD8E"
+        },
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "24F8B056-45B37346-935AB1BB-5617612A"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D84A0384-43D94A63-48AFFA8B-E9A7DC61"
+        },
+        {
+          "ParameterName": "ScaleDiffuse",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "7C9568CF-46B61544-9B661480-F384948C"
+        },
+        {
+          "ParameterName": "ScaleNormal",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "22889A5E-467819B9-B77CAC82-BD28C3CA"
+        },
+        {
+          "ParameterName": "maskBrightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "91B3CA4D-48458468-EA0EAFBC-297C5B2D"
+        },
+        {
+          "ParameterName": "maskContrast",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BB7B6889-4E755B80-AA13DBA2-579C35E0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Pebbles dirt color",
+          "ParameterValue": {
+            "R": 0.265,
+            "G": 0.231091,
+            "B": 0.179663,
+            "A": 0.0,
+            "Hex": "8D8476"
+          },
+          "ExpressionGUID": "151701C1-42BB0563-32EF0D93-6020808C"
+        },
+        {
+          "ParameterName": "Pebbles stone color",
+          "ParameterValue": {
+            "R": 0.26,
+            "G": 0.22673,
+            "B": 0.176273,
+            "A": 0.0,
+            "Hex": "8B8374"
+          },
+          "ExpressionGUID": "AD164EBE-4A5D9208-5A3FEFBD-73311FDA"
+        },
+        {
+          "ParameterName": "Color1Rocks",
+          "ParameterValue": {
+            "R": 0.445201,
+            "G": 0.390336,
+            "B": 0.358387,
+            "A": 1.0,
+            "Hex": "B2A8A2"
+          },
+          "ExpressionGUID": "82EDEBF5-4E36C3A2-2615BAB6-91378FBF"
+        },
+        {
+          "ParameterName": "Color2Rocks",
+          "ParameterValue": {
+            "R": 0.125,
+            "G": 0.104934,
+            "B": 0.086875,
+            "A": 1.0,
+            "Hex": "635B53"
+          },
+          "ExpressionGUID": "1CFB802F-47195867-7EE2278E-A4B78200"
+        },
+        {
+          "ParameterName": "Sand Color",
+          "ParameterValue": {
+            "R": 0.009,
+            "G": 0.12,
+            "B": 0.017462,
+            "A": 1.0,
+            "Hex": "176123"
+          },
+          "ExpressionGUID": "693FC256-4553EDA1-3BB40793-18BFF6D9"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked"
+      }
+    }
+  }
+}

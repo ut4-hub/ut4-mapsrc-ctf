@@ -1,0 +1,175 @@
+{
+  "name": "HieroglyphMetalBlue",
+  "target": "/Game/Egyptian/Hieroglyph/HieroglyphMetalBlue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Egyptian/EgyptianMisc_EgyptianHieroglyphMetal_Emissive_2_.EgyptianMisc_EgyptianHieroglyphMetal_Emissive_2_",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_BaseColor.HieroglyphMetal_BaseColor",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_Emissive.HieroglyphMetal_Emissive",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_Height.HieroglyphMetal_Height",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_Metallic.HieroglyphMetal_Metallic",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_Normal.HieroglyphMetal_Normal",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_NormalOpenGL.HieroglyphMetal_NormalOpenGL",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_Roughness.HieroglyphMetal_Roughness",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_Specular.HieroglyphMetal_Specular",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_Unity_Metallic.HieroglyphMetal_Unity_Metallic",
+    "/Game/Egyptian/Hieroglyph/HieroglyphMetal_WCBaseColor.HieroglyphMetal_WCBaseColor"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HieroglyphMetalBlue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphMetalBlue:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HieroglyphMetalBlue:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Egyptian/Hieroglyph/HieroglyphMetalBlue.12"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "19B321DB-408941E2-9B06039D-510E4895"
+    }
+  }
+}

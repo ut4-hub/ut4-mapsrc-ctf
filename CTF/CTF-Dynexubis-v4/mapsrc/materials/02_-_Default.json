@@ -1,0 +1,44 @@
+{
+  "name": "02_-_Default",
+  "target": "/Game/02_-_Default",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Egyptian_Statue_Diffuse_1.Egyptian_Statue_Diffuse_1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "02_-_Default",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'02_-_Default:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/02_-_Default.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C64C3C8A-43B32FAE-77A657B3-8FC4CF8B"
+    }
+  }
+}

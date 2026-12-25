@@ -1,0 +1,141 @@
+{
+  "name": "MainpropBase",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/MainSideBase/MainBladeBase_DefaultMaterial_BaseColor.MainBladeBase_DefaultMaterial_BaseColor",
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/MainSideBase/MainBladeBase_DefaultMaterial_Normal.MainBladeBase_DefaultMaterial_Normal",
+    "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Textures/MainSideBase/MainBladeBase_DefaultMaterial_OcclusionRoughnessMetallic.MainBladeBase_DefaultMaterial_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MainpropBase",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 16,
+      "EditorY": -256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MainpropBase:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MainpropBase:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MainpropBase:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MainpropBase:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MainpropBase:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MainpropBase:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MainpropBase:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/MainpropBase.4"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EFFB5CAA-494E6074-BB719389-03CE112E"
+    }
+  }
+}

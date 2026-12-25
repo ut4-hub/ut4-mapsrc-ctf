@@ -1,0 +1,119 @@
+{
+  "name": "M_CynosureUnpaintedMetalCeiling",
+  "target": "/Game/Cynosure/Materials/M_CynosureUnpaintedMetalCeiling",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Base_Color.UE4Metal_FlatUnpainted_pbr_Base_Color",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Height.UE4Metal_FlatUnpainted_pbr_Height",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Metallic.UE4Metal_FlatUnpainted_pbr_Metallic",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Normal.UE4Metal_FlatUnpainted_pbr_Normal",
+    "/Game/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Roughness.UE4Metal_FlatUnpainted_pbr_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CynosureUnpaintedMetalCeiling",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CynosureMASTER'",
+        "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynosureMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paralax Power",
+          "ParameterValue": 0.001,
+          "ExpressionGUID": "8F22FE9A-4BC63F89-E397E19E-98F90845"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_FlatUnpainted_pbr_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Base_Color.0"
+          },
+          "ExpressionGUID": "0CCEBC40-4513F45C-888D6694-807C0D92"
+        },
+        {
+          "ParameterName": "MetallicTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_FlatUnpainted_pbr_Metallic'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Metallic.0"
+          },
+          "ExpressionGUID": "FF266F74-425AE90A-ACA1E784-D5581F3D"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_FlatUnpainted_pbr_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Normal.0"
+          },
+          "ExpressionGUID": "51611B13-46BE599E-0BC82680-DC6A5DFE"
+        },
+        {
+          "ParameterName": "ParalaxTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_FlatUnpainted_pbr_Height'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Height.0"
+          },
+          "ExpressionGUID": "50225DD0-4842BCBC-74DAB3B6-D3F07446"
+        },
+        {
+          "ParameterName": "RoughnessTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_FlatUnpainted_pbr_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_FlatUnpainted_pbr_Roughness.0"
+          },
+          "ExpressionGUID": "2351B913-435ECE19-3F829DB0-7CE2CC0D"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAOTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "2D83713943B43A05293B8CB62B5C547C"
+      },
+      {
+        "name": "UseMetallicTex",
+        "value": true,
+        "overridden": true,
+        "guid": "3DB2F8304FE9EE61F3A03DAA0D891EE7"
+      },
+      {
+        "name": "UseNormal",
+        "value": true,
+        "overridden": true,
+        "guid": "7BA6B9BD412352DD8B9FB4BF2E76818A"
+      },
+      {
+        "name": "USeParalax",
+        "value": true,
+        "overridden": true,
+        "guid": "4CFA7F884114CB7477F7ABBB892DA68F"
+      },
+      {
+        "name": "UseRoughnessTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "96D89249447C1C28FCEF879F3012A072"
+      },
+      {
+        "name": "UseSpecTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "D986946046F04835FDA8CABCDD011731"
+      }
+    ],
+    "componentMasks": []
+  }
+}

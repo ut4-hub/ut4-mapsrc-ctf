@@ -1,0 +1,13 @@
+{
+ "file": "CTF-FeelGoodInc_a1j.mapsrc-bundle.tar.gz",
+ "files": 409,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b604cddb1f4d4b4451ba5aa07af4d18c51f98323dd0afe190c29e13180346030",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-feelgoodinc_a1j-v1"
+ },
+ "sha256": "c662afba92389c6e27d6311908a246d9871e3bb10cc321b5fde879d3980e9565",
+ "size": 128738069
+}

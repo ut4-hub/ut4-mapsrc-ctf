@@ -1,0 +1,70 @@
+{
+  "name": "CTF-FestiveWorlds_Effects_stainedglass1_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/CTF-FestiveWorlds_Effects_stainedglass1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/CTF-FestiveWorlds_Effects_stainedglass1.CTF-FestiveWorlds_Effects_stainedglass1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF-FestiveWorlds_Effects_stainedglass1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bAllowNegativeEmissiveColor": true,
+      "bUsedWithStaticLighting": true,
+      "bUseFullPrecision": true,
+      "EditorX": 128,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-FestiveWorlds_Effects_stainedglass1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/CTF-FestiveWorlds_Effects_stainedglass1_Mat.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "17467C7D-4983942B-7EED8BBF-A0BDBE91"
+    }
+  }
+}

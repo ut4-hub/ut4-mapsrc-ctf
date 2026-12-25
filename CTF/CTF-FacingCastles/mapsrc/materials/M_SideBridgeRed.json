@@ -1,0 +1,37 @@
+{
+  "name": "M_SideBridgeRed",
+  "target": "/Game/Prodject_A/M_SideBridgeRed",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SideBridgeRed",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master2'",
+        "ObjectPath": "UnrealTournament/Content/Prodject_A/M_Tut_Environment_Master2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.555,
+            "G": 0.005,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "C50F00"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        }
+      ]
+    }
+  }
+}

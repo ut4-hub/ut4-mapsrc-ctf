@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "niver",
+ "counts": {
+  "actors": 4998,
+  "bundle_files": 1051,
+  "exports": 18863,
+  "external_packages": 291,
+  "materials": 54
+ },
+ "exported_utc": "2026-12-25T05:23:19Z",
+ "map": "CTF-Face-Halloween",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d70fb718451c24e930de96818a12aef9",
+  "name": "CTF-Face-Halloween-WindowsNoEditor.pak",
+  "sha256": "8a4f74a289e332caf9ee9c4bddc2e73161ca2294dd4a649401cb1c1186bf0dce"
+ },
+ "source_url": "https://utcustomcontent.com/version/5819/file",
+ "title": "Spooky Facing Worlds",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

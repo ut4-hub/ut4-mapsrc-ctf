@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 925,
+  "bundle_files": 138,
+  "exports": 5183,
+  "external_packages": 34,
+  "materials": 32
+ },
+ "exported_utc": "2026-12-25T05:19:05Z",
+ "map": "CTF-Cynosure2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "130604e03bf18805c8bcc8063ea3e8bd",
+  "name": "CTF-Cynosure2-WindowsNoEditor.pak",
+  "sha256": "72d638c56d18b86c2e7829f5a2e82498727a4beb9cfb1a2abb503289b14d1070"
+ },
+ "source_url": "https://utcustomcontent.com/version/422/file",
+ "title": "Cynosure2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

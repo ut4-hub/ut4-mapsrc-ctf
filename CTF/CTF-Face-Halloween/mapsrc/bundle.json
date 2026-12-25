@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Face-Halloween.mapsrc-bundle.tar.gz",
+ "files": 1051,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7bd604ada3185e1198861ae06d5bcb6e6f8a8054f796e843780d9bbe3a093a55",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-face-halloween-v1"
+ },
+ "sha256": "5901728bb32ce1c7c5b2b7f454d2b96d5ac6a9b3f67f88233972847ede12fd22",
+ "size": 153930686
+}

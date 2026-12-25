@@ -1,0 +1,102 @@
+{
+  "name": "M_HDR_Sky_CTF_Outside2",
+  "target": "/Game/M_HDR_Sky_CTF_Outside2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011_2048_LDR.DS360_011_2048_LDR",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Dark_Sky_RK.T_Dark_Sky_RK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HDR_Sky_CTF_Outside2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 365,
+      "EditorY": -219,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_HDR_Sky_CTF_Outside2:MaterialExpressionTextureSampleParameterCube_1'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_Outside2:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HDR_Sky_CTF_Outside2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_Outside2:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HDR_Sky_CTF_Outside2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_Outside2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HDR_Sky_CTF_Outside2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_HDR_Sky_CTF_Outside2:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HDR_Sky_CTF_Outside2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_Outside2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/M_HDR_Sky_CTF_Outside2.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FDBD169B-4F3124D8-4BD8D8A6-688EF815",
+          "Function": {
+            "ObjectName": "MaterialFunction'LongLatToUV'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/LongLatToUV"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "189F8607-45B8D258-D5C880A0-E34D429A"
+    }
+  }
+}

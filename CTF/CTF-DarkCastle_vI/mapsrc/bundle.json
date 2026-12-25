@@ -1,0 +1,13 @@
+{
+ "file": "CTF-DarkCastle_vI.mapsrc-bundle.tar.gz",
+ "files": 516,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1b41cf6bacf620ff95dafadf9014215e69662b6d4abf27b73ccf2260c387a106",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-darkcastle_vi-v1"
+ },
+ "sha256": "ade4cb37fd260126d984ed4a039c6d7531575a0aace63ab081cb94ccbd061037",
+ "size": 231818844
+}

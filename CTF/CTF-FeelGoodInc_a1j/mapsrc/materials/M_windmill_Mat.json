@@ -1,0 +1,429 @@
+{
+  "name": "M_windmill_Mat",
+  "target": "/Game/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Cream_Painted_Metal_N.T_Cream_Painted_Metal_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_StoneTrim_01_M.T_Castle_StoneTrim_01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_StoneTrim_01_N.T_Castle_StoneTrim_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_02_A.T_Castle_Plank_Tiling_02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_02_N.T_Castle_Plank_Tiling_02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_A.T_Castle_Plank_Tiling_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_N.T_Castle_Plank_Tiling_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_windmill_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0"
+      },
+      "DitheredLODTransition": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "bOutputVelocityOnBasePass": false,
+      "EditorX": 4192,
+      "EditorY": -272,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_windmill_Mat:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_windmill_Mat:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_windmill_Mat:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_windmill_Mat:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_windmill_Mat:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_windmill_Mat:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_122'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_windmill_Mat:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_41'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_100'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_windmill_Mat:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_101'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_42'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_44'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.36"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_45'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_46'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_111'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_112'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_113'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_66'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.49"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_windmill_Mat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_windmill_Mat:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_windmill_Mat:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_windmill_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_windmill_Mat:MaterialExpressionQualitySwitch_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_windmill_Mat:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Maps/CTF/FeelGoodIncFiles/Materials/M_windmill_Mat.41"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "251F769F-4936D45E-5F61EEB2-9FEEEA71",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WorldHeight'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WorldHeight"
+          }
+        },
+        {
+          "StateId": "05FBB361-4C79855E-4E0D80BE-38B6D71C",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_MossLayer_WorldAligned'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/ML_MossLayer_WorldAligned"
+          }
+        },
+        {
+          "StateId": "D3F3EE7F-4A8928A0-4F8A0FA5-8E603BF1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BreakNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "F7DE6DCC-41EF334D-93C133AB-DF92E6E6",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture_Details'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/WorldAlignedTexture_Details"
+          }
+        },
+        {
+          "StateId": "2951014C-4FC299A0-07324EA1-34DD4B58",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_MossGround_02'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/ML_MossGround_02"
+          }
+        },
+        {
+          "StateId": "AAA5B48D-4FD974D8-17FEA29E-18FF1D5F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_CustomOptions'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/MatLayerBlend_CustomOptions"
+          }
+        },
+        {
+          "StateId": "4DD87306-45012625-AACEC0A2-5C6FCC0E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ReplaceNormals'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_ReplaceNormals"
+          }
+        },
+        {
+          "StateId": "F33C1556-41548B8D-6BDF87BF-AD5694A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B988CE16-4DF62D32-1B492786-54E49C51",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Leaking'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_Leaking"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EF09C30F-4374C14D-350F35B4-FEF91ED4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightmassReplace'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_LightmassReplace"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "8C1ED59C-4444C48E-ABB0E1BE-D0DD913E"
+    }
+  }
+}

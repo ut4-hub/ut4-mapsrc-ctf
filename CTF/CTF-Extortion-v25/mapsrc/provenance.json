@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "barsam2",
+ "counts": {
+  "actors": 622,
+  "bundle_files": 306,
+  "exports": 2523,
+  "external_packages": 52,
+  "materials": 60
+ },
+ "exported_utc": "2026-12-25T05:23:05Z",
+ "map": "CTF-Extortion-v25",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f229d20c800f976890d2e04efb2c7e4b",
+  "name": "CTF-Extortion-v25-WindowsNoEditor.pak",
+  "sha256": "2168f914f3ea2f024bb8e58b55954ee484bcef5f5c75df43bbfa1c1f056677bc"
+ },
+ "source_url": "https://utcustomcontent.com/version/4701/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

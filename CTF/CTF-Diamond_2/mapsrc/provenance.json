@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 376,
+  "bundle_files": 251,
+  "exports": 10270,
+  "external_packages": 40,
+  "materials": 16
+ },
+ "exported_utc": "2026-12-25T05:19:38Z",
+ "map": "CTF-Diamond_2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "013e8b8223d865b201c0ecb310099894",
+  "name": "CTF-Diamond_2-WindowsNoEditor.pak",
+  "sha256": "11aa7dc11dac95367bc41e3e1ed2305176b421b89cbf1e60bc37ac88bb2d1693"
+ },
+ "source_url": "https://utcustomcontent.com/version/3918/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

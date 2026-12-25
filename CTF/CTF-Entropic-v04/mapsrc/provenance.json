@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "barsam2",
+ "counts": {
+  "actors": 827,
+  "bundle_files": 108,
+  "exports": 3673,
+  "external_packages": 13,
+  "materials": 34
+ },
+ "exported_utc": "2026-12-25T05:20:04Z",
+ "map": "CTF-Entropic-v04",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ead53b0dc99ba1d7cf83df1aa2ab675d",
+  "name": "CTF-Entropic-v04-WindowsNoEditor.pak",
+  "sha256": "97b00b271be8a07feeabff3278eccfa11a8580f3fc9344a47e7d064b595b3532"
+ },
+ "source_url": "https://utcustomcontent.com/version/7902/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Cynosure2.mapsrc-bundle.tar.gz",
+ "files": 138,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:38b44f316437ded2fb5362fa05dd52fe136c1af36e4c69e78f409e5d62aa4147",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-cynosure2-v1"
+ },
+ "sha256": "fa60b5d6030169cde6173ba5ab1aed047d17a3841df72c94b054bff298a1a856",
+ "size": 137376102
+}

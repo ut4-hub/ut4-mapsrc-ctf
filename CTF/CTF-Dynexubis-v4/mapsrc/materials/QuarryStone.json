@@ -1,0 +1,148 @@
+{
+  "name": "QuarryStone",
+  "target": "/Game/QuarryStone/QuarryStone",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/QuarryStone/QuarryStone_Ambient_Occlusion.QuarryStone_Ambient_Occlusion",
+    "/Game/QuarryStone/QuarryStone_Base_Color.QuarryStone_Base_Color",
+    "/Game/QuarryStone/QuarryStone_Height.QuarryStone_Height",
+    "/Game/QuarryStone/QuarryStone_Metallic.QuarryStone_Metallic",
+    "/Game/QuarryStone/QuarryStone_Normal.QuarryStone_Normal",
+    "/Game/QuarryStone/QuarryStone_Roughness.QuarryStone_Roughness",
+    "/Game/QuarryStone/QuarryStone_Specular.QuarryStone_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "QuarryStone",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_46",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_47",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 352,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'QuarryStone:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/QuarryStone/QuarryStone.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'QuarryStone:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/QuarryStone/QuarryStone.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'QuarryStone:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/QuarryStone/QuarryStone.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'QuarryStone:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/QuarryStone/QuarryStone.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'QuarryStone:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/QuarryStone/QuarryStone.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'QuarryStone:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/QuarryStone/QuarryStone.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'QuarryStone:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/QuarryStone/QuarryStone.7"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7144FB30-4B6C78FF-F55E9BB6-7467EE4C"
+    }
+  }
+}

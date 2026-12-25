@@ -1,0 +1,323 @@
+{
+  "name": "M_MegaTimer2",
+  "target": "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MegaUnreal/Actors/WeaponLocker/Assets/MULogoTimer.MULogoTimer",
+    "/Game/MegaUnreal/Assets/Effects/Textures/Bands/Scanline2.Scanline2",
+    "/Game/MegaUnreal/Assets/Effects/Textures/Caustics/caustics8.caustics8",
+    "/Game/MegaUnreal/Assets/UT3_Banner/Textures/MULogo2.MULogo2",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_02.T_hologram_02",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_distortion_01b.T_hologram_distortion_01b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MegaTimer2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_52",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 688,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_MegaTimer2:MaterialExpressionDynamicParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MegaTimer2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_MegaTimer2:MaterialExpressionDynamicParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MegaTimer2:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MegaTimer2:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MegaTimer2:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MegaTimer2:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MegaTimer2:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MegaTimer2:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MegaTimer2:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MegaTimer2:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MegaTimer2:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MegaTimer2:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MegaTimer2:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MegaTimer2:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_MegaTimer2.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "5E28F255-4817E6E7-2D027C9A-2F7126C6",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorToRadialValue'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorToRadialValue"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2B3B2EC0-409168CC-C48C0398-231D52A9"
+    }
+  }
+}

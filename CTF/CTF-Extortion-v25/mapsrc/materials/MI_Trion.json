@@ -1,0 +1,236 @@
+{
+  "name": "MI_Trion",
+  "target": "/Game/SpringLandscape/Materials/Landscape/MI_Trion",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Trion",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Trion'",
+        "ObjectPath": "UnrealTournament/Content/SpringLandscape/Materials/Landscape/M_Trion.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Fade_Distance",
+          "ParameterValue": 1024.0,
+          "ExpressionGUID": "E8DBE566-48899C1F-94CFBBB9-96F11375"
+        },
+        {
+          "ParameterName": "Fade_Falloff",
+          "ParameterValue": 4096.0,
+          "ExpressionGUID": "DFC913E1-49CDE151-404E578F-72D16D3C"
+        },
+        {
+          "ParameterName": "Grass_01 - Color2 Brightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "E5D7B3D2-45041A05-BD692195-E991CAF5"
+        },
+        {
+          "ParameterName": "Grass_01 - Color2 Contrast",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CD1A8613-42BD271F-07635C99-02DAA8B2"
+        },
+        {
+          "ParameterName": "Grass_01 - Color2 Lum",
+          "ParameterValue": 2.489029,
+          "ExpressionGUID": "E3D44E48-4AF0D775-7F91B8AE-F598A0F9"
+        },
+        {
+          "ParameterName": "Grass_01 - Color2 Tiling",
+          "ParameterValue": 0.002,
+          "ExpressionGUID": "D398A68D-484D46DE-975AA285-00F08824"
+        },
+        {
+          "ParameterName": "Grass_01 - Color3 Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9BCA3679-4C23955C-C9B1B7A9-B68F576E"
+        },
+        {
+          "ParameterName": "Grass_01 - Color3 Contrast",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "0964CA24-45954654-80F94C83-A7662441"
+        },
+        {
+          "ParameterName": "Grass_01 - Color3 Tiling",
+          "ParameterValue": 0.00025,
+          "ExpressionGUID": "A19069BC-4BDDECCA-28152D95-912A0027"
+        },
+        {
+          "ParameterName": "Grass_01 - Desat",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "E243EA50-4AA4D1D1-DBE62D94-F3AEDAFE"
+        },
+        {
+          "ParameterName": "Grass_01 - Far Tiling",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "99CEAC90-4B65F547-F814F288-327CFB13"
+        },
+        {
+          "ParameterName": "Grass_01 - Near Tiling",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "FE34BD86-4BF2F049-E63C3C97-04BF17DE"
+        },
+        {
+          "ParameterName": "Grass_01 - Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "89DBFF6C-4795440F-ABAC0BB3-928227B4"
+        },
+        {
+          "ParameterName": "Macro 1 - Color Amount",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A5716CE3-4DAE3A4C-39998094-CD7FFC9B"
+        },
+        {
+          "ParameterName": "Macro 1 - Color Contrast",
+          "ParameterValue": 128.0,
+          "ExpressionGUID": "C98F36A1-42E843AD-2170AC9E-F53D1E3C"
+        },
+        {
+          "ParameterName": "Macro 1 - Color Tiling",
+          "ParameterValue": 0.0004,
+          "ExpressionGUID": "3930115C-43FAE04C-9F736E84-610B4AD8"
+        },
+        {
+          "ParameterName": "Mud_01 - Blend Amount",
+          "ParameterValue": 128.0,
+          "ExpressionGUID": "54DE9F95-4C35FFA9-29BCC3A7-9994D3C3"
+        },
+        {
+          "ParameterName": "Mud_01 - Blend Contrast",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A7A910E4-41CE9D70-1C6595B5-EDD84911"
+        },
+        {
+          "ParameterName": "Mud_01 - Far Tiling",
+          "ParameterValue": 0.016,
+          "ExpressionGUID": "13F27F8A-40F7868B-834AE6A0-DAB68205"
+        },
+        {
+          "ParameterName": "Mud_01 - Near Tiling",
+          "ParameterValue": 0.125,
+          "ExpressionGUID": "D5990EEF-4101F0F8-F74623BA-EC873274"
+        },
+        {
+          "ParameterName": "Mud_01 - Roughness",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "2656F1B1-4673F5A2-D1DFB097-939ADCDC"
+        },
+        {
+          "ParameterName": "Rock_01 - Blend Amount",
+          "ParameterValue": 6823.733,
+          "ExpressionGUID": "54DE9F95-4C35FFA9-29BCC3A7-9994D3C3"
+        },
+        {
+          "ParameterName": "Rock_01 - Blend Contrast",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "A7A910E4-41CE9D70-1C6595B5-EDD84911"
+        },
+        {
+          "ParameterName": "Rock_01 - Far Tiling",
+          "ParameterValue": 0.0075,
+          "ExpressionGUID": "13F27F8A-40F7868B-834AE6A0-DAB68205"
+        },
+        {
+          "ParameterName": "Rock_01 - Near Tiling",
+          "ParameterValue": 0.075,
+          "ExpressionGUID": "D5990EEF-4101F0F8-F74623BA-EC873274"
+        },
+        {
+          "ParameterName": "Snow_01 - Blend Amount",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "54DE9F95-4C35FFA9-29BCC3A7-9994D3C3"
+        },
+        {
+          "ParameterName": "Snow_01 - Blend Contrast",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A7A910E4-41CE9D70-1C6595B5-EDD84911"
+        },
+        {
+          "ParameterName": "Snow_01 - Far Tiling",
+          "ParameterValue": 0.0075,
+          "ExpressionGUID": "13F27F8A-40F7868B-834AE6A0-DAB68205"
+        },
+        {
+          "ParameterName": "Snow_01 - Near Tiling",
+          "ParameterValue": 0.075,
+          "ExpressionGUID": "D5990EEF-4101F0F8-F74623BA-EC873274"
+        },
+        {
+          "ParameterName": "Snow_01 - Roughness",
+          "ParameterValue": 0.36,
+          "ExpressionGUID": "2656F1B1-4673F5A2-D1DFB097-939ADCDC"
+        },
+        {
+          "ParameterName": "WPO - Snow",
+          "ParameterValue": 64.0,
+          "ExpressionGUID": "42B3478E-456E7618-F04324A8-54379B3F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Grass_01 - Color",
+          "ParameterValue": {
+            "R": 0.81571,
+            "G": 1.0,
+            "B": 0.854747,
+            "A": 1.0,
+            "Hex": "EAFFEE"
+          },
+          "ExpressionGUID": "1D501758-42FAE130-3D69D8B3-1F972BFA"
+        },
+        {
+          "ParameterName": "Grass_01 - Color2",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.746935,
+            "B": 0.666504,
+            "A": 1.0,
+            "Hex": "FFE1D5"
+          },
+          "ExpressionGUID": "C373A908-413ECE6E-F3F386B3-51C3BBC5"
+        },
+        {
+          "ParameterName": "Grass_01 - Color3",
+          "ParameterValue": {
+            "R": 0.475,
+            "G": 0.475,
+            "B": 0.475,
+            "A": 1.0,
+            "Hex": "B7B7B7"
+          },
+          "ExpressionGUID": "AC9A1F4E-48A06E68-B2A0849B-40339CE4"
+        },
+        {
+          "ParameterName": "Mud_01 - Color",
+          "ParameterValue": {
+            "R": 0.435,
+            "G": 0.407095,
+            "B": 0.335622,
+            "A": 1.0,
+            "Hex": "B0AB9D"
+          },
+          "ExpressionGUID": "269D1ECB-4521E581-CC1DDD87-A26CEF18"
+        },
+        {
+          "ParameterName": "Rock_01 - Color",
+          "ParameterValue": {
+            "R": 0.32,
+            "G": 0.32,
+            "B": 0.32,
+            "A": 1.0,
+            "Hex": "999999"
+          },
+          "ExpressionGUID": "269D1ECB-4521E581-CC1DDD87-A26CEF18"
+        }
+      ]
+    }
+  }
+}

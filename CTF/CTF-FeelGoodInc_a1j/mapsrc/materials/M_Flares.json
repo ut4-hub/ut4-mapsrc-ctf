@@ -1,0 +1,56 @@
+{
+  "name": "M_Flares",
+  "target": "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_Flares",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/T_EFX_Soft_Light.T_EFX_Soft_Light"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Flares",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flares:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_Flares.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "510C25DB-40A7B98D-99AA63B2-1FEB3B78"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "name": "M_EnergySwirl",
+  "target": "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_EnergySwirl",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/T_EFX_Energy_Swirl_03.T_EFX_Energy_Swirl_03",
+    "/Game/MegaUnreal/Actors/WeaponLocker/Assets/Particles/T_EFX_Energy_Tile_01.T_EFX_Energy_Tile_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EnergySwirl",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_35",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EnergySwirl:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_EnergySwirl.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EnergySwirl:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_EnergySwirl.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EnergySwirl:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_EnergySwirl.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EnergySwirl:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_EnergySwirl.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_EnergySwirl:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MegaUnreal/Actors/WeaponLocker/Assets/Particles/M_EnergySwirl.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0A75416E-4929E3C3-F5222C93-19A87F17"
+    }
+  }
+}

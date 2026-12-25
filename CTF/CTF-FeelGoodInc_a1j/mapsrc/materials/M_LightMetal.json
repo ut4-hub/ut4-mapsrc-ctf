@@ -1,0 +1,42 @@
+{
+  "name": "M_LightMetal",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Blueprint/M_LightMetal",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightMetal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_100"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightMetal:MaterialExpressionMaterialFunctionCall_100'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Blueprint/M_LightMetal.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B7133A63-460C20B9-6E8FCA95-1A854DFD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_City_BlueMetal01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_BlueMetal01.2"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "09E6E2B5-461A9593-537C0594-84DC71A6"
+    }
+  }
+}

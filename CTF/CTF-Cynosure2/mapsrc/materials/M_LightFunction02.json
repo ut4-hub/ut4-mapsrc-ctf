@@ -1,0 +1,52 @@
+{
+  "name": "M_LightFunction02",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/M_LightFunction02",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/T_DappledLight02_LF.T_DappledLight02_LF",
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/Cubemap_DappledLight01.Cubemap_DappledLight01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightFunction02",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightFunction02:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/M_LightFunction02.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightFunction02:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/M_LightFunction02.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "5F1860D9-4F7268EC-2245CB84-D972B0C7"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "light",
+  "target": "/Game/Cynosure/Meshes/light",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cynosure/Meshes/Ceiling_OfficeCeilingWithLightsDerelict_1k_d.Ceiling_OfficeCeilingWithLightsDerelict_1k_d"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "light",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'light:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Meshes/light.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "95469F87-4C1B58C9-51A262A7-94F815DD"
+    }
+  }
+}
