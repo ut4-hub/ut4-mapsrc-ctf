@@ -1,0 +1,78 @@
+{
+  "name": "M_Forge_Face_Sides",
+  "target": "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Face_Sides",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_ALL_ForgeFaceSides_D.T_ALL_ForgeFaceSides_D",
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_ALL_ForgeFaceSides_N.T_ALL_ForgeFaceSides_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Forge_Face_Sides",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_38",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_39",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Face_Sides:MaterialExpressionTextureSample_38'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Face_Sides.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Face_Sides:MaterialExpressionTextureSample_39'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Face_Sides.2"
+        }
+      ],
+      "StateId": "A20FE6D8-4EF50468-5A46F5A9-122EE203"
+    }
+  }
+}

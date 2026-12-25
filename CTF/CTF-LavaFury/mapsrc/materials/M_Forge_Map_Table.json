@@ -1,0 +1,110 @@
+{
+  "name": "M_Forge_Map_Table",
+  "target": "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Map_Table",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_MapTable_D.T_Forge_MapTable_D",
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_MapTable_M.T_Forge_MapTable_M",
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_MapTable_N.T_Forge_MapTable_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Forge_Map_Table",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_15",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Map_Table:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Map_Table.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Map_Table:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Map_Table.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Map_Table:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Map_Table.3"
+        }
+      ],
+      "StateId": "7E6D1129-482FE30E-ACFBBAB3-7E2C7918"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": "GREENBUMPER2",
+  "target": "/Game/Maps/industrial_assets/GREENBUMPER2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/industrial_assets/bumper_greenbumb_BaseColor.bumper_greenbumb_BaseColor",
+    "/Game/Maps/industrial_assets/bumper_greenbumb_Height.bumper_greenbumb_Height",
+    "/Game/Maps/industrial_assets/bumper_greenbumb_Metallic.bumper_greenbumb_Metallic",
+    "/Game/Maps/industrial_assets/bumper_greenbumb_Normal.bumper_greenbumb_Normal",
+    "/Game/Maps/industrial_assets/bumper_greenbumb_Roughness.bumper_greenbumb_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GREENBUMPER2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_120",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_122",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_124",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_123",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_121",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 320,
+      "EditorY": 112,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENBUMPER2:MaterialExpressionTextureSample_120'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENBUMPER2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENBUMPER2:MaterialExpressionTextureSample_121'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENBUMPER2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENBUMPER2:MaterialExpressionTextureSample_122'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENBUMPER2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENBUMPER2:MaterialExpressionTextureSample_123'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENBUMPER2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENBUMPER2:MaterialExpressionTextureSample_124'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENBUMPER2.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "99A0B786-44156CC0-99250C92-9474AD1E"
+    }
+  }
+}

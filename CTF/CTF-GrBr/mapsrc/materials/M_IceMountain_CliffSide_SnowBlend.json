@@ -1,0 +1,85 @@
+{
+  "name": "M_IceMountain_CliffSide_SnowBlend",
+  "target": "/Game/InfinityBladeIceLands/Environments/Ice/EXO_MountainSide/Materials/M_IceMountain_CliffSide_SnowBlend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeIceLands/Environments/Ice/EXO_MountainSide/Textures/T_FlameDungeon_Cliffside01_N.T_FlameDungeon_Cliffside01_N",
+    "/Game/InfinityBladeIceLands/Environments/Ice/EXO_MountainSide/Textures/T_FlameDungeon_Cliffside01_SNOW_D.T_FlameDungeon_Cliffside01_SNOW_D",
+    "/Game/InfinityBladeIceLands/Environments/Ice/EXO_MountainSide/Textures/T_FlameDungeon_Cliffside_Tile_Snow_D.T_FlameDungeon_Cliffside_Tile_Snow_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_IceMountain_CliffSide_SnowBlend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_IceMountain_CliffSide_SnowBlend:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeIceLands/Environments/Ice/EXO_MountainSide/Materials/M_IceMountain_CliffSide_SnowBlend.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_IceMountain_CliffSide_SnowBlend:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeIceLands/Environments/Ice/EXO_MountainSide/Materials/M_IceMountain_CliffSide_SnowBlend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_IceMountain_CliffSide_SnowBlend:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeIceLands/Environments/Ice/EXO_MountainSide/Materials/M_IceMountain_CliffSide_SnowBlend.3"
+        },
+        null,
+        null
+      ],
+      "StateId": "FA0532F7-48D3E8EB-599A0D86-F4E7347F"
+    }
+  }
+}

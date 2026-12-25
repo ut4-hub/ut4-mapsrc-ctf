@@ -1,0 +1,136 @@
+{
+  "name": "M_TechBit",
+  "target": "/Game/_Infiltrate/M_TechBit",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Infiltrate/T_TechBit_N.T_TechBit_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TechBit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBit:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBit.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBit:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBit.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TechBit:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBit.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "75C5F3E0-4EB1CABE-9D79A49A-D53352B3",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_ConcreteClean'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_ConcreteClean.2"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D0589B99-43321D19-95B8B5B8-E333A8FE"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-HAN21080105.mapsrc-bundle.tar.gz",
+ "files": 33,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5f250698bf6afb24c1f6f7db39a0a29bfea50908c1461fcb41c2e71d63c0a206",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-han21080105-v1"
+ },
+ "sha256": "88f207a6e2659692ff15e77be5011b39ac51eaf63a1f8bdb84e7cae0fb08aaed",
+ "size": 13293419
+}

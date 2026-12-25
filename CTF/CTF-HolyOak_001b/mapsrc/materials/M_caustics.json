@@ -1,0 +1,151 @@
+{
+  "name": "M_caustics",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_caustics",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise.T_BioNoise",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_DecalMask_Noise05.T_DecalMask_Noise05",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Translocator/Textures/T_Caustics_2.T_Caustics_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_caustics",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1424,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_caustics:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_caustics:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_caustics:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_caustics:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_caustics:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_caustics:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_caustics:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_caustics:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_caustics:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_caustics.8"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C55AD2A5-430D280F-DC32C885-6897955F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionBehindTranslucency'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindTranslucency"
+          }
+        },
+        {
+          "StateId": "488C2388-4E2B06EC-787D80AD-C4617C45",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionWithScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldPositionWithScale"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9813B1E0-4473050E-8C31BD8C-47347EBB"
+    }
+  }
+}

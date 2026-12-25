@@ -1,0 +1,62 @@
+{
+  "name": "M_Ivy2_Darker",
+  "target": "/Game/raster/THRALL/M_Ivy2_Darker",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ivy2_Darker",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ivy2'",
+        "ObjectPath": "UnrealTournament/Content/raster/THRALL/M_Ivy2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desat",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "117BC212-45C5C382-5A72D896-67910709"
+        },
+        {
+          "ParameterName": "DifMult",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "14BE31D4-46C7F4FC-B667C684-9C8FB865"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "1D619F06-41300527-EAA48C91-4C384B85"
+        },
+        {
+          "ParameterName": "RoughMult",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "19A715B5-48F09222-6982E88A-65E48969"
+        },
+        {
+          "ParameterName": "SpecMult",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "DC07627A-4FF3A9F6-DD48D08E-427C7B73"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.585,
+            "G": 0.533567,
+            "B": 0.348075,
+            "A": 1.0,
+            "Hex": "C9C19F"
+          },
+          "ExpressionGUID": "976925AF-4AAB67B3-3DF76B82-9D5818BB"
+        }
+      ]
+    }
+  }
+}

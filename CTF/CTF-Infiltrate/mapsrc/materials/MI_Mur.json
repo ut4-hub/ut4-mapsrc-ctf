@@ -1,0 +1,41 @@
+{
+  "name": "MI_Mur",
+  "target": "/Game/_Infiltrate/MI_Mur",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Mur",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Mur'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "TextureTile1",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "AFDB0555-41144D18-4FB9C2B9-B38C9730"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseTexCoordIndexParameter",
+        "value": true,
+        "overridden": true,
+        "guid": "BE29F92945153C41966EBA81E95B90F7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

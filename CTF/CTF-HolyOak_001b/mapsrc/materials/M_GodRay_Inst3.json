@@ -1,0 +1,42 @@
+{
+  "name": "M_GodRay_Inst3",
+  "target": "/Game/raster/nine/M_GodRay_Inst3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GodRay_Inst3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GodRay'",
+        "ObjectPath": "/Game/RestrictedAssets/Effects/GodRay/Materials/M_GodRay"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ContrastHigh",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "AECD144B-4EFDECEB-B0F1A5B3-0ACAD688"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.686275,
+            "B": 0.384314,
+            "A": 1.0,
+            "Hex": "FFD8A7"
+          },
+          "ExpressionGUID": "911022F5-4A855EF6-BB1D7584-C65ED104"
+        }
+      ]
+    }
+  }
+}

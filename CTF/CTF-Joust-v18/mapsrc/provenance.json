@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "barsam2",
+ "counts": {
+  "actors": 898,
+  "bundle_files": 803,
+  "exports": 3594,
+  "external_packages": 59,
+  "materials": 53
+ },
+ "exported_utc": "2026-12-25T05:26:55Z",
+ "map": "CTF-Joust-v18",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "6e4d8c28174a3d371aba968cc4f05352",
+  "name": "CTF-Joust-v18-WindowsNoEditor.pak",
+  "sha256": "9da9bae655eaf0a676bdc05db505ef01b52afdb440244af4370b5af0bbfc8713"
+ },
+ "source_url": "https://utcustomcontent.com/version/348/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

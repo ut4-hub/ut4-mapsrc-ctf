@@ -1,0 +1,166 @@
+{
+  "name": "M_LavaBomb_Interior",
+  "target": "/Game/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Environment/Lava_Assets/Materials/T_Lava_01_D.T_Lava_01_D",
+    "/Game/Elemental/Environment/Lava_Assets/Materials/T_LavaSurface_02_N.T_LavaSurface_02_N",
+    "/Game/Elemental/Environment/Lava_Assets/Materials/T_LavaSurface_03_D.T_LavaSurface_03_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LavaBomb_Interior",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_69",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LavaBomb_Interior:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LavaBomb_Interior:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LavaBomb_Interior:MaterialExpressionMaterialFunctionCall_111'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LavaBomb_Interior:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LavaBomb_Interior:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaBomb_Interior:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaBomb_Interior:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaBomb_Interior:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LavaBomb_Interior:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaBomb_Interior:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_LavaBomb_Interior.2"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "StateId": "E59E9E12-4CAE8A42-2C5902B5-734A7668"
+    }
+  }
+}

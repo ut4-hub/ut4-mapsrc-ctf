@@ -1,0 +1,150 @@
+{
+  "name": "M_TranslucentWater_Inst",
+  "target": "/Game/AL2/WaterPlane/Materials/M_TranslucentWater_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_TranslucentWater_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TranslucentWater'",
+        "ObjectPath": "UnrealTournament/Content/AL2/WaterPlane/Materials/M_TranslucentWater.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Variation Amount",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "D7D543CB-4431FCC7-71407D8C-06439E25"
+        },
+        {
+          "ParameterName": "Variation Blend Mult",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "6043AE55-4C4D2E38-3167A08D-DE255A36"
+        },
+        {
+          "ParameterName": "Variation Blend Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "18D1A913-4290DC48-4F78AE93-EFD5E514"
+        },
+        {
+          "ParameterName": "Variation Noise Scale",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "E54D7453-4DCED0A8-A46E158C-4DE66A5D"
+        },
+        {
+          "ParameterName": "Variation Noise Speed",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "90EE0CE7-4743997C-DE425B9B-646F01CA"
+        },
+        {
+          "ParameterName": "Variation Scale",
+          "ParameterValue": 2458.063,
+          "ExpressionGUID": "54DFDA34-40F51A21-ED7F37BE-3401280D"
+        },
+        {
+          "ParameterName": "Variation Speed",
+          "ParameterValue": 0.00885,
+          "ExpressionGUID": "89FEA978-4EAC4EB5-5FC788B3-885B9E41"
+        },
+        {
+          "ParameterName": "BaseOpacity",
+          "ParameterValue": 0.95,
+          "ExpressionGUID": "227DB311-46644171-4FAA619B-D62B93C8"
+        },
+        {
+          "ParameterName": "Depth Power",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "E110B58C-4DE0DD32-A88393BB-6975367D"
+        },
+        {
+          "ParameterName": "Main Roughness",
+          "ParameterValue": -0.345575,
+          "ExpressionGUID": "0382E7D4-4098156D-459B7EA1-885321DA"
+        },
+        {
+          "ParameterName": "Reflection Multiply",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "9796F359-4EC39E2C-CFCE7094-B97487C0"
+        },
+        {
+          "ParameterName": "Shore Depth",
+          "ParameterValue": 32.0,
+          "ExpressionGUID": "8A0D98AD-44009C38-04A68D95-EB87BB8A"
+        },
+        {
+          "ParameterName": "Variant Roughness",
+          "ParameterValue": -0.133186,
+          "ExpressionGUID": "3839AFD7-44959877-1E3B5888-2690A271"
+        },
+        {
+          "ParameterName": "Variation Noise",
+          "ParameterValue": 0.044248,
+          "ExpressionGUID": "55BBBB99-45DA1353-899483BF-DBEF6D74"
+        },
+        {
+          "ParameterName": "Water Depth",
+          "ParameterValue": 736.15924,
+          "ExpressionGUID": "34ACEEFC-47BB0E71-99EF30B7-E3474619"
+        },
+        {
+          "ParameterName": "Water Height",
+          "ParameterValue": 160.0,
+          "ExpressionGUID": "432D7DF5-454E82FA-CEB471A4-178D5DC7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WaterColor A",
+          "ParameterValue": {
+            "R": 0.1219,
+            "G": 0.182139,
+            "B": 0.23,
+            "A": 0.0,
+            "Hex": "627684"
+          },
+          "ExpressionGUID": "905FB956-47EEED2D-91C19697-5F8FB5A7"
+        },
+        {
+          "ParameterName": "WaterColor B",
+          "ParameterValue": {
+            "R": 0.53055,
+            "G": 0.655,
+            "B": 0.627415,
+            "A": 0.0,
+            "Hex": "C1D4D0"
+          },
+          "ExpressionGUID": "088EE849-4F3CC4FA-60D7A7A6-A76AA05F"
+        },
+        {
+          "ParameterName": "DeepWater",
+          "ParameterValue": {
+            "R": 0.664933,
+            "G": 1.0,
+            "B": 0.270164,
+            "A": 1.0,
+            "Hex": "D5FF8E"
+          },
+          "ExpressionGUID": "B86CDF4B-47B7D935-D0793A97-80C7151D"
+        },
+        {
+          "ParameterName": "ShallowWater",
+          "ParameterValue": {
+            "R": 0.85,
+            "G": 1.0,
+            "B": 0.988411,
+            "A": 1.0,
+            "Hex": "EEFFFE"
+          },
+          "ExpressionGUID": "3E66BC21-42FA9464-82989495-66431B1B"
+        }
+      ]
+    }
+  }
+}

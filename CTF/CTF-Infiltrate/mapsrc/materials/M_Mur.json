@@ -1,0 +1,424 @@
+{
+  "name": "M_Mur",
+  "target": "/Game/_Infiltrate/M_Mur",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Aly/T_ConcreteGrime01_D.T_ConcreteGrime01_D",
+    "/Game/_Infiltrate/T_Mur_M.T_Mur_M",
+    "/Game/_Infiltrate/T_Mur_N.T_Mur_N",
+    "/Game/_Infiltrate/T_WetWall.T_WetWall",
+    "/Game/RestrictedAssets/Environments/Outside/MaterialLayers/Textures/Wet/T_Environment_Materials_Wet_Wall.T_Environment_Materials_Wet_Wall"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Mur",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -256,
+      "EditorY": 256,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_98'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_124'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_126'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_58'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_125'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_123'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_115'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_55'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_118'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_99'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mur:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_96'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_119'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_100'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Mur:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mur:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mur:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Mur:MaterialExpressionMaterialFunctionCall_107'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mur:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_56'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mur:MaterialExpressionTextureSample_59'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Mur.28"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8EDB22FA-46340DE8-3359609B-697BC94E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_NormalBlend'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_NormalBlend"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "8138FD16-4BBC1B41-E3216D88-95ABBA16",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Stain'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Stain"
+          }
+        },
+        {
+          "StateId": "5C91E610-4C3357CC-4B368FA9-23DD7636",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_VertexBlend'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_VertexBlend.1"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "5C91E610-4C3357CC-4B368FA9-23DD7636",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_VertexBlend'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_VertexBlend.1"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
+          }
+        },
+        {
+          "StateId": "E501BCC8-489322D3-846513A5-87BCDADE",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_LightMetal'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_LightMetal.9"
+          }
+        },
+        {
+          "StateId": "91054533-47778FC5-AF48D9BB-C57CB2CB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_Standard'",
+            "ObjectPath": "UnrealTournament/Content/Global/MaterialFunctions/MaterialLayerConstructors/MLC_Standard.4"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "291252A2-4E7E8BA0-E810D18E-F15C6DF8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "UnrealTournament/Content/Global/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime.3"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "CBD2AFF4-472D656A-68B82BBE-19F08D4B",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Blank'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_Blank.5"
+          }
+        },
+        {
+          "StateId": "CAC5FEDD-493425B2-0A5F30BB-501D7852",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BreakBaseColor'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakBaseColor"
+          }
+        },
+        {
+          "StateId": "1EFF3EB2-4C70B1B9-F4F5719A-5716FA90",
+          "Function": {
+            "ObjectName": "MaterialFunction'MetallicShading'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Shading/MetallicShading.0"
+          }
+        },
+        {
+          "StateId": "4E6BD460-492C3427-4C88C0AC-9CC75FE2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_OverrideBaseColor'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideBaseColor"
+          }
+        },
+        {
+          "StateId": "F5677C91-4EF085BC-50A671B3-EB6E56F7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TexCoordIndex'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/MF_TexCoordIndex.0"
+          }
+        },
+        {
+          "StateId": "75C5F3E0-4EB1CABE-9D79A49A-D53352B3",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_ConcreteClean'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_ConcreteClean.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5CFBF902-43D05BD5-819388BC-34D38F79"
+    }
+  }
+}

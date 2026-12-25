@@ -1,0 +1,188 @@
+{
+  "name": "M_Metal_Interactive",
+  "target": "/Game/Assets/Materials/M_Metal_Interactive",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/DUPLICATES/T_Grime_D.T_Grime_D",
+    "/Game/Assets/DUPLICATES/T_Metal_Painted01_D.T_Metal_Painted01_D",
+    "/Game/Assets/DUPLICATES/T_Metal_Painted01_N.T_Metal_Painted01_N",
+    "/Game/Assets/Textures/T_Water_N.T_Water_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Metal_Interactive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'Metal'",
+        "ObjectPath": "UnrealTournament/Content/Assets/PhysicalMaterials/Metal.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_Interactive:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_Interactive:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_Interactive:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_Interactive:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_Interactive:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_Interactive:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_Interactive:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_Interactive:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_Interactive:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Metal_Interactive.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "49866030-4D062F29-0CFE4484-2D4364E4"
+    }
+  }
+}

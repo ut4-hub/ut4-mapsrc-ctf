@@ -1,0 +1,288 @@
+{
+  "name": "Ground_ParallaxDeadGrass",
+  "target": "/Game/raster/THRALL/Materials/Ground_ParallaxDeadGrass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground_03.T_Ground_03",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground_03_H.T_Ground_03_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground_03_N.T_Ground_03_N",
+    "/Game/RestrictedAssets/Environments/Tuba/Textures/T_DeadGrass_D.T_DeadGrass_D",
+    "/Game/RestrictedAssets/Environments/Tuba/Textures/T_DeadGrass_N.T_DeadGrass_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ground_ParallaxDeadGrass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 672,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Ground_ParallaxDeadGrass:MaterialExpressionQualitySwitch_12'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Ground_ParallaxDeadGrass:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Ground_ParallaxDeadGrass:MaterialExpressionQualitySwitch_15'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ground_ParallaxDeadGrass:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Ground_ParallaxDeadGrass:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Ground_ParallaxDeadGrass:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Ground_ParallaxDeadGrass:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Ground_ParallaxDeadGrass:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ground_ParallaxDeadGrass:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Ground_ParallaxDeadGrass:MaterialExpressionQualitySwitch_16'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ground_ParallaxDeadGrass:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ground_ParallaxDeadGrass:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ground_ParallaxDeadGrass:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ground_ParallaxDeadGrass:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Ground_ParallaxDeadGrass:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground_ParallaxDeadGrass:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Ground_ParallaxDeadGrass.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "61E7CC48-4E52A79C-D50874B3-FB3A947C"
+    }
+  }
+}

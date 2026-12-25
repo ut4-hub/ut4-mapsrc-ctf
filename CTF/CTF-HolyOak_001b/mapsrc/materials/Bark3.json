@@ -1,0 +1,102 @@
+{
+  "name": "Bark3",
+  "target": "/Game/raster/THRALL/Materials/Bark3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/raster/THRALL/Textures/IvyTestA.IvyTestA",
+    "/Game/raster/THRALL/Textures/IvyTestN.IvyTestN"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Bark3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 80,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bark3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Bark3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bark3:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/Bark3.2"
+        },
+        null,
+        null
+      ],
+      "StateId": "C8A2569D-410EC190-4853B585-8065DD5F"
+    }
+  }
+}

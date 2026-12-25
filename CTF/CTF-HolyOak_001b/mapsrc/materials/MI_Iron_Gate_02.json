@@ -1,0 +1,69 @@
+{
+  "name": "MI_Iron_Gate_02",
+  "target": "/Game/raster/THRALL/Materials/MI_Iron_Gate_02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Iron_Gate_02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Iron_Gate_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Gate/M_Iron_Gate_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "ContactValue",
+          "ParameterValue": 2.2,
+          "ExpressionGUID": "55E5354C-4858794A-3ED53EB7-5CFC4998"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ContactTint",
+          "ParameterValue": {
+            "R": 0.14,
+            "G": 0.069598,
+            "B": 0.014778,
+            "A": 0.0,
+            "Hex": "684A20"
+          },
+          "ExpressionGUID": "CF794F1D-4A37FA88-52B66D8D-E6E27CAB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Simple Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "D312EEB24CD8FE585E055FB4CF5A7BF6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

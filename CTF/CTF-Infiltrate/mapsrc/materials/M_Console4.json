@@ -1,0 +1,67 @@
+{
+  "name": "M_Console4",
+  "target": "/Game/_Infiltrate/M_Console4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Console4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Console3'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Console3.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "79AF7CE8-4BBD572A-BE744182-763A9053"
+        },
+        {
+          "ParameterName": "Emissive Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "79770D3E-47313939-FB2B00A3-4F60B2F7"
+        },
+        {
+          "ParameterName": "PannerSpeed",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A3629ADC-4B4C53B2-46590087-A3355B78"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColour",
+          "ParameterValue": {
+            "R": 0.35,
+            "G": 0.4,
+            "B": 0.35,
+            "A": 1.0,
+            "Hex": "A0AAA0"
+          },
+          "ExpressionGUID": "975030FD-40F864E9-39B171A1-BC296CED"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Mask channels",
+        "r": true,
+        "g": true,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "616B5E28446CA43AAFDC5CBDD67792AD"
+      }
+    ]
+  }
+}

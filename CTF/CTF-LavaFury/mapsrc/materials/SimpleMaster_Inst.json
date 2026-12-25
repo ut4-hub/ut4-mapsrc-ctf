@@ -1,0 +1,17 @@
+{
+  "name": "SimpleMaster_Inst",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/SimpleMaster_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "SimpleMaster_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'SimpleMaster'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.0"
+      }
+    }
+  }
+}

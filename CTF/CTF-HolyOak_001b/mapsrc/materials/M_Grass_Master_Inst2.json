@@ -1,0 +1,79 @@
+{
+  "name": "M_Grass_Master_Inst2",
+  "target": "/Game/raster/THRALL/Materials/M_Grass_Master_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Grass_Master_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Grass_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Foliage/Grass/M_Grass_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "84ACAD55-411F6DBE-ED0EC88C-F36FEAD6"
+        },
+        {
+          "ParameterName": "SpecularAmount",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "5E7F1EF1-43FBF712-6E8C2FAA-AF27F67F"
+        },
+        {
+          "ParameterName": "StaticWPOHigh",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "84A09B65-4935BCFF-76276D9E-AB913EE5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B1820CD4-456496FE-3E9F06A5-6CFBAE72"
+        },
+        {
+          "ParameterName": "WPOWaveAmounttXYZ",
+          "ParameterValue": {
+            "R": 10.0,
+            "G": 10.0,
+            "B": 5.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "2EE13EE0-42993B1E-14259287-86ADADEE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseWPOWaves",
+        "value": true,
+        "overridden": true,
+        "guid": "9E509B6E4072727BCDBB06BB27B05169"
+      }
+    ],
+    "componentMasks": []
+  }
+}

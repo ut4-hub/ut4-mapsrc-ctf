@@ -1,0 +1,95 @@
+{
+  "name": "arrow_sign_Mat",
+  "target": "/Game/Lavafury_content/arrow_sign_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Lavafury_content/arrow-red.arrow-red"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "arrow_sign_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 32,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'arrow_sign_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Lavafury_content/arrow_sign_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'arrow_sign_Mat:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Lavafury_content/arrow_sign_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'arrow_sign_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Lavafury_content/arrow_sign_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BC2CD27B-4BB30DF3-729CBF93-0DE3012A"
+    }
+  }
+}

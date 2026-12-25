@@ -1,0 +1,108 @@
+{
+  "name": "Metal_LeadRough_small",
+  "target": "/Game/GTFreeMaterials/Materials/Metal_LeadRough_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GTFreeMaterials/Textures/Metal_LeadRough/Metal_LeadRough_2k_alb_small.Metal_LeadRough_2k_alb_small",
+    "/Game/GTFreeMaterials/Textures/Metal_LeadRough/Metal_LeadRough_2k_g_small.Metal_LeadRough_2k_g_small",
+    "/Game/GTFreeMaterials/Textures/Metal_LeadRough/Metal_LeadRough_2k_h_small.Metal_LeadRough_2k_h_small",
+    "/Game/GTFreeMaterials/Textures/Metal_LeadRough/Metal_LeadRough_2k_s_small.Metal_LeadRough_2k_s_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_LeadRough_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_58",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_24",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_99",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_LeadRough_small:MaterialExpressionTextureSample_99'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_LeadRough_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_LeadRough_small:MaterialExpressionTextureSample_97'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_LeadRough_small.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_LeadRough_small:MaterialExpressionTextureSample_98'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_LeadRough_small.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_LeadRough_small:MaterialExpressionTextureSample_101'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_LeadRough_small.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DF221719-4991D22E-7972998A-A163C02E"
+    }
+  }
+}

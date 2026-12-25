@@ -1,0 +1,111 @@
+{
+  "name": "MI_Sky",
+  "target": "/Game/_Infiltrate/MI_Sky",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Sky",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Sky_Panning_Clouds2'",
+        "ObjectPath": "/Engine/EngineSky/M_Sky_Panning_Clouds2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Cloud speed",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "83298BDD-42D55C9B-ABAD4486-3ED07F16"
+        },
+        {
+          "ParameterName": "NoisePower1",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D90C962F-4A5CBBD2-104F2EAC-EC190702"
+        },
+        {
+          "ParameterName": "NoisePower2",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "868C9A27-412C65F6-3C7D63A4-FACA5D61"
+        },
+        {
+          "ParameterName": "Cloud opacity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "94FEEF01-47BB5DB8-E416CDA1-49721809"
+        },
+        {
+          "ParameterName": "Stars brightness",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "3C60315C-4A508C09-CC678CB6-A3057918"
+        },
+        {
+          "ParameterName": "Sun brightness",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "D00867C8-43F5B27E-65FDA49C-A89BB2E9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Cloud color",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 0.05,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "7C3F00"
+          },
+          "ExpressionGUID": "0A4AB9F2-4C0D22C5-23D1F98E-E1E8415E"
+        },
+        {
+          "ParameterName": "Overall Color",
+          "ParameterValue": {
+            "R": 0.9,
+            "G": 1.0,
+            "B": 0.9,
+            "A": 0.0,
+            "Hex": "F4FFF4"
+          },
+          "ExpressionGUID": "FE10B63B-4B1AE188-D64D879C-955D6924"
+        },
+        {
+          "ParameterName": "Zenith Color",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.6,
+            "B": 0.4,
+            "A": 1.0,
+            "Hex": "95CCAA"
+          },
+          "ExpressionGUID": "AAE7CA09-43A7555C-C449108A-A5CDAFD7"
+        },
+        {
+          "ParameterName": "Light direction",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": -0.3,
+            "B": -1.2,
+            "A": 1.0,
+            "Hex": "950000"
+          },
+          "ExpressionGUID": "3B575344-4B29634F-FBF294B6-A825EAED"
+        },
+        {
+          "ParameterName": "Sun color",
+          "ParameterValue": {
+            "R": 0.8,
+            "G": 1.0,
+            "B": 0.953,
+            "A": 1.0,
+            "Hex": "E8FFFA"
+          },
+          "ExpressionGUID": "65565943-45402B37-C6737B92-C13F7579"
+        }
+      ]
+    }
+  }
+}

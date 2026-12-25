@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "FX",
+ "counts": {
+  "actors": 2265,
+  "bundle_files": 415,
+  "exports": 10282,
+  "external_packages": 86,
+  "materials": 46
+ },
+ "exported_utc": "2026-12-25T05:26:25Z",
+ "map": "CTF-HighScraper-V01",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "67388f7cb38965f5a7f98ce769b5a78d",
+  "name": "CTF-HighScraper-V01-WindowsNoEditor.pak",
+  "sha256": "8fd9bc3bccdd81a0b1d941bfa6dd84277d859f947b68850c8eb5aba51b090e89"
+ },
+ "source_url": "https://utcustomcontent.com/version/5179/file",
+ "title": "CTF-HighScraper-V01",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,121 @@
+{
+  "name": "GREENSUPPORT",
+  "target": "/Game/Maps/industrial_assets/GREENSUPPORT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/industrial_assets/pillaro1_greensupport_BaseColor.pillaro1_greensupport_BaseColor",
+    "/Game/Maps/industrial_assets/pillaro1_greensupport_Height.pillaro1_greensupport_Height",
+    "/Game/Maps/industrial_assets/pillaro1_greensupport_Metallic.pillaro1_greensupport_Metallic",
+    "/Game/Maps/industrial_assets/pillaro1_greensupport_Normal.pillaro1_greensupport_Normal",
+    "/Game/Maps/industrial_assets/pillaro1_greensupport_Roughness.pillaro1_greensupport_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GREENSUPPORT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_95",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_97",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_99",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_98",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_96",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENSUPPORT:MaterialExpressionTextureSample_95'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENSUPPORT.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENSUPPORT:MaterialExpressionTextureSample_96'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENSUPPORT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENSUPPORT:MaterialExpressionTextureSample_97'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENSUPPORT.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENSUPPORT:MaterialExpressionTextureSample_98'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENSUPPORT.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENSUPPORT:MaterialExpressionTextureSample_99'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENSUPPORT.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AD9D7966-43B22B16-C337B9A6-CC08DC55"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Grendel.mapsrc-bundle.tar.gz",
+ "files": 271,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:19a3f4115c44a8759308f5437c92f5f93b8ff5b07732eafa70d4588a16b06f29",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-grendel-v1"
+ },
+ "sha256": "76b2026b86d97257adb03162dfbdff0ba440b25929bda961006cd12a6c0122cd",
+ "size": 62968448
+}

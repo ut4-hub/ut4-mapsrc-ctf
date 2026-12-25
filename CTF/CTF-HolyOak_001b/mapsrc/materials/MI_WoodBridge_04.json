@@ -1,0 +1,91 @@
+{
+  "name": "MI_WoodBridge_04",
+  "target": "/Game/raster/THRALL/Materials/MI_WoodBridge_04",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WoodBridge_04",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WoodBridge_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Wood/M_WoodBridge_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "WaterDarken",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BE47B7A9-4CBFCD98-58E9A983-D2A6101D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtOverlay",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B7A3D3E7-4DBAF8AF-E5365C88-02B3B6E8"
+        },
+        {
+          "ParameterName": "Wood1Tint",
+          "ParameterValue": {
+            "R": 0.535,
+            "G": 0.535,
+            "B": 0.535,
+            "A": 1.0,
+            "Hex": "C2C2C2"
+          },
+          "ExpressionGUID": "AE4FF2D4-4F0C3D5B-736CF69E-C0AC9ABC"
+        },
+        {
+          "ParameterName": "Wood2Tint",
+          "ParameterValue": {
+            "R": 0.355,
+            "G": 0.312212,
+            "B": 0.223841,
+            "A": 1.0,
+            "Hex": "A19882"
+          },
+          "ExpressionGUID": "3912ACC9-41BB5552-89414FA7-0FB558AA"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

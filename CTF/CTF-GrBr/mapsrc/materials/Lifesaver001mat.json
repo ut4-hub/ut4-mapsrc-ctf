@@ -1,0 +1,122 @@
+{
+  "name": "Lifesaver001mat",
+  "target": "/Game/ZMESHES/ZMATERIALS/Lifesaver001mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/lifesaver002_DefaultMaterial_BaseColor.lifesaver002_DefaultMaterial_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/lifesaver002_DefaultMaterial_Height.lifesaver002_DefaultMaterial_Height",
+    "/Game/ZMESHES/ZMATERIALS/lifesaver002_DefaultMaterial_Metallic.lifesaver002_DefaultMaterial_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/lifesaver002_DefaultMaterial_Normal.lifesaver002_DefaultMaterial_Normal",
+    "/Game/ZMESHES/ZMATERIALS/lifesaver002_DefaultMaterial_Roughness.lifesaver002_DefaultMaterial_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Lifesaver001mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_85",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_87",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_88",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_86",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EditorX": 144,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lifesaver001mat:MaterialExpressionTextureSample_85'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Lifesaver001mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lifesaver001mat:MaterialExpressionTextureSample_86'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Lifesaver001mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lifesaver001mat:MaterialExpressionTextureSample_87'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Lifesaver001mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lifesaver001mat:MaterialExpressionTextureSample_88'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Lifesaver001mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lifesaver001mat:MaterialExpressionTextureSample_89'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Lifesaver001mat.5"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4D01149C-49EBF01D-C062818C-668ADB63"
+    }
+  }
+}

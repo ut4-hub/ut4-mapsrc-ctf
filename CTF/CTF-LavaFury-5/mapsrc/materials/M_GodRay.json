@@ -1,0 +1,214 @@
+{
+  "name": "M_GodRay",
+  "target": "/Game/Environment/Blueprints/Lightshaft/M_GodRay",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Environment/Blueprints/Lightshaft/T_GodRay_Mask01.T_GodRay_Mask01",
+    "/Game/Environment/Textures/Noise/TilingNoise02.TilingNoise02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GodRay",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 528,
+      "EditorY": 640,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_GodRay:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GodRay:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GodRay:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GodRay:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GodRay:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GodRay:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GodRay:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GodRay:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GodRay:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GodRay:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GodRay:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "ECE951FC-4C7C5272-6BF3A8A4-4A98443F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SplineThicken'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SplineThicken.8"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "2C0AFCEF-4B67951F-85943A89-8827DBDF",
+          "Function": {
+            "ObjectName": "MaterialFunction'TangentBasis'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/TangentBasis.0"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "StateId": "DC9B95C9-4E2FAD9E-C3496D97-71C0FF59"
+    }
+  }
+}

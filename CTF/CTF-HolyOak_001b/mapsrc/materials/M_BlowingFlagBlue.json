@@ -1,0 +1,37 @@
+{
+  "name": "M_BlowingFlagBlue",
+  "target": "/Game/raster/THRALL/Materials/M_BlowingFlagBlue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BlowingFlagBlue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BlowingFlag2'",
+        "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/M_BlowingFlag2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Flag Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "0000FF"
+          },
+          "ExpressionGUID": "6ABCC6FB-497A611B-B2723892-AB5675C0"
+        }
+      ]
+    }
+  }
+}

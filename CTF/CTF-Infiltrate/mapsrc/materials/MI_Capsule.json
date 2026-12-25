@@ -1,0 +1,58 @@
+{
+  "name": "MI_Capsule",
+  "target": "/Game/_Infiltrate/MI_Capsule",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Capsule",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Barrel'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Barrel.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "8866E940-466CE281-7F87F4B0-8E2DE7BD"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "3E6E6911-479356E2-B5FADF9D-D66485A6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Couleur",
+          "ParameterValue": {
+            "R": 4.0,
+            "G": 4.0,
+            "B": 4.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "063E20A3-490F6D7F-BAE5DCAC-5E3B65B7"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "89F0BE79-473368FF-F0CD2B97-19F943C3"
+        }
+      ]
+    }
+  }
+}

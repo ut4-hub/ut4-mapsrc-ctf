@@ -1,0 +1,68 @@
+{
+  "name": "M_Cave_Rock_Small_Inst2_Snow_Inst_02",
+  "target": "/Game/Environment/Materials/Rock/M_Cave_Rock_Small_Inst2_Snow_Inst_02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Rock_Small_Inst2_Snow_Inst_02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Cave_Rock_Small_Inst2_Snow_Inst'",
+        "ObjectPath": "UnrealTournament/Content/Environment/Materials/Rock/M_Cave_Rock_Small_Inst2_Snow_Inst.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "CoreDarkness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "97E3A29A-42BCB65B-48AAA596-1782E8F7"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FE2F238B-450C20AD-5810749F-C9B4127D"
+        },
+        {
+          "ParameterName": "EdgeBrightness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "01378D15-4CC377D3-3698799A-45ECDE3F"
+        },
+        {
+          "ParameterName": "SnowBlendFactor",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "54933E08-4B9C9BFB-246B40A0-2572C97D"
+        },
+        {
+          "ParameterName": "Diffuse Brightness",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "873275BE-45C96EB2-1EDF38BA-00601BD5"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "SnowVertexBlend",
+        "value": true,
+        "overridden": true,
+        "guid": "7ECA908D4C9AFA486ADCF3AAF694DD9D"
+      },
+      {
+        "name": "SnowBlend",
+        "value": true,
+        "overridden": true,
+        "guid": "1773D66B4478B7EB5EF140BFA14DB41A"
+      },
+      {
+        "name": "Ice",
+        "value": true,
+        "overridden": true,
+        "guid": "E2AA4E1F456BFDDBFB5F9A92EF70EBD8"
+      }
+    ],
+    "componentMasks": []
+  }
+}

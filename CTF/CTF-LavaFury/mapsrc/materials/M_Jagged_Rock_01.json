@@ -1,0 +1,84 @@
+{
+  "name": "M_Jagged_Rock_01",
+  "target": "/Game/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Jagged_Rock_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Jagged_Rock_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Jagged_Rock'",
+        "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Jagged_Rock.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseNormalIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "15242887-41552457-6A01138B-337456C5"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C3834E95-47DE8F3E-2601318D-D9711826"
+        },
+        {
+          "ParameterName": "CoreDarkness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "97E3A29A-42BCB65B-48AAA596-1782E8F7"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FE2F238B-450C20AD-5810749F-C9B4127D"
+        },
+        {
+          "ParameterName": "EgeBrightness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "01378D15-4CC377D3-3698799A-45ECDE3F"
+        },
+        {
+          "ParameterName": "Falloff",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "17181BDC-452E8488-4EF8DEA5-3C0E177A"
+        },
+        {
+          "ParameterName": "SnowSpecular",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "62DDF59C-4725EF26-198DEBA3-4239A59A"
+        },
+        {
+          "ParameterName": "UpIntensity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "1EF0F640-4D223CD2-A9E6AEAF-620980E2"
+        },
+        {
+          "ParameterName": "VertexNormalInfluence",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "07B2BE04-4548EB65-5B3CB0AB-DC475611"
+        },
+        {
+          "ParameterName": "SpecularBlendsOutNormal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "3E7A3662-48054116-6B30DB8F-8E94C8A4"
+        },
+        {
+          "ParameterName": "SpecularIntensity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "03EE8B45-48C16CD0-7BEED5BF-BAC133A7"
+        },
+        {
+          "ParameterName": "SpecularPower",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "9E55EB1C-49D97B4C-8B79488B-149CCEE2"
+        },
+        {
+          "ParameterName": "SPower",
+          "ParameterValue": 11.0,
+          "ExpressionGUID": "3A6BF34A-4FA2141D-AD025698-9426B28C"
+        }
+      ]
+    }
+  }
+}

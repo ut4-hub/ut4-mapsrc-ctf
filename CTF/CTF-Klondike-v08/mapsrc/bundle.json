@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Klondike-v08.mapsrc-bundle.tar.gz",
+ "files": 153,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:9d9b11dcb83ab732a9c872dfab98db37bab9f78eb20df2f1282e079243e7749a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-klondike-v08-v1"
+ },
+ "sha256": "0e13a021d59246f806ddea757d3584ec3f62b1e7dac214178ac632bead07510a",
+ "size": 79059233
+}

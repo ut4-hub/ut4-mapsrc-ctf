@@ -1,0 +1,82 @@
+{
+  "name": "M_CaveRock_01",
+  "target": "/Game/Elemental/Environment/Lava_Assets/Materials/M_CaveRock_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Environment/Lava_Assets/Materials/T_CaveRock_01_D.T_CaveRock_01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CaveRock_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CaveRock_01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Materials/M_CaveRock_01.1"
+        },
+        null
+      ],
+      "StateId": "8D571CCE-4913048C-481D539C-02F87844"
+    }
+  }
+}

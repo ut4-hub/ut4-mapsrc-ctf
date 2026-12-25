@@ -1,0 +1,87 @@
+{
+  "name": "MI_WallSection2",
+  "target": "/Game/_Infiltrate/MI_WallSection2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Infiltrate/T_WallSection2_D.T_WallSection2_D",
+    "/Game/_Infiltrate/T_WallSection2_N.T_WallSection2_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WallSection2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_WallSection1'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_WallSection1.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Power",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "79770D3E-47313939-FB2B00A3-4F60B2F7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallSection2_D'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/T_WallSection2_D.0"
+          },
+          "ExpressionGUID": "478B793E-4E6DCB25-5DB0FEB6-085C39D5"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": null,
+          "ExpressionGUID": "E813AD13-4A77CEC5-88F6349F-7490D516"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallSection2_N'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/T_WallSection2_N.0"
+          },
+          "ExpressionGUID": "C59BD89D-40950B91-C9D10CB4-D264CF21"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColour",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "975030FD-40F864E9-39B171A1-BC296CED"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Mask channels",
+        "r": true,
+        "g": true,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "616B5E28446CA43AAFDC5CBDD67792AD"
+      }
+    ]
+  }
+}

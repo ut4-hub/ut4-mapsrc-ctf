@@ -1,0 +1,42 @@
+{
+  "name": "M_Cave_Rock_Large_Inst_Wet",
+  "target": "/Game/Environment/Materials/Rock/M_Cave_Rock_Large_Inst_Wet",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Rock_Large_Inst_Wet",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Cave_Rock_Large_Inst'",
+        "ObjectPath": "UnrealTournament/Content/Environment/Materials/Rock/M_Cave_Rock_Large_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "WetDripsBlend",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "837F856F-45501683-ED8AE9BB-C7016E3E"
+        },
+        {
+          "ParameterName": "WetDripsScale",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "9E5736B6-47586E6F-A390858C-D1160B3B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WetDripsNormalBlend",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "D42E7A53-445D938F-CB8BEEA1-ECDF3836"
+        }
+      ]
+    }
+  }
+}

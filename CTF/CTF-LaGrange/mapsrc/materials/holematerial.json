@@ -1,0 +1,101 @@
+{
+  "name": "holematerial",
+  "target": "/Game/StarterContent/holematerial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Ground_Grass_D.T_Ground_Grass_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "holematerial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 688,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'holematerial:MaterialExpressionLandscapeLayerBlend_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'holematerial:MaterialExpressionLandscapeVisibilityMask_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'holematerial:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'holematerial:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'holematerial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'holematerial:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'holematerial:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'holematerial:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.4"
+        }
+      ],
+      "StateId": "BF213CC9-430A2617-19428889-F92B17C4"
+    }
+  }
+}

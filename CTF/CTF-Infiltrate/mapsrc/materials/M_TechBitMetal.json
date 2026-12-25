@@ -1,0 +1,295 @@
+{
+  "name": "M_TechBitMetal",
+  "target": "/Game/_Infiltrate/M_TechBitMetal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Infiltrate/T_TechBit_AN.T_TechBit_AN",
+    "/Game/_Infiltrate/T_TechBit_M.T_TechBit_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TechBitMetal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TechBitMetal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_103'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TechBitMetal:MaterialExpressionTextureSample_114'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_122'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_120'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_106'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_137'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_124'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_135'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_141'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_142'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_147'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TechBitMetal:MaterialExpressionMaterialFunctionCall_149'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TechBitMetal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TechBitMetal:MaterialExpressionTextureSample_106'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TechBitMetal:MaterialExpressionTextureSample_109'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TechBitMetal:MaterialExpressionTextureSample_112'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TechBitMetal:MaterialExpressionTextureSample_115'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_TechBitMetal.19"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "8EC0E730-45CEFC80-E76E02B8-9FDC70EB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_AO'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "5ACF4426-449F3118-AAAB7E9C-2444BD10",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Copper'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_Copper.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "EDB5E26A-4FD7610B-82D8D2A0-9692B7D9",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_GreyShiny'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_GreyShiny.2"
+          }
+        },
+        {
+          "StateId": "EA8719FE-4782BBCD-8AB5B39D-B6B3C36C",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_GreyGrime'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_GreyGrime.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "8E2131E0-43799AED-D5154693-EDACE955",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Rust01'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_Rust01.3"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "EDB5E26A-4FD7610B-82D8D2A0-9692B7D9",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_GreyShiny'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_GreyShiny.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D61A9891-466A16F3-CAC142AF-50DBF1EA"
+    }
+  }
+}

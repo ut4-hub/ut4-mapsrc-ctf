@@ -1,0 +1,79 @@
+{
+  "name": "M_Env_Fire_GrimStatue_small",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Engines/Materials/M_Env_Fire_GrimStatue_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Engines/Textures/T_Fire_GrimStatue1_D_small.T_Fire_GrimStatue1_D_small",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Engines/Textures/T_Fire_GrimStatue1_N_small.T_Fire_GrimStatue1_N_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Env_Fire_GrimStatue_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Env_Fire_GrimStatue_small:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Engines/Materials/M_Env_Fire_GrimStatue_small.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Env_Fire_GrimStatue_small:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Engines/Materials/M_Env_Fire_GrimStatue_small.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FF38812B-43AB7960-44249E87-A9F43068"
+    }
+  }
+}

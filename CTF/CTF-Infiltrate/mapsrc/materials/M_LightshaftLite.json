@@ -1,0 +1,117 @@
+{
+  "name": "M_LightshaftLite",
+  "target": "/Game/_Infiltrate/M_LightshaftLite",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_TilingNoise03.T_TilingNoise03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightshaftLite",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bTangentSpaceNormal": false,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightshaftLite:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_LightshaftLite.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightshaftLite:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_LightshaftLite.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightshaftLite:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_LightshaftLite.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightshaftLite:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_LightshaftLite.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightshaftLite:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_LightshaftLite.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BE0BBD02-4E483A54-0CF254A5-38CE51B9"
+    }
+  }
+}

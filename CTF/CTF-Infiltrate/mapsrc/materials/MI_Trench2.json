@@ -1,0 +1,34 @@
+{
+  "name": "MI_Trench2",
+  "target": "/Game/_Infiltrate/MI_Trench2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Trench2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Trench2'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Trench2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Modulate Roughness",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "E55CBF4E-47D82CE5-153CC590-332E9A5C"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "5BE8667F-45201783-05E63689-8622D24F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "MI_Ecran5",
+  "target": "/Game/_Infiltrate/MI_Ecran5",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/Blank_Normal.Blank_Normal",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Ecran5",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Ecran2'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/MI_Ecran2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefreshOnOff",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "94D8F8C5-4217F14C-2D44CCBF-E0927204"
+        },
+        {
+          "ParameterName": "Scale Y",
+          "ParameterValue": 3.65,
+          "ExpressionGUID": "D4712534-4F8171CE-E036499C-E67FF225"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'tut_hologlow'",
+            "ObjectPath": "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow"
+          },
+          "ExpressionGUID": "E377FC81-4AC87396-59CD6EB0-B4EF738D"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Blank_Normal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/Blank_Normal.0"
+          },
+          "ExpressionGUID": "1FE2BF9B-4E0C44BC-7F5CFDA9-0272B1C5"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base color",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.4,
+            "A": 1.0,
+            "Hex": "BCBCAA"
+          },
+          "ExpressionGUID": "5B7FFDA8-4B6A3B64-2A277080-2266506C"
+        },
+        {
+          "ParameterName": "Refresh color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "FD642A71-464757BD-D892E986-FEE5ABA2"
+        }
+      ]
+    }
+  }
+}

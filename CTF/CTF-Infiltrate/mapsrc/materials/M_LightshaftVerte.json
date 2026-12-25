@@ -1,0 +1,37 @@
+{
+  "name": "M_LightshaftVerte",
+  "target": "/Game/_Infiltrate/M_LightshaftVerte",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LightshaftVerte",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Lightshaft'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Lightshaft.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.8,
+            "G": 1.0,
+            "B": 0.952941,
+            "A": 1.0,
+            "Hex": "E8FFFA"
+          },
+          "ExpressionGUID": "4E6F8E00-4CC2CAAB-9FF85DA1-02881C06"
+        }
+      ]
+    }
+  }
+}

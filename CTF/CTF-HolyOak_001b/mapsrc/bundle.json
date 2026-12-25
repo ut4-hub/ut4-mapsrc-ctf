@@ -1,0 +1,13 @@
+{
+ "file": "CTF-HolyOak_001b.mapsrc-bundle.tar.gz",
+ "files": 461,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ac377797c70087936d4d2ba35f989009d1f27b6158199e7c049bb67a67dc668c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-holyoak_001b-v1"
+ },
+ "sha256": "c4dcbe9469f02b1c5e7b510cdd59182a47cbfc38b11f033f7db198671a8860c5",
+ "size": 213609343
+}

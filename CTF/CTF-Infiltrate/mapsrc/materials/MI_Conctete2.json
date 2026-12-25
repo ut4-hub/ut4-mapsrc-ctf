@@ -1,0 +1,33 @@
+{
+  "name": "MI_Conctete2",
+  "target": "/Game/_Infiltrate/MI_Conctete2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Conctete2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Conctete'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Conctete.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "A86354C0-4E950F6E-FD84B9B4-80313F13"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

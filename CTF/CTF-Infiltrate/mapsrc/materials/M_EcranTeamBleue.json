@@ -1,0 +1,49 @@
+{
+  "name": "M_EcranTeamBleue",
+  "target": "/Game/_Infiltrate/M_EcranTeamBleue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Pickups/Flags/Textures/UT_LogoBlue.UT_LogoBlue"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_EcranTeamBleue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_EcranTeam'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Team",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UT_LogoBlue'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Flags/Textures/UT_LogoBlue"
+          },
+          "ExpressionGUID": "9F8BDD4F-4C06E6B3-2217C9A0-FFB23C50"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Team color",
+          "ParameterValue": {
+            "R": 0.15,
+            "G": 0.5,
+            "B": 1.5,
+            "A": 1.0,
+            "Hex": "6CBCFF"
+          },
+          "ExpressionGUID": "A2B774E6-4C3A1A2D-C8D4AA85-C6FF5E61"
+        }
+      ]
+    }
+  }
+}

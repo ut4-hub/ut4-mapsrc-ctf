@@ -1,0 +1,17 @@
+{
+  "name": "holematerial_Inst",
+  "target": "/Game/StarterContent/holematerial_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "holematerial_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'holematerial'",
+        "ObjectPath": "UnrealTournament/Content/StarterContent/holematerial.0"
+      }
+    }
+  }
+}

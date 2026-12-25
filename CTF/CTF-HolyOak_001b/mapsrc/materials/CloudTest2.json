@@ -1,0 +1,207 @@
+{
+  "name": "CloudTest2",
+  "target": "/Game/raster/RESOURCES/CloudTest2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_SmokePuff_001.T_SmokePuff_001"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CloudTest2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "EditorX": 624,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'CloudTest2:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'CloudTest2:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'CloudTest2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'CloudTest2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'CloudTest2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'CloudTest2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'CloudTest2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'CloudTest2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'CloudTest2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'CloudTest2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'CloudTest2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/CloudTest2.11"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "D15C687E-4AE888A6-F0D8C593-86D9B422",
+          "Function": {
+            "ObjectName": "MaterialFunction'RayMarchHeightmap'",
+            "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/RayMarchHeightmap.9"
+          }
+        },
+        {
+          "StateId": "82036262-4644DDFB-64C77488-3A8C7C56",
+          "Function": {
+            "ObjectName": "MaterialFunction'BeersLaw'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Volumetrics/BeersLaw.0"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "B83EA93C-4A724757-EA152794-0B3F5A7B",
+          "Function": {
+            "ObjectName": "MaterialFunction'1Dto2DIndex'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/1Dto2DIndex.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "9986C174-4C52BA63-E94ED8A6-16EC33C0",
+          "Function": {
+            "ObjectName": "MaterialFunction'BoxIntersection'",
+            "ObjectPath": "UnrealTournament/Content/raster/RESOURCES/BoxIntersection.2"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E8C9F66B-4FF61366-37EC3B8E-CC8C9333"
+    }
+  }
+}

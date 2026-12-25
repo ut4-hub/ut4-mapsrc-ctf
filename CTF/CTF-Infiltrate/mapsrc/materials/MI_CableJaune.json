@@ -1,0 +1,37 @@
+{
+  "name": "MI_CableJaune",
+  "target": "/Game/_Infiltrate/MI_CableJaune",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CableJaune",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cable'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Cable.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.8,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFE800"
+          },
+          "ExpressionGUID": "90B94C7E-468BF617-7D0BC6A4-63F795D5"
+        }
+      ]
+    }
+  }
+}

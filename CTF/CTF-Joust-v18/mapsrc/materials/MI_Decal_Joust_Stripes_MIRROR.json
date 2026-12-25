@@ -1,0 +1,29 @@
+{
+  "name": "MI_Decal_Joust_Stripes_MIRROR",
+  "target": "/Game/EigeneDateien/Materials/Decals/Decals_Instances/MI_Decal_Joust_Stripes_MIRROR",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_Joust_Stripes_MIRROR",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Decal_shrap_Stripes_ROTATE_MIRROR'",
+        "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Decals/Decals_Instances/MI_Decal_shrap_Stripes_ROTATE_MIRROR.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "UTiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4B47EF86-41080BF2-C5A9BE9F-6AE6302A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

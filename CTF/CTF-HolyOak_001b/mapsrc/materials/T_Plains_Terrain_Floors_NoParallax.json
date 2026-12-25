@@ -1,0 +1,171 @@
+{
+  "name": "T_Plains_Terrain_Floors_NoParallax",
+  "target": "/Game/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/raster/THRALL/Textures/T_Plains_Terrain_Floors01_D.T_Plains_Terrain_Floors01_D",
+    "/Game/raster/THRALL/Textures/T_Plains_Terrain_Floors01_H.T_Plains_Terrain_Floors01_H",
+    "/Game/raster/THRALL/Textures/T_Plains_Terrain_Floors01_N.T_Plains_Terrain_Floors01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_D.T_ET_Dirt_Gravel_2_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N.T_ET_Dirt_Gravel_2_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_H.T_ET_Dirt_Gravel_H",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Aurora01_Noise.T_Aurora01_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Plains_Terrain_Floors_NoParallax",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 48,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionQualitySwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Plains_Terrain_Floors_NoParallax:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/T_Plains_Terrain_Floors_NoParallax.14"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0C933A19-48E2E7C7-697767B4-8ED9B674"
+    }
+  }
+}

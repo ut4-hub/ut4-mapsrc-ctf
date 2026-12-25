@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "tidu",
+ "counts": {
+  "actors": 3636,
+  "bundle_files": 461,
+  "exports": 17137,
+  "external_packages": 103,
+  "materials": 71
+ },
+ "exported_utc": "2026-12-25T05:26:34Z",
+ "map": "CTF-HolyOak_001b",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "928f3284165d6ab488eb541b2d2a293f",
+  "name": "CTF-HolyOak_001b-WindowsNoEditor.pak",
+  "sha256": "8cbe4e0f668996db212e551f7cfed65eb6fcb733b2604455016dfbf697bdf8c7"
+ },
+ "source_url": "https://utcustomcontent.com/version/523/file",
+ "title": "CTF-HolyOak",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

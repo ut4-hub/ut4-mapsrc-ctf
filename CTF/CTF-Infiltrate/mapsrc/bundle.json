@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Infiltrate.mapsrc-bundle.tar.gz",
+ "files": 911,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:04c9000957ad889768bfd66cddbb122a87eaef5d0e5ae4d123c0d0b5cd6aa02e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-infiltrate-v1"
+ },
+ "sha256": "2d9c4bda0edff1fc492b1446a398a7dcce023ccaa35e488f76cd75b32246d07d",
+ "size": 397587252
+}

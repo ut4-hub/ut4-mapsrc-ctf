@@ -1,0 +1,54 @@
+{
+  "name": "INST_CrabTrap_small",
+  "target": "/Game/MedievalDocks/Materials/INST_CrabTrap_small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MedievalDocks/Textures/CrabTrap_A_small.CrabTrap_A_small",
+    "/Game/MedievalDocks/Textures/CrabTrap_C_small.CrabTrap_C_small",
+    "/Game/MedievalDocks/Textures/CrabTrap_N_small.CrabTrap_N_small"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "INST_CrabTrap_small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader_Mat_small'",
+        "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-StandardShader_Mat_small.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CrabTrap_A_small'",
+            "ObjectPath": "UnrealTournament/Content/MedievalDocks/Textures/CrabTrap_A_small.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CrabTrap_C_small'",
+            "ObjectPath": "UnrealTournament/Content/MedievalDocks/Textures/CrabTrap_C_small.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CrabTrap_N_small'",
+            "ObjectPath": "UnrealTournament/Content/MedievalDocks/Textures/CrabTrap_N_small.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ]
+    }
+  }
+}

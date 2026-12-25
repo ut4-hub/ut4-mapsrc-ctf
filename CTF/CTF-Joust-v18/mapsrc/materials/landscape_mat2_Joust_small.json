@@ -1,0 +1,117 @@
+{
+  "name": "landscape_mat2_Joust_small",
+  "target": "/Game/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EigeneDateien/Materials/Landscape_Mat_Joust/T_Vista_Grass_D_small.T_Vista_Grass_D_small",
+    "/Game/EigeneDateien/Materials/Landscape_Mat_Joust/T_Vista_Grass_N_small.T_Vista_Grass_N_small",
+    "/Game/EigeneDateien/Materials/Landscape_Mat_Joust/Terrain_Mud_A_small.Terrain_Mud_A_small",
+    "/Game/EigeneDateien/Materials/Landscape_Mat_Joust/Terrain_Mud_N_small.Terrain_Mud_N_small",
+    "/Game/EigeneDateien/Materials/Landscape_Mat_Joust/Terrain_Rock_A_small.Terrain_Rock_A_small",
+    "/Game/EigeneDateien/Materials/Landscape_Mat_Joust/Terrain_Rock_N_small.Terrain_Rock_N_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "landscape_mat2_Joust_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 400,
+      "EditorY": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'landscape_mat2_Joust_small:MaterialExpressionLandscapeLayerBlend_2'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'landscape_mat2_Joust_small:MaterialExpressionLandscapeLayerBlend_3'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'landscape_mat2_Joust_small:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'landscape_mat2_Joust_small:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'landscape_mat2_Joust_small:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'landscape_mat2_Joust_small:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'landscape_mat2_Joust_small:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'landscape_mat2_Joust_small:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'landscape_mat2_Joust_small:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'landscape_mat2_Joust_small:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Landscape_Mat_Joust/landscape_mat2_Joust_small.10"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3F5E70D2-414D8CBB-2D3FA992-04FFA6DA"
+    }
+  }
+}

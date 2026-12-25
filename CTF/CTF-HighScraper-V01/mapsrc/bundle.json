@@ -1,0 +1,13 @@
+{
+ "file": "CTF-HighScraper-V01.mapsrc-bundle.tar.gz",
+ "files": 415,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5c6fe64568d0c6bdcbfbda0701f89b92ad08179f36cb6689f249225067eefd5d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-highscraper-v01-v1"
+ },
+ "sha256": "ab8d417042532f3f5efa08ea6617c7596f26b62d040eb3e44a835a8e60587c40",
+ "size": 243555801
+}

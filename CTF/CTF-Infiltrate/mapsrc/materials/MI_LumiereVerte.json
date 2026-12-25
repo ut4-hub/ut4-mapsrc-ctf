@@ -1,0 +1,37 @@
+{
+  "name": "MI_LumiereVerte",
+  "target": "/Game/_Infiltrate/MI_LumiereVerte",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_LumiereVerte",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Lumiere'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Lumiere.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 1.0,
+            "B": 0.5,
+            "A": 60.0,
+            "Hex": "BCFFBC"
+          },
+          "ExpressionGUID": "3AA46649-45E56AFE-7AFBF5A7-5CB3B782"
+        }
+      ]
+    }
+  }
+}

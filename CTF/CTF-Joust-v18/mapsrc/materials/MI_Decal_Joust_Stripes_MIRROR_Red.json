@@ -1,0 +1,42 @@
+{
+  "name": "MI_Decal_Joust_Stripes_MIRROR_Red",
+  "target": "/Game/EigeneDateien/Materials/Decals/Decals_Instances/MI_Decal_Joust_Stripes_MIRROR_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_Joust_Stripes_MIRROR_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Decal_Joust_Stripes_MIRROR'",
+        "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Decals/Decals_Instances/MI_Decal_Joust_Stripes_MIRROR.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "UTiling",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "4B47EF86-41080BF2-C5A9BE9F-6AE6302A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.686275,
+            "B": 0.376471,
+            "A": 1.0,
+            "Hex": "FFD8A5"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

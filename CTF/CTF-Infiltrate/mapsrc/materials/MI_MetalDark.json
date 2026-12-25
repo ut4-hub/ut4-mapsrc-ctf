@@ -1,0 +1,34 @@
+{
+  "name": "MI_MetalDark",
+  "target": "/Game/_Infiltrate/MI_MetalDark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_MetalDark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MetalDark'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_MetalDark.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Scale ML",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "E64E824D-4AF8C1C7-BB19139E-D6F94696"
+        },
+        {
+          "ParameterName": "Scale Tx",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "B42DE7EF-46D3FF8C-F801C79E-62A7F279"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

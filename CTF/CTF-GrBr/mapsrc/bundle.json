@@ -1,0 +1,13 @@
+{
+ "file": "CTF-GrBr.mapsrc-bundle.tar.gz",
+ "files": 755,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d05c6aab8af293e18698cf0e52a4b0a7e7dd9a7a0688273721c69a1611f30098",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-grbr-v1"
+ },
+ "sha256": "676e5238783223ae71190811a83392aad10f9ab0adce9b97b614641c9593c9a7",
+ "size": 361185506
+}

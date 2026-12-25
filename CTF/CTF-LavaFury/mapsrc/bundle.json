@@ -1,0 +1,13 @@
+{
+ "file": "CTF-LavaFury.mapsrc-bundle.tar.gz",
+ "files": 667,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:50f59813d7c489ede8b04937766e49518dc966fc02c6653fed6c0035c2c195b5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-lavafury-v1"
+ },
+ "sha256": "bf74d501fde98bb7694324bf549f6bdbec6d840a56f44a774f9627aa84050d95",
+ "size": 467851308
+}

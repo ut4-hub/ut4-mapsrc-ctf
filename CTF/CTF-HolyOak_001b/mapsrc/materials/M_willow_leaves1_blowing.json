@@ -1,0 +1,29 @@
+{
+  "name": "M_willow_leaves1_blowing",
+  "target": "/Game/raster/THRALL/Materials/M_willow_leaves1_blowing",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_willow_leaves1_blowing",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_willow_leaves1'",
+        "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/M_willow_leaves1.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "WindIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C202388F-4747AC05-A423AD80-3A92EBAE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

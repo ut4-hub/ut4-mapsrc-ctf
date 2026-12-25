@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Joust-v18.mapsrc-bundle.tar.gz",
+ "files": 803,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cfded6a46f3db8dc3089f6d57db235d31d106f71e27c27ed7cecf59fd6baf0ff",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-joust-v18-v1"
+ },
+ "sha256": "a54c967d6c2c46aa82ad44c9d755c325e961870b0d3ecb570b39c5db21a9a995",
+ "size": 219847981
+}

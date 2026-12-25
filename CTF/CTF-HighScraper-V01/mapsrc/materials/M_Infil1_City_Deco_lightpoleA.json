@@ -1,0 +1,30 @@
+{
+  "name": "M_Infil1_City_Deco_lightpoleA",
+  "target": "/Game/Env/Infil1_City_Decos/M_Infil1_City_Deco_lightpoleA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Infil1_City_Deco_lightpoleA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Infil1_City_Deco_lightpole'",
+        "ObjectPath": "UnrealTournament/Content/Env/Infil1_City_Decos/M_Infil1_City_Deco_lightpole.0"
+      },
+      "VectorParameterValues": [
+        {
+          "ParameterName": "LampColor",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 0.9908817,
+            "B": 0.5087719,
+            "A": 1.0,
+            "Hex": "FFFEBD"
+          },
+          "ExpressionGUID": "56E5DA2F-4A6AA60A-1C55A0BB-6E3443FF"
+        }
+      ]
+    }
+  }
+}

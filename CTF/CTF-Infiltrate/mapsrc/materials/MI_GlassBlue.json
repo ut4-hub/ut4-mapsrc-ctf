@@ -1,0 +1,53 @@
+{
+  "name": "MI_GlassBlue",
+  "target": "/Game/_Infiltrate/MI_GlassBlue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_GlassBlue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Glass.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.55,
+          "ExpressionGUID": "31FCDE99-44532FBE-66CE47A9-DF3FFF89"
+        },
+        {
+          "ParameterName": "SpecStrength",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "2BB7558F-4B400156-977D0DB9-0A146E33"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.05,
+            "G": 0.075,
+            "B": 0.2,
+            "A": 1.0,
+            "Hex": "3F4D7C"
+          },
+          "ExpressionGUID": "0D3B191B-43D95417-C640F8AE-E18201F2"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Subsurface",
+        "TwoSided": true
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Narayana",
+ "counts": {
+  "actors": 747,
+  "bundle_files": 143,
+  "exports": 6906,
+  "external_packages": 103,
+  "materials": 13
+ },
+ "exported_utc": "2026-12-25T05:27:08Z",
+ "map": "CTF-Lance",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "37c4d5bdfb429f60b8b9efe03489ef50",
+  "name": "CTF-Lance-WindowsNoEditor.pak",
+  "sha256": "c4991a95f74922a28d8a70669299e5eb3440d3d82c03f38d63b4dfc9d7d4fedb"
+ },
+ "source_url": "https://utcustomcontent.com/version/7369/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

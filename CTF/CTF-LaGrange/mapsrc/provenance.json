@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "SwayzeXpre55",
+ "counts": {
+  "actors": 655,
+  "bundle_files": 625,
+  "exports": 4093,
+  "external_packages": 27,
+  "materials": 14
+ },
+ "exported_utc": "2026-12-25T05:27:03Z",
+ "map": "CTF-LaGrange",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "971ec5e5c903a3bb4190486f4ef55959",
+  "name": "CTF-LaGrange-WindowsNoEditor.pak",
+  "sha256": "93b29f0e1e4a790bd8363f6f73e0ed13443e055dd8e51935c4eeafc50fbe5c50"
+ },
+ "source_url": "https://utcustomcontent.com/version/6006/file",
+ "title": "CTF-La Grange",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

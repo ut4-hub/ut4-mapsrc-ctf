@@ -1,0 +1,42 @@
+{
+  "name": "MI_LumJaune",
+  "target": "/Game/_Infiltrate/MI_LumJaune",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_LumJaune",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Emissive_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "94EE3E17-4385371A-63FA048F-79F467B2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.95,
+            "B": 0.85,
+            "A": 1.0,
+            "Hex": "FFFAEE"
+          },
+          "ExpressionGUID": "0294BC2C-481E5D83-856463BD-AB1FF08B"
+        }
+      ]
+    }
+  }
+}

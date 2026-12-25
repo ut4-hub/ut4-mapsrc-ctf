@@ -1,0 +1,41 @@
+{
+  "name": "TreeGlowingSpot2_Inst",
+  "target": "/Game/raster/THRALL/Materials/TreeGlowingSpot2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_DecalMask_Erosion02.T_DecalMask_Erosion02"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TreeGlowingSpot2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'TreeGlowingSpot'",
+        "ObjectPath": "UnrealTournament/Content/raster/THRALL/Materials/TreeGlowingSpot.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Power",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "6AC4D4AA-406B00A7-FC757E8A-FFB65F67"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DecalMask_Erosion02'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Decals/T_DecalMask_Erosion02.0"
+          },
+          "ExpressionGUID": "2744BC22-4A77DF7B-23BB4F80-D826FEF1"
+        }
+      ]
+    }
+  }
+}

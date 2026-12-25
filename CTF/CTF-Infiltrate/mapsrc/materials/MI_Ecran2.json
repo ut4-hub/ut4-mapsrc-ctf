@@ -1,0 +1,46 @@
+{
+  "name": "MI_Ecran2",
+  "target": "/Game/_Infiltrate/MI_Ecran2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Ecran2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Ecran'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Ecran.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Noise speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A50AF56A-48A51DE8-A034E787-4D7BF081"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base color",
+          "ParameterValue": {
+            "R": 0.75,
+            "G": 0.71,
+            "B": 0.53,
+            "A": 1.0,
+            "Hex": "E1DCC1"
+          },
+          "ExpressionGUID": "5B7FFDA8-4B6A3B64-2A277080-2266506C"
+        }
+      ]
+    }
+  }
+}

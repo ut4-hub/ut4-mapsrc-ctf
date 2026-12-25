@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Hackscanize.mapsrc-bundle.tar.gz",
+ "files": 67,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:6747c18a31e462e06f9db9eb1a00b3d82e597b56e1ffc68206fcf1823a485828",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-hackscanize-v1"
+ },
+ "sha256": "a57cda95a2cf9fb3bf34299f097d60767bd80d124533b37b3c1c422f2480cdf3",
+ "size": 9491683
+}

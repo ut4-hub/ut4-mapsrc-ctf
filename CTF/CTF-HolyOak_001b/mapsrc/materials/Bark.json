@@ -1,0 +1,111 @@
+{
+  "name": "Bark",
+  "target": "/Game/raster/Egg/Bark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/ElectricArc/Textures/TilingNoise06.TilingNoise06",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Meshes/Trees/ScotsPineBark_Detail_Tex.ScotsPineBark_Detail_Tex",
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/DouglasFirBark_Normal_Tex.DouglasFirBark_Normal_Tex",
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFirBark_Tex.DouglasFirBark_Tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Bark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bark:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Egg/Bark.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Bark:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/Egg/Bark.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Bark:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/Egg/Bark.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bark:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/Egg/Bark.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bark:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/Egg/Bark.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bark:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/Egg/Bark.6"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EDA22C70-45E32736-70B0B8AF-3046212C"
+    }
+  }
+}

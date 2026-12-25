@@ -1,0 +1,71 @@
+{
+  "name": "testmaterial",
+  "target": "/Game/StarterContent/testmaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Ground_Grass_D.T_Ground_Grass_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "testmaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 688,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'testmaterial:MaterialExpressionLandscapeLayerBlend_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/testmaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'testmaterial:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/testmaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'testmaterial:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/testmaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'testmaterial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/testmaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'testmaterial:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/testmaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'testmaterial:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/testmaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'testmaterial:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/testmaterial.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EE62A11E-470AD71E-35756A90-8C34A20E"
+    }
+  }
+}

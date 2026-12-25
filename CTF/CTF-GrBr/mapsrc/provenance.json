@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Genesislozenge",
+ "counts": {
+  "actors": 2099,
+  "bundle_files": 755,
+  "exports": 10442,
+  "external_packages": 28,
+  "materials": 69
+ },
+ "exported_utc": "2026-12-25T05:23:57Z",
+ "map": "CTF-GrBr",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f7e1d02ccbd00794e049dc452e0562f9",
+  "name": "CTF-GrBr-WindowsNoEditor.pak",
+  "sha256": "5ed90a994a702c2d5ba9d72b397520145b3e8deebfbdf5b90b985e045c976dad"
+ },
+ "source_url": "https://utcustomcontent.com/version/1323/file",
+ "title": "CTF-Greenbridge",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

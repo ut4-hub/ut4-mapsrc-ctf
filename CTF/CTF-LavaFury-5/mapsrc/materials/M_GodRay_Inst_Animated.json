@@ -1,0 +1,29 @@
+{
+  "name": "M_GodRay_Inst_Animated",
+  "target": "/Game/Environment/Blueprints/Lightshaft/M_GodRay_Inst_Animated",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GodRay_Inst_Animated",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GodRay'",
+        "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/Lightshaft/M_GodRay.0"
+      },
+      "bHasStaticPermutationResource": true
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Animated",
+        "value": true,
+        "overridden": true,
+        "guid": "AEB6F92E458B9FE9B5EB6B87FC2EAC90"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-LaGrange.mapsrc-bundle.tar.gz",
+ "files": 625,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ddbbc567175f241dc65f085d7bce16b577ea8727e203b100fc2a6bf7c21f4d7c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-lagrange-v1"
+ },
+ "sha256": "0840ae1f6d9b79514e44ac551929d4c8439100b2bf4083df5fc74bb710508ecf",
+ "size": 99269268
+}

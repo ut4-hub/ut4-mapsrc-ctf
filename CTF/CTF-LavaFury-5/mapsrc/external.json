@@ -1,0 +1,25 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"TextureCube","path":"/Engine/MapTemplates/Sky/SunsetAmbientCubemap"},
+  {"class":"SoundCue","path":"/Game/Audio/Lavafury_sounds/BThunder_wind4-44k_Cue"},
+  {"class":"SoundCue","path":"/Game/Audio/Lavafury_sounds/steamfx1-44k-44k_Cue"},
+  {"class":"ParticleSystem","path":"/Game/Effects/Particles/Fire/P_OrbGlowLights"},
+  {"class":"ParticleSystem","path":"/Game/Effects/Particles/Fire/P_TorchFire"},
+  {"class":"SkeletalMesh","path":"/Game/Elemental/Effects/FX_LavaBombs/SK_LavaBomb_01"},
+  {"class":"SoundCue","path":"/Game/Elemental/Sound/Fires/FirePitSmall_02_Cue"},
+  {"class":"SoundCue","path":"/Game/Elemental/Sound/Fires/FireTorch_Cue"},
+  {"class":"SoundCue","path":"/Game/Elemental/Sound/Winds/Wind_MildMountain_01_Cue"},
+  {"class":"SoundCue","path":"/Game/Lavafury_content/UT-Sounds/lavaflow_wav_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Audio/Ambient/MapSpecific/jumppadsound_Cue"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/CastleTrim/SM_Castle_ChainB"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/Torch/SM_Castle_Torch_WholeAngle"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/Wood/SM_Castle_WoodPlank02"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/Wood/SM_Castle_Wood_Plank_Broken01"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/P_SteamFissureWarning"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/P_TorchlightVolcano"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

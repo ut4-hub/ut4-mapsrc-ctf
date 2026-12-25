@@ -1,0 +1,37 @@
+{
+  "name": "MI_Chill_WoodDoor_Blue",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/WoodDoor/MI_Chill_WoodDoor_Blue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_WoodDoor_Blue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Chill_WoodDoor_02'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/WoodDoor/MI_Chill_WoodDoor_02"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.6,
+            "G": 0.639216,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "CCD2FF"
+          },
+          "ExpressionGUID": "F06DD70D-454439F7-78794CA8-F7F0E0E1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "name": "M_EcranTeam",
+  "target": "/Game/_Infiltrate/M_EcranTeam",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Infiltrate/T_Ecran_M.T_Ecran_M",
+    "/Game/_Infiltrate/T_Ecran_N.T_Ecran_N",
+    "/Game/_Infiltrate/T_Hologlow.T_Hologlow",
+    "/Game/RestrictedAssets/Pickups/Flags/Textures/UT_LogoRed.UT_LogoRed"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EcranTeam",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EcranTeam:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EcranTeam:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EcranTeam:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EcranTeam:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EcranTeam:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EcranTeam:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EcranTeam:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EcranTeam:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EcranTeam:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EcranTeam:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EcranTeam:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_EcranTeam.11"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CB8DC389-4D66BB44-E0E91D92-2523A71A"
+    }
+  }
+}

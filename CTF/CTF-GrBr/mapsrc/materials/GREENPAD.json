@@ -1,0 +1,121 @@
+{
+  "name": "GREENPAD",
+  "target": "/Game/Maps/industrial_assets/GREENPAD",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/industrial_assets/jumppadbaser2_greenpad_BaseColor.jumppadbaser2_greenpad_BaseColor",
+    "/Game/Maps/industrial_assets/jumppadbaser2_greenpad_Height.jumppadbaser2_greenpad_Height",
+    "/Game/Maps/industrial_assets/jumppadbaser2_greenpad_Metallic.jumppadbaser2_greenpad_Metallic",
+    "/Game/Maps/industrial_assets/jumppadbaser2_greenpad_Normal.jumppadbaser2_greenpad_Normal",
+    "/Game/Maps/industrial_assets/jumppadbaser2_greenpad_Roughness.jumppadbaser2_greenpad_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GREENPAD",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_105",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_107",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_109",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_108",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_106",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": 96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENPAD:MaterialExpressionTextureSample_105'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENPAD.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENPAD:MaterialExpressionTextureSample_106'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENPAD.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENPAD:MaterialExpressionTextureSample_107'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENPAD.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENPAD:MaterialExpressionTextureSample_108'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENPAD.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GREENPAD:MaterialExpressionTextureSample_109'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/GREENPAD.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AC295770-4657D397-BFA335B6-059D4D3D"
+    }
+  }
+}

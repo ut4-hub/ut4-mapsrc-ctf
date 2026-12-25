@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "garuDa",
+ "counts": {
+  "actors": 2166,
+  "bundle_files": 586,
+  "exports": 31307,
+  "external_packages": 21,
+  "materials": 63
+ },
+ "exported_utc": "2026-12-25T05:29:50Z",
+ "map": "CTF-LavaFury-5",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "8508e11a44604a473250e1ba393813e9",
+  "name": "CTF-LavaFury-5-WindowsNoEditor.pak",
+  "sha256": "9623e920ab5c3ee0b22fb1edb34aefd300dc13060994ab4aca7eab6a491f845c"
+ },
+ "source_url": "https://utcustomcontent.com/version/7424/file",
+ "title": "CTF-LavaFury-5",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

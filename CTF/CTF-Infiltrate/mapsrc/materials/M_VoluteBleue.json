@@ -1,0 +1,37 @@
+{
+  "name": "M_VoluteBleue",
+  "target": "/Game/_Infiltrate/M_VoluteBleue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_VoluteBleue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Volute'",
+        "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Volute.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Light color",
+          "ParameterValue": {
+            "R": 0.117647,
+            "G": 0.235294,
+            "B": 0.431373,
+            "A": 1.0,
+            "Hex": "6085B0"
+          },
+          "ExpressionGUID": "D8793066-435E1747-88DF08A0-FC892F5C"
+        }
+      ]
+    }
+  }
+}

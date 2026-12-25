@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Stevelois",
+ "counts": {
+  "actors": 5811,
+  "bundle_files": 911,
+  "exports": 15247,
+  "external_packages": 45,
+  "materials": 125
+ },
+ "exported_utc": "2026-12-25T05:26:46Z",
+ "map": "CTF-Infiltrate",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f68f8ab8f4f83a20df3dd6440f793a7a",
+  "name": "CTF-Infiltrate-WindowsNoEditor.pak",
+  "sha256": "ad0c2528ccdbcc9044908f165f61fbc9cd0422b32e1d5b5a7a3d7414c3ee21a4"
+ },
+ "source_url": "https://utcustomcontent.com/version/6164/file",
+ "title": "Infiltrate",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

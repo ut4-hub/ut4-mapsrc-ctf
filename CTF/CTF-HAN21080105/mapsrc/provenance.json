@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Ruby27",
+ "counts": {
+  "actors": 595,
+  "bundle_files": 33,
+  "exports": 2518,
+  "external_packages": 38,
+  "materials": 12
+ },
+ "exported_utc": "2026-12-25T05:26:15Z",
+ "map": "CTF-HAN21080105",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "727ade56eacd988cbdbab29503887dc2",
+  "name": "CTF-HAN21080105-WindowsNoEditor.pak",
+  "sha256": "b72a7dd8c58d907d2b3ea965e6057036ae6d41784531783e5de1842d9eb67122"
+ },
+ "source_url": "https://utcustomcontent.com/version/6018/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

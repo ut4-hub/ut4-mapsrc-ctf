@@ -1,0 +1,54 @@
+{
+  "name": "MI_LavaPillar_02",
+  "target": "/Game/Elemental/Environment/Lava_Assets/Materials/MI_LavaPillar_02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Elemental/Environment/Lava_Assets/Materials/T_LavaPillar_01_D.T_LavaPillar_01_D",
+    "/Game/Elemental/Environment/Lava_Assets/Materials/T_LavaPillar_01_N.T_LavaPillar_01_N",
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces/Textures/T_CaveRock02_S.T_CaveRock02_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_LavaPillar_02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Jagged_Rock_01'",
+        "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Jagged_Rock_01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseNormalIntensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "15242887-41552457-6A01138B-337456C5"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_LavaPillar_01_D'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Materials/T_LavaPillar_01_D.0"
+          },
+          "ExpressionGUID": "8E5DC1AE-4A46D4A1-E02C29BA-C4E8BA6C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_LavaPillar_01_N'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Materials/T_LavaPillar_01_N.0"
+          },
+          "ExpressionGUID": "18F6C340-4E7DCAB7-4174EDAE-3B36FC2B"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CaveRock02_S'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Textures/T_CaveRock02_S.0"
+          },
+          "ExpressionGUID": "CC659710-45DD52D4-BE5808B8-AA8A7909"
+        }
+      ]
+    }
+  }
+}
