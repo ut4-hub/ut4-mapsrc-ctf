@@ -1,0 +1,54 @@
+{
+  "name": "M_PlasterB_Inst",
+  "target": "/Game/Reflection/M_PlasterB_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Reflection/T_ASC_Walls_BSP_PlasterA03_N.T_ASC_Walls_BSP_PlasterA03_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_PlasterA03_D.ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_PlasterA03_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Crackle3_N.UN_DetailTex_Crackle3_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PlasterB_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_PlasterB'",
+        "ObjectPath": "UnrealTournament/Content/Reflection/M_PlasterB.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Crackle",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UN_DetailTex_Crackle3_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Crackle3_N.0"
+          },
+          "ExpressionGUID": "02C0B2E0-4DFF47A5-B6D8559D-A1DF5458"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_PlasterA03_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_PlasterA03_D.0"
+          },
+          "ExpressionGUID": "C4D03450-4895310D-4E567199-B213E3ED"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Walls_BSP_PlasterA03_N'",
+            "ObjectPath": "UnrealTournament/Content/Reflection/T_ASC_Walls_BSP_PlasterA03_N.0"
+          },
+          "ExpressionGUID": "E0C8AD5B-4CFDA2C6-D712CEAF-B3CDD84F"
+        }
+      ]
+    }
+  }
+}

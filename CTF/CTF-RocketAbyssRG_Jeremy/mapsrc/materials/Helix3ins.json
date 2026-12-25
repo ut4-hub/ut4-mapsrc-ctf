@@ -1,0 +1,29 @@
+{
+  "name": "Helix3ins",
+  "target": "/Game/Mod_RocketAbyss/Props/Helix3ins",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Helix3ins",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Helix2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/TomB/Helix2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "A407C478-48570209-3229979F-867AE504"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

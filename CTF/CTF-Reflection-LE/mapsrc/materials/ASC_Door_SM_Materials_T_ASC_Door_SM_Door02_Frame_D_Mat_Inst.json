@@ -1,0 +1,55 @@
+{
+  "name": "ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Door_SM_Door02_Frame_S.T_ASC_Door_SM_Door02_Frame_S",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/Texture/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D.ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SpecPower",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "27AF4759-4A6B9112-69828096-8327CCAD"
+        },
+        {
+          "ParameterName": "SpecularMultValue",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "6FC9D8E5-4F1CF1E8-076791A7-6F9E6C9F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/Texture/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D.0"
+          },
+          "ExpressionGUID": "EFC5014A-491CD2F2-3713F89B-19C7262B"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Door_SM_Door02_Frame_S'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Door_SM_Door02_Frame_S.0"
+          },
+          "ExpressionGUID": "258716DD-4C134ED6-65F9C4A0-3C200962"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "name": "M_TubaWatersurfLow",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_WaterNormal.T_WaterNormal",
+    "/Game/RestrictedAssets/Environments/Liandri/HDRI/DS360_010_v02_Ref3.DS360_010_v02_Ref3"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TubaWatersurfLow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_26",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 608,
+      "EditorY": 688,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TubaWatersurfLow:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_TubaWatersurfLow:MaterialExpressionTextureObject_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_79'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_TubaWatersurfLow:MaterialExpressionTextureSampleParameterCube_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TubaWatersurfLow:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TubaWatersurfLow:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurfLow:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurfLow.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B0AEB35E-4DB95213-9AFD9FA3-67341400"
+    }
+  }
+}

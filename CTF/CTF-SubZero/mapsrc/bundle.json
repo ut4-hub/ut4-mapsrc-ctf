@@ -1,0 +1,13 @@
+{
+ "file": "CTF-SubZero.mapsrc-bundle.tar.gz",
+ "files": 120,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e4d3ffb340550a87c55a378a225760455e57ff7db4f503ccf38f513dfea34590",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-subzero-v1"
+ },
+ "sha256": "6ba2a17752114a5446d570718df9fff7f8a2aa0b0ada510a8d4b5a3525f48c74",
+ "size": 21921134
+}

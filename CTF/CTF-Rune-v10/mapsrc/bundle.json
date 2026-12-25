@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Rune-v10.mapsrc-bundle.tar.gz",
+ "files": 227,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bdd1adf3788c9a4aa3f719b7e5149302c1d0a3e3b5d4c853f906919752d91194",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-rune-v10-v1"
+ },
+ "sha256": "45722af3f59042fa5258f3e60337105c67fa240e6b3145f57a278e82120bf1aa",
+ "size": 296029684
+}

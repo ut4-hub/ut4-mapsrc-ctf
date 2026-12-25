@@ -1,0 +1,29 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Doors/BP_TeamDoor"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Doors/M_ShootableDoor_Lock"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Curves/EaseIn-Out"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/FacingWorlds/Decals/M_Decal_Face_StripeDirty_Blue"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/FacingWorlds/Decals/M_Decal_Face_StripeDirty_Red"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Industrial/Foliage/SM_Ivy01"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Arrow_Blue"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Liandri_Red_Arrow"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/Foliage/Grass/SM_FieldGrass_01"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_Chest"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ShieldBelt"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_Small"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ThighPads"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Powerups/BP_UDamage"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Powerups/Boost_RocketSalvo2"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Proto/Overlord/M_ProgressBar"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Proto/Overlord/M_SecurityDoor_Lock"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Proto/Overlord/M_SecurityTurret_Emissive"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

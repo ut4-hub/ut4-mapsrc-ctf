@@ -1,0 +1,164 @@
+{
+  "name": "M_ReflectionTile",
+  "target": "/Game/Reflection/M_ReflectionTile",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Floor_BSP_Materials_T_ASC_Floor_BSP_Tile04_D.ASC_Floor_BSP_Materials_T_ASC_Floor_BSP_Tile04_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Base_BSP_Plaster_S_2.T_ASC_Base_BSP_Plaster_S_2",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_BSP_Tile04_N.T_ASC_Floor_BSP_Tile04_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_BSP_Tile04_S.T_ASC_Floor_BSP_Tile04_S",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Crackle8_N.UN_DetailTex_Crackle8_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ReflectionTile",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "EditorY": 112,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ReflectionTile:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_ReflectionTile.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ReflectionTile:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_ReflectionTile.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ReflectionTile:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_ReflectionTile.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ReflectionTile:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_ReflectionTile.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ReflectionTile:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_ReflectionTile.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ReflectionTile:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_ReflectionTile.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ReflectionTile:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_ReflectionTile.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "13ECABE7-496E9657-5F7A3B89-98C9DD01",
+          "Function": {
+            "ObjectName": "MaterialFunction'PowerToRoughness'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness"
+          }
+        },
+        {
+          "StateId": "68B0E9D7-49FBCC63-6E6374AB-673664FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ConvertFromDiffSpec'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A1C7665A-45EF5622-DBFC63AE-904F4F72"
+    }
+  }
+}

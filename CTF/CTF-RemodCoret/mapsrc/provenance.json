@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "CoL_FuZi0",
+ "counts": {
+  "actors": 869,
+  "bundle_files": 96,
+  "exports": 3610,
+  "external_packages": 41,
+  "materials": 15
+ },
+ "exported_utc": "2026-12-25T05:38:16Z",
+ "map": "CTF-RemodCoret",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "95f253f0dbccf3974182cef402c71f58",
+  "name": "CTF-RemodCoret-WindowsNoEditor.pak",
+  "sha256": "3f558829b63f91fd3a6ccc24f38c7098603b1481f373bff7c74bf185c3513b4f"
+ },
+ "source_url": "https://utcustomcontent.com/version/5022/file",
+ "title": "CTF-Coret_UT4_Version",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

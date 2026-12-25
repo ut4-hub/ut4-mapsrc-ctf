@@ -1,0 +1,17 @@
+{
+  "name": "ASC_Supports_SM_Materials_T_ASC_Supports_SM_Pillar02_D_Mat_Inst2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Supports_SM_Materials_T_ASC_Supports_SM_Pillar02_D_Mat_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Supports_SM_Materials_T_ASC_Supports_SM_Pillar02_D_Mat_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ASC_Supports_SM_Materials_T_ASC_Supports_SM_Pillar02_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Supports_SM_Materials_T_ASC_Supports_SM_Pillar02_D_Mat.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-RemodCoret.mapsrc-bundle.tar.gz",
+ "files": 96,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:162e1d81f1accbece7c3e0bc24962df5ac6b16b3a302d6ce37d8131d3e46182a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-remodcoret-v1"
+ },
+ "sha256": "7771b6d37a252978367aefce8aaca9d6dc09b1414a113998f4ac1998f0c31b35",
+ "size": 42724529
+}

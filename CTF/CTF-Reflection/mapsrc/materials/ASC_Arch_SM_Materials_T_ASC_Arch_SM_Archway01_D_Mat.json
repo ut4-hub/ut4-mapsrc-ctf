@@ -1,0 +1,154 @@
+{
+  "name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch2_SM_WoodDetail_01_N.T_ASC_Arch2_SM_WoodDetail_01_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_D.T_ASC_Arch_SM_Archway01_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_M.T_ASC_Arch_SM_Archway01_M",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_Mask_DEL.T_ASC_Arch_SM_Archway01_Mask_DEL",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_N.T_ASC_Arch_SM_Archway01_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_S.T_ASC_Arch_SM_Archway01_S",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_TeamMask01.T_ASC_Arch_SM_Archway01_TeamMask01",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Crackle2_N.UN_DetailTex_Crackle2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureObjectParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A97089F3-423D4015-30BB92AD-A89EA53A"
+    }
+  }
+}

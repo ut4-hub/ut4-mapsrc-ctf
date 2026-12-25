@@ -1,0 +1,36 @@
+{
+  "name": "LT_Walls_SM_Materials_T_LT_Walls_SM_Flexwall01_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/LT_Walls_SM_Materials_T_LT_Walls_SM_Flexwall01_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/LT_Walls_SM_Materials_T_LT_Walls_SM_Flexwall01_D.LT_Walls_SM_Materials_T_LT_Walls_SM_Flexwall01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "LT_Walls_SM_Materials_T_LT_Walls_SM_Flexwall01_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LT_Walls_SM_Materials_T_LT_Walls_SM_Flexwall01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/LT_Walls_SM_Materials_T_LT_Walls_SM_Flexwall01_D.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  }
+}

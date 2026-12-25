@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Subrosa.mapsrc-bundle.tar.gz",
+ "files": 113,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e8555d8bf24c1121b80325dc5d1f5d36e52987901d2abf7ab29db85d2992f3a1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-subrosa-v1"
+ },
+ "sha256": "85ad190170b8f7a277221c31bc22d7ff511927ce4f6f20382856971769f8a2b3",
+ "size": 43835794
+}

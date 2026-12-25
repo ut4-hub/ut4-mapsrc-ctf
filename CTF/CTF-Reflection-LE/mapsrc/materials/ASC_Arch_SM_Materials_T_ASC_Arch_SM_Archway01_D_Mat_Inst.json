@@ -1,0 +1,57 @@
+{
+  "name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D.ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_N.T_ASC_Arch_SM_Archway01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Opacity Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Arch_SM_Archway01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_N.0"
+          },
+          "ExpressionGUID": "A75456B0-44E5682A-FDF83FB7-3357E410"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseNormalTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "B13212994706A2BB7EC2799FE8E4BA06"
+      }
+    ],
+    "componentMasks": []
+  }
+}

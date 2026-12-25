@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Rektum.mapsrc-bundle.tar.gz",
+ "files": 99,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e6146df34c70685b6b90abbc976676ee48fe08d1ac4ace4495efe9d23b00e728",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-rektum-v1"
+ },
+ "sha256": "cb9ffa8c8f6c0897df47c0e543685098e3255bda4bac77d49837384184526aff",
+ "size": 90615405
+}

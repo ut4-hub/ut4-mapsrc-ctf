@@ -1,0 +1,93 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [
+   "UTBlueFlagBase2",
+   "UTRedFlagBase"
+  ],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [
+  "LineUpZone2",
+  "LineUpZone_2",
+  "UTSpectatorCamera_1"
+ ],
+ "class_counts": {
+  "BP_Sky_Sphere_C": 1,
+  "BP_TeamDeco_Banner_C": 8,
+  "BP_TeamDeco_C": 8,
+  "BP_TeamDeco_Chevrons_C": 12,
+  "BP_TeamDeco_Crate_C": 17,
+  "BP_TeamDeco_Panel_A_C": 2,
+  "BaseJumpPad_C": 2,
+  "BlockingVolume": 7,
+  "DirectionalLight": 1,
+  "ExponentialHeightFog": 1,
+  "Generic_Lift_C": 2,
+  "InstancedFoliageActor": 1,
+  "LightmassImportanceVolume": 1,
+  "LineUpZone_C": 2,
+  "NavMeshBoundsVolume": 1,
+  "PostProcessVolume": 1,
+  "SkyLight": 1,
+  "StaticMeshActor": 431,
+  "UTBlueFlagBase_C": 1,
+  "UTRedFlagBase_C": 1,
+  "UTSpectatorCamera": 1,
+  "UTTeamPlayerStart": 18,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "BP_Sky_Sphere_230",
+  "ExponentialHeightFog_1"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad2",
+  "BaseJumpPad_1412",
+  "Generic_Lift2",
+  "Generic_Lift3"
+ ],
+ "lights": [
+  "DirectionalLight_1",
+  "SkyLight_1"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "01",
+  "01_15",
+  "02",
+  "02_17",
+  "03",
+  "03_18",
+  "04",
+  "04_20",
+  "06",
+  "06_25",
+  "08",
+  "08_28",
+  "09",
+  "09_30",
+  "11",
+  "11_34",
+  "12",
+  "12_36"
+ ],
+ "post_process": [
+  "PostProcessVolume_1"
+ ],
+ "reflection_captures": [],
+ "static_mesh_actors": 431,
+ "volumes": [
+  "BlockingVolume2",
+  "BlockingVolume3",
+  "BlockingVolume4",
+  "BlockingVolume5",
+  "BlockingVolume6",
+  "BlockingVolume8",
+  "BlockingVolume_1",
+  "LightmassImportanceVolume_1",
+  "NavMeshBoundsVolume_1"
+ ]
+}

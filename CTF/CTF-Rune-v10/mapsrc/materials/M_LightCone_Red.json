@@ -1,0 +1,47 @@
+{
+  "name": "M_LightCone_Red",
+  "target": "/Game/SuperGrid/Tutorial/Utility/Materials/M_LightCone_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LightCone_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LightCone'",
+        "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_LightCone.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "061E6ED6-40E0D7AC-40F88093-54B29AA6"
+        },
+        {
+          "ParameterName": "Fade Strength",
+          "ParameterValue": 21.510725,
+          "ExpressionGUID": "209E6497-4116F2E6-7D5DF3AA-C55D45AA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.735,
+            "G": 0.170043,
+            "B": 0.028635,
+            "A": 5.0,
+            "Hex": "DF732F"
+          },
+          "ExpressionGUID": "8A99375D-4F85C417-B6A8258F-DA5934AB"
+        }
+      ]
+    }
+  }
+}

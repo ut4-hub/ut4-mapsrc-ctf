@@ -1,0 +1,80 @@
+{
+  "name": "M_Asteroid_small",
+  "target": "/Game/FloatingIsland/Materials/M_Asteroid_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FloatingIsland/Textures/T_Asteroids_BC_small.T_Asteroids_BC_small",
+    "/Game/FloatingIsland/Textures/T_Asteroids_N_small.T_Asteroids_N_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Asteroid_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 240,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Asteroid_small:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/FloatingIsland/Materials/M_Asteroid_small.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Asteroid_small:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/FloatingIsland/Materials/M_Asteroid_small.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "613325A2-457B2C5F-1EE008AA-285039DE"
+    }
+  }
+}

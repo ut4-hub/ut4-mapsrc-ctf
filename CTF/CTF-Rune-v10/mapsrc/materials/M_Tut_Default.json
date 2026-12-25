@@ -1,0 +1,64 @@
+{
+  "name": "M_Tut_Default",
+  "target": "/Game/SuperGrid/Tutorial/MaterialInstances/M_Tut_Default",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SuperGrid/Source/Textures/T_BasicGrid_M.T_BasicGrid_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_Default",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SuperGrid_SingleColor'",
+        "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_SingleColor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "GridBrigthness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BD20009A-4F0FA59E-E4D4F1B2-29182DA9"
+        },
+        {
+          "ParameterName": "MaxRoughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "07061E6C-472AEE07-0B6E9483-2E606B6D"
+        },
+        {
+          "ParameterName": "MinRoughness",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "793C665A-439DD18E-DCCF8F82-A8D3D258"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "GridObject",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_BasicGrid_M'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Source/Textures/T_BasicGrid_M.0"
+          },
+          "ExpressionGUID": "3CF0733E-4AC4EB36-DE10FA9B-88941FBD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MainColor",
+          "ParameterValue": {
+            "R": 0.027699,
+            "G": 0.255074,
+            "B": 0.63,
+            "A": -0.160216,
+            "Hex": "2E8AD0"
+          },
+          "ExpressionGUID": "661A8F22-42FA55D0-563D3785-15127C6A"
+        }
+      ]
+    }
+  }
+}

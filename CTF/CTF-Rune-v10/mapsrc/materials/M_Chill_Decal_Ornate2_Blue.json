@@ -1,0 +1,66 @@
+{
+  "name": "M_Chill_Decal_Ornate2_Blue",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/M_Chill_Decal_Ornate2_Blue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_M.Ornate_Floor_M",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/Blank_Normal.Blank_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Chill_Decal_Ornate2_Blue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Decal_Ornate2'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/M_Chill_Decal_Ornate2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Ornate_Floor_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_M"
+          },
+          "ExpressionGUID": "08B98185-469F2D86-5D432FA2-DE262C39"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Blank_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/Blank_Normal"
+          },
+          "ExpressionGUID": "BEC7A72F-4795B52A-9A878D8E-3C1FBC5A"
+        },
+        {
+          "ParameterName": "Opacity mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Ornate_Floor_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_M"
+          },
+          "ExpressionGUID": "187896D9-44716D54-7BC0C2AD-E84C301F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.226042,
+            "G": 0.230072,
+            "B": 0.7,
+            "A": 1.0,
+            "Hex": "8384DA"
+          },
+          "ExpressionGUID": "99919943-4B993FD7-9F80B2B5-69247C5A"
+        }
+      ]
+    }
+  }
+}

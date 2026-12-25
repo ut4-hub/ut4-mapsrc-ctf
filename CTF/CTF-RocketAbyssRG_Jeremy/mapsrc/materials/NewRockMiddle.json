@@ -1,0 +1,44 @@
+{
+  "name": "NewRockMiddle",
+  "target": "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/NewRockMiddle",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "NewRockMiddle",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Plains_SmallRock'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NUtiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "83001071-43D6F0E5-CDC7E8B0-3722E9E9"
+        },
+        {
+          "ParameterName": "NVtiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "2602806D-4D8ADCEF-B07B1AAE-7FCC3930"
+        },
+        {
+          "ParameterName": "Utiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "4F4ED3FD-432B45E4-27F07D9D-8E184990"
+        },
+        {
+          "ParameterName": "Vtiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "5080B7C4-49177AF3-3F9A3DAF-09DF8112"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

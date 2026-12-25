@@ -1,0 +1,81 @@
+{
+  "name": "ASC_Floor_SM_Materials_T_ASC_Floor_SM_BridgeA_Medium_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Floor_SM_Materials_T_ASC_Floor_SM_BridgeA_Medium_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_N.T_ASC_Arch_SM_Archway01_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_BridgeA_Medium_D.T_ASC_Floor_SM_BridgeA_Medium_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_BridgeA_Medium_N.T_ASC_Floor_SM_BridgeA_Medium_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_BridgeA_Medium_S.T_ASC_Floor_SM_BridgeA_Medium_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Floor_SM_Materials_T_ASC_Floor_SM_BridgeA_Medium_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Floor_SM_BridgeA_Medium_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_BridgeA_Medium_N.0"
+          },
+          "ExpressionGUID": "CFF2BFE3-40FE9322-7D9C9992-86E85577"
+        },
+        {
+          "ParameterName": "Opacity Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Arch_SM_Archway01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch_SM_Archway01_N.0"
+          },
+          "ExpressionGUID": "A75456B0-44E5682A-FDF83FB7-3357E410"
+        },
+        {
+          "ParameterName": "Specular Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Floor_SM_BridgeA_Medium_S'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_BridgeA_Medium_S.0"
+          },
+          "ExpressionGUID": "274B4E1D-488EF223-EBBCA3B7-007D25EB"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Floor_SM_BridgeA_Medium_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_BridgeA_Medium_D.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseNormalTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "B13212994706A2BB7EC2799FE8E4BA06"
+      },
+      {
+        "name": "UseSpecularTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "5E287CDC4A47F8691E3381AC67856F9B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

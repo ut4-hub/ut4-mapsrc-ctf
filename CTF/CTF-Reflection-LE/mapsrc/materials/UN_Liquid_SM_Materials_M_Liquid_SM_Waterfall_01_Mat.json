@@ -1,0 +1,151 @@
+{
+  "name": "UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_Liquid_SM_Waterfall_01_Mask.T_Liquid_SM_Waterfall_01_Mask",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_Liquid_SM_Waterfall_01_N.T_Liquid_SM_Waterfall_01_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_UN_Liquid_BSP_SoftRiver_01_normal_a.T_UN_Liquid_BSP_SoftRiver_01_normal_a",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_UN_Liquid_BSP_SoftRiver_01_normal_b.T_UN_Liquid_BSP_SoftRiver_01_normal_b",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_UN_Terrain_Grass_03_N.T_UN_Terrain_Grass_03_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_UN_Terrain_Ice_03.T_UN_Terrain_Ice_03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1888,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Liquid_SM_Materials_M_Liquid_SM_Waterfall_01_Mat.11"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "83A7BD1C-47877D20-6460D6B5-B69A4EC6"
+    }
+  }
+}

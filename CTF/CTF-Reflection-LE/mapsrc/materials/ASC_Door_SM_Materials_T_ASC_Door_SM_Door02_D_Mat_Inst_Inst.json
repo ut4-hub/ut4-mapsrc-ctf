@@ -1,0 +1,29 @@
+{
+  "name": "ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_D_Mat_Inst_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_D_Mat_Inst_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_D_Mat_Inst_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_D_Mat_Inst'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_D_Mat_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desauration",
+          "ParameterValue": 0.666972,
+          "ExpressionGUID": "0C78C198-42BDAC43-BBC795BA-9D9780B7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

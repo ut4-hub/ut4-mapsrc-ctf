@@ -1,0 +1,37 @@
+{
+  "name": "NewPurpleMetal_Ins",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Materials/NewPurpleMetal_Ins",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "NewPurpleMetal_Ins",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'NewPurpleMetal'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Materials/NewPurpleMetal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Size",
+          "ParameterValue": {
+            "R": 1500.0,
+            "G": 1500.0,
+            "B": 1500.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "D2AD8124-4CE090B5-36950CB5-85B83C65"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat_InstRED",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat_InstRED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat_InstRED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway01_D_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive boost",
+          "ParameterValue": 0.238532,
+          "ExpressionGUID": "768DBA7D-449075E5-B9BB79BC-34E990A4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "TeamColor",
+          "ParameterValue": {
+            "R": 0.05,
+            "G": 0.01,
+            "B": 0.01,
+            "A": 1.0,
+            "Hex": "3F1919"
+          },
+          "ExpressionGUID": "6A7BF9BE-4CEFEEF7-0A4B3FAC-CAC707DC"
+        }
+      ]
+    }
+  }
+}

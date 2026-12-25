@@ -1,0 +1,48 @@
+{
+  "name": "ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_Stone05_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_Stone05_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_Stone05_D.ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_Stone05_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_Stone05_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_Stone05_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_Stone05_D.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseSpecularTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "5E287CDC4A47F8691E3381AC67856F9B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

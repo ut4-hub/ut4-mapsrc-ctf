@@ -1,0 +1,138 @@
+{
+  "name": "ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Light2_SM_Materials_T_ASC_Light_SM_StringLanterns_01_D.ASC_Light2_SM_Materials_T_ASC_Light_SM_StringLanterns_01_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Light_SM_StringLanterns_01_Mask.T_ASC_Light_SM_StringLanterns_01_Mask",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Light_SM_StringLanterns_01_N.T_ASC_Light_SM_StringLanterns_01_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/Texture/ASC_Light2_SM_Materials_T_ASC_Light_SM_StringLanterns_01_D.ASC_Light2_SM_Materials_T_ASC_Light_SM_StringLanterns_01_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Crackle3_N.UN_DetailTex_Crackle3_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_26",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Light2_SM_Materials_T_ASC_Light_SM_RedStringLanterns_01_D_Mat.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "A972687F-416A5D43-609804B7-710419B5"
+    }
+  }
+}

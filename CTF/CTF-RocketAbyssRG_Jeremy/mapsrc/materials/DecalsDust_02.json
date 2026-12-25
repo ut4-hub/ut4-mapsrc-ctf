@@ -1,0 +1,46 @@
+{
+  "name": "DecalsDust_02",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Anton/DecalsDust_02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DecalsDust_02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'DecalsDust2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Anton/DecalsDust2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.005,
+            "G": 0.003084,
+            "B": 0.0,
+            "A": 0.248,
+            "Hex": "3F0F0A00"
+          },
+          "ExpressionGUID": "83D14D73-497988A4-36B94189-BFA3DEE7"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_OpacityMaskClipValue": true,
+        "OpacityMaskClipValue": 0.2
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

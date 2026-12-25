@@ -1,0 +1,140 @@
+{
+  "name": "UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_EFX_Soft_Light2.T_EFX_Soft_Light2",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_FX_RoilingFlameModulate.T_FX_RoilingFlameModulate",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_Sand_Pile_01.T_Sand_Pile_01",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/Texture/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D.UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7D4E56A2-40BE5137-01DD50A7-2EF1B364"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "name": "M_PlasterB",
+  "target": "/Game/Reflection/M_PlasterB",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Reflection/T_ASC_Walls_BSP_PlasterA04_N.T_ASC_Walls_BSP_PlasterA04_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_PlasterA04_D.ASC_Walls_BSP_Materials_T_ASC_Walls_BSP_PlasterA04_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Crackle3_N.UN_DetailTex_Crackle3_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PlasterB",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 512,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PlasterB:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_PlasterB.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PlasterB:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_PlasterB.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PlasterB:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Reflection/M_PlasterB.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5AE35801-4FEA52D9-378BAA8D-8AAC659E"
+    }
+  }
+}

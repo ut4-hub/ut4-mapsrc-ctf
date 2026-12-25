@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Reflection-LE.mapsrc-bundle.tar.gz",
+ "files": 718,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:deea927b4e7cfc3edc523827fd42d09a56ba9ee5770655be6bf19675c3a4d773",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-reflection-le-v1"
+ },
+ "sha256": "1c52cd1361616089cec0da0b591d89189e89e5c7cd80a4d48b4a20a5d7d3751e",
+ "size": 225195182
+}

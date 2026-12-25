@@ -1,0 +1,13 @@
+{
+ "file": "CTF-strident.mapsrc-bundle.tar.gz",
+ "files": 71,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2a82bba080587cf7aefca7ef005021946bd7419e7154cc6ed3d87a3875c0bd9a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-strident-v1"
+ },
+ "sha256": "2a37db03aafee4bb2fe59941375462962075862643a08ba27885aa8a6901e606",
+ "size": 11539287
+}

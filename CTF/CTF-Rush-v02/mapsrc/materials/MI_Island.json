@@ -1,0 +1,191 @@
+{
+  "name": "MI_Island",
+  "target": "/Game/Landscape_Pack_01/Materials/Landscape/MI_Island",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Landscape_Pack_01/Textures/SplatMaps/T_Island_Splat.T_Island_Splat"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Island",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Island'",
+        "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base Variation Contrast",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "872E71E4-477816FB-B356C8B2-295F1ED8"
+        },
+        {
+          "ParameterName": "Base Variation Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "565D629D-416E7770-D2B24BAE-15BCB3C5"
+        },
+        {
+          "ParameterName": "Base Variation Tiling",
+          "ParameterValue": 0.0016,
+          "ExpressionGUID": "1B954D41-4AE90E01-0C4627B5-A8863DB7"
+        },
+        {
+          "ParameterName": "Flow Map Darkness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "C30DF72E-4906EE46-764622AF-329E1E7F"
+        },
+        {
+          "ParameterName": "Fade_Distance",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "E8DBE566-48899C1F-94CFBBB9-96F11375"
+        },
+        {
+          "ParameterName": "Fade_Falloff",
+          "ParameterValue": 8192.0,
+          "ExpressionGUID": "DFC913E1-49CDE151-404E578F-72D16D3C"
+        },
+        {
+          "ParameterName": "Layer 1 - Far Tiling",
+          "ParameterValue": 0.025,
+          "ExpressionGUID": "D4EF06E8-41744F95-A9BB9F97-C9D2C1E6"
+        },
+        {
+          "ParameterName": "Layer 1 - Near Tiling",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "6822A984-4CFACA93-B5BB23AE-8C1851A1"
+        },
+        {
+          "ParameterName": "Layer 1.1 - Far Tiling",
+          "ParameterValue": 0.0075,
+          "ExpressionGUID": "CDC1BCE6-4507DD5A-C5F47094-0E40623F"
+        },
+        {
+          "ParameterName": "Layer 1.1 - Mix Contrast",
+          "ParameterValue": 0.025,
+          "ExpressionGUID": "C95237A4-4E0F1102-1175DA9E-FB3B790D"
+        },
+        {
+          "ParameterName": "Layer 1.1 - Mix Tiling",
+          "ParameterValue": 0.001,
+          "ExpressionGUID": "84C9D5D9-44AA7421-DB6FA582-5A4C2048"
+        },
+        {
+          "ParameterName": "Layer 1.1 - Near Tiling",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "254C9E1A-484E1D7A-856B08AC-292A9816"
+        },
+        {
+          "ParameterName": "Layer 2 - Brightness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "768990AC-4BD4CA79-262BD4A3-D2999FFD"
+        },
+        {
+          "ParameterName": "Layer 2 - Far Tiling",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "E61E7AB7-40A480E7-DAA1EFAB-9AEC4B82"
+        },
+        {
+          "ParameterName": "Layer 2 - Near Tiling",
+          "ParameterValue": 0.16,
+          "ExpressionGUID": "34189D81-46CF991B-47F324BD-AD75A475"
+        },
+        {
+          "ParameterName": "Layer 2 - Roughness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "75FE6FEA-4E99BDC5-F3877B85-63F93A81"
+        },
+        {
+          "ParameterName": "Layer 3 - Far Tiling",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "81B11D37-4FBD7E69-05F8FFBE-5689D782"
+        },
+        {
+          "ParameterName": "Layer 3 - Near Tiling",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "11C53BF3-4E87D63F-5760FFBA-C3F46F12"
+        },
+        {
+          "ParameterName": "Detail Blending Contrast",
+          "ParameterValue": 22.0,
+          "ExpressionGUID": "62D7F57A-4046D01A-D9C08B94-90C298F3"
+        },
+        {
+          "ParameterName": "Detail Blending Tiling",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "5174057D-42A5B4F7-CE59BE88-AC99A81C"
+        },
+        {
+          "ParameterName": "Green Channel Contrast",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "C6CA2346-41358F55-1E5E77B2-AAB4020B"
+        },
+        {
+          "ParameterName": "Fresnel 1",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "471DCFA6-4FBA33C8-C5B8ACA3-87524CAD"
+        },
+        {
+          "ParameterName": "Fresnel 2",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0C839EEB-44C79C35-29AA52B5-965E3E9B"
+        },
+        {
+          "ParameterName": "Fresnel 3",
+          "ParameterValue": 555.0,
+          "ExpressionGUID": "C8615BF8-45EFB4A3-81A2A093-B26381DD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Splat Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Island_Splat'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Textures/SplatMaps/T_Island_Splat.0"
+          },
+          "ExpressionGUID": "4613CF61-49E850CC-0EF254A3-BD33F14B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Variation Color",
+          "ParameterValue": {
+            "R": 0.875,
+            "G": 0.875,
+            "B": 0.875,
+            "A": 1.0,
+            "Hex": "F1F1F1"
+          },
+          "ExpressionGUID": "2883F8F0-4E6E4EAC-739DAEB3-EFF4129B"
+        },
+        {
+          "ParameterName": "Layer 2 - Normal",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.75,
+            "A": 1.0,
+            "Hex": "FFFFE1"
+          },
+          "ExpressionGUID": "5FF6DD16-49C1EF79-7D510A81-443B0B90"
+        },
+        {
+          "ParameterName": "Layer 3 - Color",
+          "ParameterValue": {
+            "R": 0.37,
+            "G": 0.37,
+            "B": 0.37,
+            "A": 1.0,
+            "Hex": "A4A4A4"
+          },
+          "ExpressionGUID": "37364AC3-47FDF7F9-C8C8BBB2-965283AF"
+        }
+      ]
+    }
+  }
+}

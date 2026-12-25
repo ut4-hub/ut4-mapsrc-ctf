@@ -1,0 +1,42 @@
+{
+  "name": "MI_Alien_small",
+  "target": "/Game/FloatingIsland/Materials/MI_Alien_small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Alien_small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Alien_small'",
+        "ObjectPath": "UnrealTournament/Content/FloatingIsland/Materials/M_Alien_small.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EmissiveSpeed",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "859B28A8-4C63E7A8-53315286-5E73DBFB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 3.112743,
+            "G": 3.408432,
+            "B": 5.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "C8C7377C-47F03740-73A5798E-2C6E46B7"
+        }
+      ]
+    }
+  }
+}

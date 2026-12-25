@@ -1,0 +1,130 @@
+{
+  "name": "M_UN_Liquid_BSP_SoftRiver_01",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_UN_Liquid_BSP_SoftRiver_01_Cube.T_UN_Liquid_BSP_SoftRiver_01_Cube",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_UN_Liquid_BSP_SoftRiver_01_normal_a.T_UN_Liquid_BSP_SoftRiver_01_normal_a",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_UN_Liquid_BSP_SoftRiver_01_normal_b.T_UN_Liquid_BSP_SoftRiver_01_normal_b",
+    "/Game/RestrictedAssets/Maps/WIP/DM-Deck-UT3/T_UN_Liquid_BSP_SoftRiver_01_MacroNormal_01.T_UN_Liquid_BSP_SoftRiver_01_MacroNormal_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_UN_Liquid_BSP_SoftRiver_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1088,
+      "EditorY": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UN_Liquid_BSP_SoftRiver_01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UN_Liquid_BSP_SoftRiver_01:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UN_Liquid_BSP_SoftRiver_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UN_Liquid_BSP_SoftRiver_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UN_Liquid_BSP_SoftRiver_01:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UN_Liquid_BSP_SoftRiver_01:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UN_Liquid_BSP_SoftRiver_01:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/M_UN_Liquid_BSP_SoftRiver_01.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AEACEE43-4501A1A4-21C871A5-22360C57"
+    }
+  }
+}

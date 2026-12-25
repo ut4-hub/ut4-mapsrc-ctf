@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 4603,
+  "bundle_files": 723,
+  "exports": 12058,
+  "external_packages": 14,
+  "materials": 105
+ },
+ "exported_utc": "2026-12-25T05:34:46Z",
+ "map": "CTF-Reflection",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f9fe211873f17cc104f9c58d8beee906",
+  "name": "CTF-Reflection-WindowsNoEditor.pak",
+  "sha256": "66fa846e7c7fd98bfbd0b14fcff65a5928c20ac606ad28ce9ebb942b6f5f914b"
+ },
+ "source_url": "https://utcustomcontent.com/version/3984/file",
+ "title": "Reflection",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

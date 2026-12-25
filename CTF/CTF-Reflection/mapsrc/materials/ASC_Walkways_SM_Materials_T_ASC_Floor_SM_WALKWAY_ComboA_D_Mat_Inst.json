@@ -1,0 +1,106 @@
+{
+  "name": "ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D.ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_WALKWAY_ComboA_N.T_ASC_Floor_SM_WALKWAY_ComboA_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Materials_UN_DetailTex_Crackle7_N.UN_DetailTex_Materials_UN_DetailTex_Crackle7_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shader_Simple'",
+        "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailNormalRotate",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "281684AD-409A51C2-7823218C-8A091268"
+        },
+        {
+          "ParameterName": "NormalDetailScale",
+          "ParameterValue": 22.0,
+          "ExpressionGUID": "41209864-4E6495EC-FFECA685-91A190B0"
+        },
+        {
+          "ParameterName": "SpecPower",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "E3E1940B-48CEEE17-CD632B90-B149EB05"
+        },
+        {
+          "ParameterName": "SpecularMultValue",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D4D65423-43D76084-49B12DA4-677A6609"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D.0"
+          },
+          "ExpressionGUID": "D1472457-4A645C0A-1591A083-3BD40E4B"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ASC_Floor_SM_WALKWAY_ComboA_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Floor_SM_WALKWAY_ComboA_N.0"
+          },
+          "ExpressionGUID": "5C3956C4-4C358858-AF034E91-6C9C27DA"
+        },
+        {
+          "ParameterName": "NormalDetail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UN_DetailTex_Materials_UN_DetailTex_Crackle7_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_DetailTex_Materials_UN_DetailTex_Crackle7_N.0"
+          },
+          "ExpressionGUID": "9999F8F6-4333B4BC-0496498B-7995BDF7"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Walkways_SM_Materials_T_ASC_Floor_SM_WALKWAY_ComboA_D.0"
+          },
+          "ExpressionGUID": "3900E298-406195EE-947190A7-F5CA9242"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "NormalDetailMultiply",
+          "ParameterValue": {
+            "R": 0.391572,
+            "G": 0.391572,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "A8A800"
+          },
+          "ExpressionGUID": "4B47FBC8-4E470495-D65B68A5-F600F873"
+        },
+        {
+          "ParameterName": "NormalMultiply",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "4BA727E8-48652F4E-2683C5B9-7C0822D1"
+        }
+      ]
+    }
+  }
+}

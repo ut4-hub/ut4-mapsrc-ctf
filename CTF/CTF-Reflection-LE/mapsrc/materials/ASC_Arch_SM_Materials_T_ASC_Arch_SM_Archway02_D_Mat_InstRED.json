@@ -1,0 +1,24 @@
+{
+  "name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway02_D_Mat_InstRED",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway02_D_Mat_InstRED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway02_D_Mat_InstRED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway02_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Arch_SM_Materials_T_ASC_Arch_SM_Archway02_D_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

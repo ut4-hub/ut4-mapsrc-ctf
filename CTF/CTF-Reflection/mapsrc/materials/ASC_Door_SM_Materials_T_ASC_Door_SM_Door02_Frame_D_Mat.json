@@ -1,0 +1,225 @@
+{
+  "name": "ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/Engine_MI_Shaders/T_Emissive.T_Emissive",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Arch2_SM_WoodDetail_01_N.T_ASC_Arch2_SM_WoodDetail_01_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Door_SM_Door02_Frame_N.T_ASC_Door_SM_Door02_Frame_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/T_ASC_Door_SM_Door02_Frame_S.T_ASC_Door_SM_Door02_Frame_S",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/Texture/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D.ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -384,
+      "EditorY": 624,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionStaticSwitchParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionStaticSwitchParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionStaticSwitchParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionStaticSwitchParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionTextureSampleParameter2D_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionTextureSampleParameter2D_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Door_SM_Materials_T_ASC_Door_SM_Door02_Frame_D_Mat.13"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "68B0E9D7-49FBCC63-6E6374AB-673664FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ConvertFromDiffSpec'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec"
+          }
+        },
+        {
+          "StateId": "13ECABE7-496E9657-5F7A3B89-98C9DD01",
+          "Function": {
+            "ObjectName": "MaterialFunction'PowerToRoughness'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "94EFBD46-430D59E0-5527629F-5931A4E0"
+    }
+  }
+}

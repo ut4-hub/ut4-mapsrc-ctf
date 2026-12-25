@@ -1,0 +1,13 @@
+{
+ "file": "CTF-RocketAbyssRG_Jeremy.mapsrc-bundle.tar.gz",
+ "files": 308,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ee47b5105af39b8b69c57f89e316a9a327282083df3e2dfd5b0671dd53770df4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-rocketabyssrg_jeremy-v1"
+ },
+ "sha256": "0c5d294be643b518275987d51f59882fca51cb3269abfecb7ae2be91c00f1b17",
+ "size": 190176088
+}

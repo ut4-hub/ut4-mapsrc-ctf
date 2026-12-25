@@ -1,0 +1,29 @@
+{
+  "name": "ASC_Deco_Statue_SM_Materials_T_ASC_Deco_SM_Statue02_D_Mat_Inst2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Deco_Statue_SM_Materials_T_ASC_Deco_SM_Statue02_D_Mat_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Deco_Statue_SM_Materials_T_ASC_Deco_SM_Statue02_D_Mat_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ASC_Deco_Statue_SM_Materials_T_ASC_Deco_SM_Statue02_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Deco_Statue_SM_Materials_T_ASC_Deco_SM_Statue02_D_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Lerp Alpha",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "43ACAF95-48234FAC-DCDA838F-82CDEB30"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

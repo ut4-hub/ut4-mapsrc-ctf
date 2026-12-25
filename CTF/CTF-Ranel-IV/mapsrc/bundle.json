@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Ranel-IV.mapsrc-bundle.tar.gz",
+ "files": 68,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:48c017c30b90690c8df2c80a3f28d920c63920878114a6a9e6853c93e09093d6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-ranel-iv-v1"
+ },
+ "sha256": "ffbad6f7155dbaed139d916922617a09c0813281522c69d99dfe6594801a1c5d",
+ "size": 8177770
+}

@@ -1,0 +1,72 @@
+{
+  "name": "UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D.UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desauration",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0C78C198-42BDAC43-BBC795BA-9D9780B7"
+        },
+        {
+          "ParameterName": "Emmisive Boost",
+          "ParameterValue": 0.229358,
+          "ExpressionGUID": "1CFB3C56-4C2F48C8-BDB4D8B1-5F4A4075"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Opacity Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D.0"
+          },
+          "ExpressionGUID": "A75456B0-44E5682A-FDF83FB7-3357E410"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Foliage_SM_Materials_T_UN_Foliage_SM_TreeLeaf01_D.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseOpacityTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "6F2172E849C407951E763C9162CAEA67"
+      }
+    ],
+    "componentMasks": []
+  }
+}

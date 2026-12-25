@@ -1,0 +1,13 @@
+{
+ "file": "CTF-ranel-Hz48-v02.mapsrc-bundle.tar.gz",
+ "files": 75,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:050bb3a09f4f7d464eb95c416622f9d49cc8c9801d08043db2ca8ac40f60f3e3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-ranel-hz48-v02-v1"
+ },
+ "sha256": "b7d2b35d8319fbd6f495b0a672fdf6ea997fad0aa30643f6c76538c182406096",
+ "size": 34465150
+}

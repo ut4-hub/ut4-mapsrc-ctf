@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Xaero",
+ "counts": {
+  "actors": 401,
+  "bundle_files": 71,
+  "exports": 3461,
+  "external_packages": 44,
+  "materials": 2
+ },
+ "exported_utc": "2026-12-25T05:45:23Z",
+ "map": "CTF-strident",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "84f376287de6b8993d2c21a8c0cef90a",
+  "name": "CTF-strident-WindowsNoEditor.pak",
+  "sha256": "d244be5ac9c1a5c10ad9fcc91ecf06f396856b3291104951782b745487600838"
+ },
+ "source_url": "https://utcustomcontent.com/version/4342/file",
+ "title": "CTF-SStrident",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

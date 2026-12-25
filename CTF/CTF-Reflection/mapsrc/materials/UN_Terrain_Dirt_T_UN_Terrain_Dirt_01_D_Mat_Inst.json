@@ -1,0 +1,24 @@
+{
+  "name": "UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/UN_Terrain_Dirt_T_UN_Terrain_Dirt_01_D_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "M_Utility_Refract",
+  "target": "/Game/SuperGrid/Tutorial/Utility/Materials/M_Utility_Refract",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SuperGrid/Tutorial/Utility/Textures/T_Distortion_N.T_Distortion_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Utility_Refract",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Utility_Refract:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_Utility_Refract.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Utility_Refract:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_Utility_Refract.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Utility_Refract:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_Utility_Refract.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Utility_Refract:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_Utility_Refract.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8E3B4BDA-4C680163-72A351B0-07310DBC"
+    }
+  }
+}

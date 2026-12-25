@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 932,
+  "bundle_files": 113,
+  "exports": 11954,
+  "external_packages": 37,
+  "materials": 23
+ },
+ "exported_utc": "2026-12-25T05:39:01Z",
+ "map": "CTF-Subrosa",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "6a97acc7cea90169d730fae84be803ec",
+  "name": "CTF-Subrosa-WindowsNoEditor.pak",
+  "sha256": "ab4a324ea3a49409aad16cc56a29193a7354c766d9f775e42c9b78c95f4c63c9"
+ },
+ "source_url": "https://utcustomcontent.com/version/3865/file",
+ "title": "CTF-Subrosa",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

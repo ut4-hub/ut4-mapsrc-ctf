@@ -1,0 +1,56 @@
+{
+  "name": "MI_Background_Island",
+  "target": "/Game/Landscape_Pack_01/Materials/Backgrounds/MI_Background_Island",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Background_Island",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Island'",
+        "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/MI_Island.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Layer 1 - Far Tiling",
+          "ParameterValue": 8.757729,
+          "ExpressionGUID": "D4EF06E8-41744F95-A9BB9F97-C9D2C1E6"
+        },
+        {
+          "ParameterName": "Layer 1.1 - Far Tiling",
+          "ParameterValue": 20.000683,
+          "ExpressionGUID": "CDC1BCE6-4507DD5A-C5F47094-0E40623F"
+        },
+        {
+          "ParameterName": "Layer 2 - Far Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "E61E7AB7-40A480E7-DAA1EFAB-9AEC4B82"
+        },
+        {
+          "ParameterName": "Layer 3 - Far Tiling",
+          "ParameterValue": 17.53356,
+          "ExpressionGUID": "81B11D37-4FBD7E69-05F8FFBE-5689D782"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use for background mesh",
+        "value": true,
+        "overridden": true,
+        "guid": "7C204FF54931F98E727883A84AD4A536"
+      }
+    ],
+    "componentMasks": []
+  }
+}

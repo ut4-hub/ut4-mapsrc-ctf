@@ -1,0 +1,13 @@
+{
+ "file": "CTF-ShoppingCentre.mapsrc-bundle.tar.gz",
+ "files": 37,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:aa0818f225703d6a02ee560ac72d0859d1c442f7a614548cccbb70b0383d24cc",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-shoppingcentre-v1"
+ },
+ "sha256": "d6d576e8603438182d269f5c042640008735efb67d12cad77aa75321c48d5bc4",
+ "size": 2710319
+}

@@ -1,0 +1,42 @@
+{
+  "name": "M_Tut_LightC",
+  "target": "/Game/SuperGrid/Tutorial/MaterialInstances/M_Tut_LightC",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_LightC",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Utility_Light'",
+        "ObjectPath": "UnrealTournament/Content/SuperGrid/Tutorial/Utility/Materials/M_Utility_Light.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Intensity",
+          "ParameterValue": 1.4,
+          "ExpressionGUID": "DC3A2062-4C160223-6A96CEA4-FFC1D6CD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.695,
+            "G": 0.241064,
+            "B": 0.024586,
+            "A": 1.0,
+            "Hex": "DA872B"
+          },
+          "ExpressionGUID": "C1B7FBDD-48B58F53-CB0924B8-F4FE6A44"
+        }
+      ]
+    }
+  }
+}

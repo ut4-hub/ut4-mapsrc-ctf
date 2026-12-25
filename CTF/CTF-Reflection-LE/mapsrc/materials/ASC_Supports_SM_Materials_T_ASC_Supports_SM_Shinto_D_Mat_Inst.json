@@ -1,0 +1,66 @@
+{
+  "name": "ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D.ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D_Mat.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SpecPower",
+          "ParameterValue": 25.0,
+          "ExpressionGUID": "9168F24C-4355D7D6-E85B3981-43BBB8CD"
+        },
+        {
+          "ParameterName": "SpecularMultValue",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "5EABB706-429D4643-56852D94-AC6AAE51"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D.0"
+          },
+          "ExpressionGUID": "75F622B5-426423AF-7E7F02B2-3D9D20C5"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Supports_SM_Materials_T_ASC_Supports_SM_Shinto_D.0"
+          },
+          "ExpressionGUID": "246D3DCB-4C015BC1-9F825AAB-9B6FECFE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Diffuse as Specular",
+        "value": true,
+        "overridden": true,
+        "guid": "F3421CA44AECC2AEB7581192DDB8E692"
+      }
+    ],
+    "componentMasks": []
+  }
+}

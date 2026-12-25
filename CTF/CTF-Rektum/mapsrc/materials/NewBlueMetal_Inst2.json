@@ -1,0 +1,37 @@
+{
+  "name": "NewBlueMetal_Inst2",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Materials/NewBlueMetal_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "NewBlueMetal_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'NewBlueMetal'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Materials/NewBlueMetal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Size",
+          "ParameterValue": {
+            "R": 3000.0,
+            "G": 3000.0,
+            "B": 3000.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "D2AD8124-4CE090B5-36950CB5-85B83C65"
+        }
+      ]
+    }
+  }
+}

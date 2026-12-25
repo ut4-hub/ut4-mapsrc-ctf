@@ -1,0 +1,37 @@
+{
+  "name": "ASC_Windows_SM_Materials_T_ASC_Win_SM_Window01_D_Mat_Inst2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Windows_SM_Materials_T_ASC_Win_SM_Window01_D_Mat_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ASC_Windows_SM_Materials_T_ASC_Win_SM_Window01_D_Mat_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ASC_Windows_SM_Materials_T_ASC_Win_SM_Window01_D_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/ASC_Windows_SM_Materials_T_ASC_Win_SM_Window01_D_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 10.0,
+            "B": 25.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "33234E1D-4C1A1432-CA9197AB-6EAEA96E"
+        }
+      ]
+    }
+  }
+}

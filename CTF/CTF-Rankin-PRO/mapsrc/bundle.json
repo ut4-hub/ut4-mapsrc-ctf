@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Rankin-PRO.mapsrc-bundle.tar.gz",
+ "files": 194,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:20cde145f897c51644fffcbb2ea6fcc2c485c747de7139726971c5a2d2f0df98",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-rankin-pro-v1"
+ },
+ "sha256": "f7d73bba5cd49250b3012d6792d0afb8848105e2ba8e41b70d86b8a9daaf0e4d",
+ "size": 142148391
+}

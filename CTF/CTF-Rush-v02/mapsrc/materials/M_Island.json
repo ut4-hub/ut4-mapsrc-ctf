@@ -1,0 +1,868 @@
+{
+  "name": "M_Island",
+  "target": "/Game/Landscape_Pack_01/Materials/Landscape/M_Island",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Landscape_Pack_01/Textures/Bakes/T_Island_N.T_Island_N",
+    "/Game/Landscape_Pack_01/Textures/Masks/T_Variation_Masks_01.T_Variation_Masks_01",
+    "/Game/Landscape_Pack_01/Textures/SplatMaps/T_Island_Splat.T_Island_Splat",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_01_A.T_Grass_01_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_01_N.T_Grass_01_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_04_A.T_Grass_04_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_04_N.T_Grass_04_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Pebbles_01_H.T_Pebbles_01_H",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_A.T_Rock_01_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_H.T_Rock_01_H",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_N.T_Rock_01_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_01_A.T_Sand_01_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_01_H.T_Sand_01_H",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_07_N.T_Sand_07_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_08_H.T_Sand_08_H",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_09_N.T_Sand_09_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Island",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_89",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_85",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 4384,
+      "EditorY": 784,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Island:MaterialExpressionStaticSwitchParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.66"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_63'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_46'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_82'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_173'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_174'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_175'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.98"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.99"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_47'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_176'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_177'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_83'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_178'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.100"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_49'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_180'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_181'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_182'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_183'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_184'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_84'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.101"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_50'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_186'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_187'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_85'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_188'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.102"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.103"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.104"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_86'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Island:MaterialExpressionTextureObject_16'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.72"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_189'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_87'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_88'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Island:MaterialExpressionTextureObject_17'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.73"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_190'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Island:MaterialExpressionStaticSwitchParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.67"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Island:MaterialExpressionStaticSwitchParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_191'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_51'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Island:MaterialExpressionStaticSwitchParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.69"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Island:MaterialExpressionStaticSwitchParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.70"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_89'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Island:MaterialExpressionTextureObject_18'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.74"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_192'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.43"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.105"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_193'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.44"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_194'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.45"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_195'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.46"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_196'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.47"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Island:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.76"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_197'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_198'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_52'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Island:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.77"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_199'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.50"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Island:MaterialExpressionVectorParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.106"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_200'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_90'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_68'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.81"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_69'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.82"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_70'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.83"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_71'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.84"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_72'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.85"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_73'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.86"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_74'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.87"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_75'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.88"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_76'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.89"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_77'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.90"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_78'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.91"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_79'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.92"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_80'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.93"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_81'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.94"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_82'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.95"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_83'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.96"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Island:MaterialExpressionTextureSampleParameter2D_84'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.97"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Island:MaterialExpressionTextureObject_19'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.75"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_201'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_202'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_203'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_204'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Island:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.78"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_53'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_205'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_206'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Island:MaterialExpressionStaticSwitchParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.71"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_59'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Island:MaterialExpressionMaterialFunctionCall_96'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Island:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.79"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_207'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_208'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_209'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_210'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.61"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_211'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Island:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.80"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Island:MaterialExpressionLandscapeLayerCoords_64'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_212'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.63"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Island:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Island.65"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F0508B51-4EACCAE3-E466FCAC-59FB082E"
+    }
+  }
+}

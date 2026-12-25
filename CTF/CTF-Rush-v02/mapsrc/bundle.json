@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Rush-v02.mapsrc-bundle.tar.gz",
+ "files": 167,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:28c05a70bf13d9ce89a49ec994129c9596b2fe5550720777f11117e856f54dac",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-rush-v02-v1"
+ },
+ "sha256": "abfca77409f81ab2470ae8eaf687a1ca4ea8779bf8b40bb7b280752ed9a8528d",
+ "size": 164713231
+}

@@ -1,0 +1,59 @@
+{
+  "name": "M_DistortionCreek_Inst",
+  "target": "/Game/Reflection/Water/M_DistortionCreek_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DistortionCreek_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DistortionCreek'",
+        "ObjectPath": "UnrealTournament/Content/Reflection/Water/M_DistortionCreek.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base Opacity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "FF40664A-49A835D9-B62024B0-18066D94"
+        },
+        {
+          "ParameterName": "CDFLength",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "F40B2241-4363717E-A6F22DBE-24F621B4"
+        },
+        {
+          "ParameterName": "CDFOffest",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "48F9BCE7-48019C7A-74982AA0-DEE6751F"
+        },
+        {
+          "ParameterName": "DFOpacity",
+          "ParameterValue": 0.587156,
+          "ExpressionGUID": "9EDF80DC-4D6569EC-31F9CDB4-3CF0B310"
+        },
+        {
+          "ParameterName": "Minimum Shore Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "19B13AAE-45DBD4EA-C8AB4C87-7EA9148E"
+        },
+        {
+          "ParameterName": "ShoreDepth",
+          "ParameterValue": 32.0,
+          "ExpressionGUID": "F5EC4F4C-4DCBFC79-63158AA5-7AB5F24B"
+        },
+        {
+          "ParameterName": "Water Height",
+          "ParameterValue": 212.89708,
+          "ExpressionGUID": "07B9E714-4E8A9C92-56555F9A-64834C89"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

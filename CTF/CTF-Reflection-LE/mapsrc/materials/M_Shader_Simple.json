@@ -1,0 +1,235 @@
+{
+  "name": "M_Shader_Simple",
+  "target": "/Game/Engine_MI_Shaders/M_Shader_Simple",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/Engine_MI_Shaders/T_Emissive.T_Emissive",
+    "/Engine/Engine_MI_Shaders/T_Normal.T_Normal",
+    "/Engine/Engine_MI_Shaders/T_Reflection.T_Reflection"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shader_Simple",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_21",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_20",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shader_Simple:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Shader_Simple:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Shader_Simple:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Shader_Simple:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Shader_Simple:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shader_Simple:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shader_Simple:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shader_Simple:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shader_Simple:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shader_Simple:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Shader_Simple:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shader_Simple:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Shader_Simple:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Shader_Simple:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Shader_Simple:MaterialExpressionStaticSwitchParameter_14'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Shader_Simple:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Shader_Simple:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shader_Simple:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shader_Simple:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "Engine/Content/Engine_MI_Shaders/M_Shader_Simple.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "13ECABE7-496E9657-5F7A3B89-98C9DD01",
+          "Function": {
+            "ObjectName": "MaterialFunction'PowerToRoughness'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness"
+          }
+        },
+        {
+          "StateId": "68B0E9D7-49FBCC63-6E6374AB-673664FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ConvertFromDiffSpec'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec"
+          }
+        }
+      ],
+      "StateId": "4E55C6EE-47848F6A-A97B4DB6-FD077CB7"
+    }
+  }
+}

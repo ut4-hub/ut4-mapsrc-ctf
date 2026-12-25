@@ -1,0 +1,45 @@
+{
+  "name": "I_TeamR_Mat",
+  "target": "/Game/RestrictedAssets/Environments/TeamDecos/Textures/I_TeamR_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/I_TeamR.I_TeamR"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "I_TeamR_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithClothing": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'I_TeamR_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/TeamDecos/Textures/I_TeamR_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F9D08964-41E13D93-9C1D39A4-C603C81D"
+    }
+  }
+}

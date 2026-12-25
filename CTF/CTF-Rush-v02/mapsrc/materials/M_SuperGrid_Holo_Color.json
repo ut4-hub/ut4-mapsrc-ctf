@@ -1,0 +1,48 @@
+{
+  "name": "M_SuperGrid_Holo_Color",
+  "target": "/Game/SuperGrid/Materials/Palette/M_SuperGrid_Holo_Color",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SuperGrid_Holo_Color",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SuperGrid_Holographic_CustomSpeed'",
+        "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic_CustomSpeed.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "PrimaryColor",
+          "ParameterValue": {
+            "R": 0.0366,
+            "G": 0.4026,
+            "B": 0.915,
+            "A": 5.0,
+            "Hex": "35AAF6"
+          },
+          "ExpressionGUID": "E27F12EF-458D3762-7A8585B0-428CD615"
+        },
+        {
+          "ParameterName": "SecondaryColor",
+          "ParameterValue": {
+            "R": 0.08815,
+            "G": 0.113468,
+            "B": 0.205,
+            "A": 2.0,
+            "Hex": "545E7D"
+          },
+          "ExpressionGUID": "3D1DDC11-4C04250B-A156E2AB-9D109EBC"
+        }
+      ]
+    }
+  }
+}

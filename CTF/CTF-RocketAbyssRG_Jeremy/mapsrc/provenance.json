@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Aeidus",
+ "counts": {
+  "actors": 900,
+  "bundle_files": 308,
+  "exports": 28788,
+  "external_packages": 25,
+  "materials": 30
+ },
+ "exported_utc": "2026-12-25T05:38:23Z",
+ "map": "CTF-RocketAbyssRG_Jeremy",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0dfb31c339abafe3c735d665bf209446",
+  "name": "CTF-RocketAbyssRG_Jeremy-WindowsNoEditor.pak",
+  "sha256": "e2fa35431075a62d6f02629a9ba247f4ef68bc6e58aedbe06071c69dcd6dddb5"
+ },
+ "source_url": "https://utcustomcontent.com/version/5475/file",
+ "title": "CTF-Rocket_AbyssRG_Jeremy",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

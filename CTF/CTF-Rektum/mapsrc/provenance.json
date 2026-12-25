@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "jrrtokin",
+ "counts": {
+  "actors": 331,
+  "bundle_files": 99,
+  "exports": 9293,
+  "external_packages": 27,
+  "materials": 14
+ },
+ "exported_utc": "2026-12-25T05:35:04Z",
+ "map": "CTF-Rektum",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f0fcb3d920eee5b93eacf22d5878766b",
+  "name": "CTF-Rektum-WindowsNoEditor.pak",
+  "sha256": "e53f42818e97d51d94191a187bd5aee79d1e40bc571e21d6356819c3eac92885"
+ },
+ "source_url": "https://utcustomcontent.com/version/4022/file",
+ "title": "CTF-Rektum",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

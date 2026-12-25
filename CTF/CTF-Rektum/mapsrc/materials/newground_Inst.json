@@ -1,0 +1,37 @@
+{
+  "name": "newground_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Materials/newground_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "newground_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'newground'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/newground.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": {
+            "R": 1280.0,
+            "G": 1280.0,
+            "B": 1280.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "9E611239-45236DEA-CF709181-1ADE484F"
+        }
+      ]
+    }
+  }
+}

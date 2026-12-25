@@ -1,0 +1,44 @@
+{
+  "name": "TestforGround",
+  "target": "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Floors/Materials/TestforGround",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TestforGround",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Plains_Floors_Block'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Floors/Materials/M_Plains_Floors_Block.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NUTiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "8D09D674-4D4357CD-B1C8A9B3-06EA5EEA"
+        },
+        {
+          "ParameterName": "Utiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "66B6E75B-4A38F64C-DD2D7A94-C16A44E5"
+        },
+        {
+          "ParameterName": "Vtiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "07061888-4029D39B-C23D6C9B-25A2E228"
+        },
+        {
+          "ParameterName": "VUtiling",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "8F87615A-45C6EB72-44DE93BA-56D42081"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

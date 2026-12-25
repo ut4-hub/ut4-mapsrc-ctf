@@ -1,0 +1,118 @@
+{
+  "name": "EngineVolumetrics_Fogsheet_Materials_T_EV_FogSheet_Falloff_01_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/EngineVolumetrics_Fogsheet_Materials_T_EV_FogSheet_Falloff_01_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "EngineVolumetrics_Fogsheet_Materials_T_EV_FogSheet_Falloff_01_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'EngineVolumetrics_Fogsheet_Materials_T_EV_FogSheet_Falloff_01_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Reflection-UT3/EngineVolumetrics_Fogsheet_Materials_T_EV_FogSheet_Falloff_01_Mat.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Density",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A3FC7F4D-456AE9F2-06143CA5-5A4A581B"
+        },
+        {
+          "ParameterName": "Distance",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "45C85504-4BE79642-063FC69B-5E1E0843"
+        },
+        {
+          "ParameterName": "Falloff Exponent",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "634A4E20-4B7500C1-777E97A2-C12BA82D"
+        },
+        {
+          "ParameterName": "FarFadeDistance",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F3DFA658-42ACCD40-21C52EBB-4DCA3DE3"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "ED1497F3-4171B1B3-E43FD6BC-55B70DAF"
+        },
+        {
+          "ParameterName": "PanningSpeed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "764E0D5D-4D366C99-BDDE2497-15612652"
+        },
+        {
+          "ParameterName": "TextureContrast",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "31850D12-44B53E44-4AE264AC-BC53ED48"
+        },
+        {
+          "ParameterName": "TextureScale",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "4E9CCD81-4366B9CB-C1CC4CB5-57FB6F51"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "4E20BE69-4C5E1DFB-FD27D193-52AC8696"
+        },
+        {
+          "ParameterName": "DotVector",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "0000FF"
+          },
+          "ExpressionGUID": "4C9262E9-4DE0689E-565A8888-4A7EF675"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Translucent",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "FadeWithDistance",
+        "value": true,
+        "overridden": true,
+        "guid": "6B3056864CFD9552C59376A82307C37C"
+      },
+      {
+        "name": "UseDepthBiasedAlpha",
+        "value": true,
+        "overridden": true,
+        "guid": "F0A9F5DA426987F9133454AC11D7680F"
+      },
+      {
+        "name": "UseTextureOverlay",
+        "value": true,
+        "overridden": true,
+        "guid": "F801649B4AC6FA303E255999562385E4"
+      }
+    ],
+    "componentMasks": []
+  }
+}
