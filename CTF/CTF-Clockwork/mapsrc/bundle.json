@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Clockwork.mapsrc-bundle.tar.gz",
+ "files": 80,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:35404228b867a5280b0f915b264d1ed0b83622fa52cca104073b2ee11c19d152",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-clockwork-v1"
+ },
+ "sha256": "e3ac7fe73452673be33b7ed7ba01456b440bb194129d8affaf89fe025b68ff48",
+ "size": 11926109
+}

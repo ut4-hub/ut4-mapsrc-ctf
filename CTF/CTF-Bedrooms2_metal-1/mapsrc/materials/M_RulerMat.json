@@ -1,0 +1,43 @@
+{
+  "name": "M_RulerMat",
+  "target": "/Game/MetalCustom/Maps/CTF-Bedrooms2/M_RulerMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/CTF-Bedrooms2/RainbowRulerTexture.RainbowRulerTexture"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_RulerMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_RulerMat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/M_RulerMat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0982E732-46084381-B37D4F90-76AAFFEA"
+    }
+  }
+}

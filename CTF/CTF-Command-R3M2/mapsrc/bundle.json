@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Command-R3M2.mapsrc-bundle.tar.gz",
+ "files": 33,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:9df59f925d4c62e322e5e78be2e6d015cc9027213dcdda42666a7e34d7e692a8",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-command-r3m2-v1"
+ },
+ "sha256": "ab708ea3b429cc3eafc70300b9d7c50b4a70cb9b6c8c9ca39040514117885837",
+ "size": 10494620
+}

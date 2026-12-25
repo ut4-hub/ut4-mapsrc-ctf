@@ -1,0 +1,36 @@
+{
+  "name": "M_RulerMat_Inst_Yellow",
+  "target": "/Game/MetalCustom/Maps/CTF-Bedrooms2/M_RulerMat_Inst_Yellow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/CTF-Bedrooms2/YellowRulerTexture.YellowRulerTexture"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_RulerMat_Inst_Yellow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_RulerMat'",
+        "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/M_RulerMat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "RulerDiffuseTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'YellowRulerTexture'",
+            "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/YellowRulerTexture.0"
+          },
+          "ExpressionGUID": "8D569E56-4E64BEE1-84184A86-512683D0"
+        }
+      ]
+    }
+  }
+}

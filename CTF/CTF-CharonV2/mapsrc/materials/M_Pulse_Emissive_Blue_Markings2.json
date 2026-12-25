@@ -1,0 +1,177 @@
+{
+  "name": "M_Pulse_Emissive_Blue_Markings2",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/TilingNoise03.TilingNoise03",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Red_Sigil.T_Red_Sigil"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Pulse_Emissive_Blue_Markings2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Emissive",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Pulse_Emissive_Blue_Markings2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Blue_Markings2.15"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C7F5095E-4A61DA61-AE73EDA0-ABE7A16D"
+    }
+  }
+}

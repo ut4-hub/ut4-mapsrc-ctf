@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 499,
+  "bundle_files": 91,
+  "exports": 2041,
+  "external_packages": 66,
+  "materials": 2
+ },
+ "exported_utc": "2026-12-24T05:53:27Z",
+ "map": "CTF-BollWerK_UT4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "78e0c281af2f7bc934a1efe84f03d724",
+  "name": "CTF-BollWerK_UT4-WindowsNoEditor.pak",
+  "sha256": "a71de8664ade88898a406d4b925641ebcf8bccdadf34bb31d81de0eec5e97ef0"
+ },
+ "source_url": "https://utcustomcontent.com/version/415/file",
+ "title": "CTF-BollWerK_WIP",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

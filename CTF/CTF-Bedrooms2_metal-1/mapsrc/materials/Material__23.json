@@ -1,0 +1,38 @@
+{
+  "name": "Material__23",
+  "target": "/Game/MetalCustom/Maps/CTF-Bedrooms2/Material__23",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Material__23",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E807A349-447215D3-0849B592-6C4CEC6F"
+    }
+  }
+}

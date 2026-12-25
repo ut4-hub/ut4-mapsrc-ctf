@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Centias.mapsrc-bundle.tar.gz",
+ "files": 37,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:83a601ff387ace20dae24c5ac4f89521098a1f4a814f3952a1cab1bc555a73c0",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-centias-v1"
+ },
+ "sha256": "0c0c5623286d9e25e9dda7d49eeeb445bcbd0c503f86ea5967e59eb7dca3a1aa",
+ "size": 7910142
+}

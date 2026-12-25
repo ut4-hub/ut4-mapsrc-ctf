@@ -1,0 +1,39 @@
+{
+  "name": "darkgrey",
+  "target": "/Game/BurgerWars-Materials/darkgrey",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "darkgrey",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E7D5B27F-4B20EF1A-D2ECCDA9-A2C3C5D4"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "darkRedBrickWall2_Inst",
+  "target": "/Game/BurgerWars-Materials/darkRedBrickWall2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "darkRedBrickWall2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'darkRedBrickWall2'",
+        "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/darkRedBrickWall2.0"
+      }
+    }
+  }
+}

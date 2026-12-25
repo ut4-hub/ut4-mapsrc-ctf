@@ -1,0 +1,45 @@
+{
+  "name": "Mat_Clock_glass",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_Clock_glass",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/Clock/Clock_d.Clock_d",
+    "/Game/HQ_ResidentialHouse/Textures/Clock/Clock_r_ao_m.Clock_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_Clock_glass",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_Glass'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Glass.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Clock_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Clock/Clock_d.0"
+          },
+          "ExpressionGUID": "EE0F2D06-49198199-47EDED80-0477275A"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Clock_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Clock/Clock_r_ao_m.0"
+          },
+          "ExpressionGUID": "DB5B306E-4B1F6DB7-E90406B7-1766E47A"
+        }
+      ]
+    }
+  }
+}

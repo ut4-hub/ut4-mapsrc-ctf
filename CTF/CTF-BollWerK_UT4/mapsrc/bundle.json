@@ -1,0 +1,13 @@
+{
+ "file": "CTF-BollWerK_UT4.mapsrc-bundle.tar.gz",
+ "files": 91,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:0b65b4e377a485b8e1a15f30c90f082e398c8e35d27a3458a13bcf008c5c41fd",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bollwerk_ut4-v1"
+ },
+ "sha256": "7d9730ba4ef8e649c0fdce88c0df70f01eb96d18ab6ddf399c87aa02c619ebcc",
+ "size": 11525092
+}

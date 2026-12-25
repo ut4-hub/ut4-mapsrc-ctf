@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Bedrooms2-SB_metal-1.mapsrc-bundle.tar.gz",
+ "files": 568,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:79ca68ecb7680993f596607c45d643afdcc7d59e83fad59d3f280963bee2d4ba",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bedrooms2-sb_metal-1-v1"
+ },
+ "sha256": "2e497740c794d1c3b3ed9fd5d9ea1c5a81b1de50a1757b72e71d43c3a0001f5e",
+ "size": 534578124
+}

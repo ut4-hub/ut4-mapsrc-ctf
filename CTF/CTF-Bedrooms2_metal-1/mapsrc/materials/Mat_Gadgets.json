@@ -1,0 +1,73 @@
+{
+  "name": "Mat_Gadgets",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_Gadgets",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_d.Gadgets_d",
+    "/Game/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_e.Gadgets_e",
+    "/Game/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_n.Gadgets_n",
+    "/Game/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_r_ao_m.Gadgets_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_Gadgets",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_OpaqueEmissive'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_OpaqueEmissive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emission Intensity",
+          "ParameterValue": 1.3,
+          "ExpressionGUID": "711C4B1B-48D5B441-781D2D9A-0C3AE8FA"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.12,
+          "ExpressionGUID": "7A206C44-436B0524-6B51BAAB-D4ACFACD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gadgets_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_d.0"
+          },
+          "ExpressionGUID": "D3A4CFCE-4D6452B5-7B4F92AA-699E99C6"
+        },
+        {
+          "ParameterName": "Emission",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gadgets_e'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_e.0"
+          },
+          "ExpressionGUID": "283AD802-46FEF4FF-14A172A6-C4DFB00A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gadgets_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_n.0"
+          },
+          "ExpressionGUID": "9A7B01F8-4BC5A113-5D80919D-0ACAC76A"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gadgets_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Gadgets/Gadgets_r_ao_m.0"
+          },
+          "ExpressionGUID": "70304DC9-411701D9-BE7887AC-CA8A0104"
+        }
+      ]
+    }
+  }
+}

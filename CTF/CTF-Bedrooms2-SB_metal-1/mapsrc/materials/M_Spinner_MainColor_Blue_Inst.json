@@ -1,0 +1,37 @@
+{
+  "name": "M_Spinner_MainColor_Blue_Inst",
+  "target": "/Game/MetalCustom/Maps/CTF-Bedrooms2/M_Spinner_MainColor_Blue_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Spinner_MainColor_Blue_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Spinner_MainColor_Pink'",
+        "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/M_Spinner_MainColor_Pink.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.0423,
+            "G": 0.099327,
+            "B": 0.47,
+            "A": 0.0,
+            "Hex": "3A59B7"
+          },
+          "ExpressionGUID": "F1DE653B-430AE431-89211AAB-0FE4177E"
+        }
+      ]
+    }
+  }
+}

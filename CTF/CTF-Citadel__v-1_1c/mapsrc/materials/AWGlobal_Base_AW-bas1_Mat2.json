@@ -1,0 +1,43 @@
+{
+  "name": "AWGlobal_Base_AW-bas1_Mat2",
+  "target": "/Game/AWGlobal_Base_AW-bas1_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AWGlobal_Base_AW-bas1.AWGlobal_Base_AW-bas1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AWGlobal_Base_AW-bas1_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AWGlobal_Base_AW-bas1_Mat2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/AWGlobal_Base_AW-bas1_Mat2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0EF45E5C-477501E4-F2DA3183-ED27A0AF"
+    }
+  }
+}

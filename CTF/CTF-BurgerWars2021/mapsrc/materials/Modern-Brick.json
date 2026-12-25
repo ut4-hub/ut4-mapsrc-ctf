@@ -1,0 +1,170 @@
+{
+  "name": "Modern-Brick",
+  "target": "/Game/BurgerWars-Materials/Modern-Brick",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BurgerWars-Materials/20210403_105441-redstreettiles-zigzag-normal.20210403_105441-redstreettiles-zigzag-normal",
+    "/Game/BurgerWars-Materials/20210403_105441-redstreettiles-zigzag-spec2.20210403_105441-redstreettiles-zigzag-spec2",
+    "/Game/BurgerWars-Materials/modern-brick-big-darkgray-normal.modern-brick-big-darkgray-normal",
+    "/Game/BurgerWars-Materials/modern-brick-big-darkgray-realdark.modern-brick-big-darkgray-realdark"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Modern-Brick",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": -352,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Modern-Brick:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Modern-Brick:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Modern-Brick:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Modern-Brick:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Modern-Brick:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Modern-Brick:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Modern-Brick:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FBB27175-414D097F-4B491587-72C6E31D"
+    }
+  }
+}

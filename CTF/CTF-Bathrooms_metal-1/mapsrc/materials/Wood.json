@@ -1,0 +1,43 @@
+{
+  "name": "Wood",
+  "target": "/Game/MetalCustom/Maps/CTF-Bathrooms/Wood",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/CTF-Bathrooms/SinkBig_Wood_diff.SinkBig_Wood_diff"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wood",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wood:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/Wood.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4E19AE83-4077200F-552CED91-9B10B143"
+    }
+  }
+}

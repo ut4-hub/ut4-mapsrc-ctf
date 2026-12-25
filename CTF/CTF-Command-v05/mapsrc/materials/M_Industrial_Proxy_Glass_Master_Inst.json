@@ -1,0 +1,53 @@
+{
+  "name": "M_Industrial_Proxy_Glass_Master_Inst",
+  "target": "/Game/Maps/CTF-Command/M_Industrial_Proxy_Glass_Master_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Industrial_Proxy_Glass_Master_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Industrial_Proxy_Glass_Master_2'",
+        "ObjectPath": "UnrealTournament/Content/Maps/CTF-Command/M_Industrial_Proxy_Glass_Master_2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "0AFD6738-466B1E93-5D050687-313AF0F8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CubeColor",
+          "ParameterValue": {
+            "R": 0.452914,
+            "G": 0.56,
+            "B": 0.507603,
+            "A": 1.0,
+            "Hex": "B4C6BD"
+          },
+          "ExpressionGUID": "6D34BDBD-45EDC958-0FF1CF87-67424DF1"
+        },
+        {
+          "ParameterName": "GlassColor",
+          "ParameterValue": {
+            "R": 0.383221,
+            "G": 0.53,
+            "B": 0.379311,
+            "A": 1.0,
+            "Hex": "A7C1A6"
+          },
+          "ExpressionGUID": "3EA17A54-4874231A-AB52208F-9A46B74C"
+        }
+      ]
+    }
+  }
+}

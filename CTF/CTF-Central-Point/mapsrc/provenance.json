@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Danos",
+ "counts": {
+  "actors": 62,
+  "bundle_files": 62,
+  "exports": 2852,
+  "external_packages": 14,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-25T05:15:22Z",
+ "map": "CTF-Central-Point",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d33f24b9fe5989b428ffcc3ed6ffa624",
+  "name": "CTF-Central-Point-WindowsNoEditor.pak",
+  "sha256": "1608263ede477df97ec0251a240925230412863ec3cbe3bcfa59488336569a94"
+ },
+ "source_url": "https://utcustomcontent.com/version/5072/file",
+ "title": "Central Point",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

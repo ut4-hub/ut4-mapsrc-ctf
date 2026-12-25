@@ -1,0 +1,73 @@
+{
+  "name": "Mat_LampPoint",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_LampPoint",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_d.LampPoint_d",
+    "/Game/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_e.LampPoint_e",
+    "/Game/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_n.LampPoint_n",
+    "/Game/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_r_ao_m.LampPoint_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_LampPoint",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_OpaqueEmissive'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_OpaqueEmissive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emission Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "711C4B1B-48D5B441-781D2D9A-0C3AE8FA"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "7A206C44-436B0524-6B51BAAB-D4ACFACD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampPoint_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_d.0"
+          },
+          "ExpressionGUID": "D3A4CFCE-4D6452B5-7B4F92AA-699E99C6"
+        },
+        {
+          "ParameterName": "Emission",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampPoint_e'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_e.0"
+          },
+          "ExpressionGUID": "283AD802-46FEF4FF-14A172A6-C4DFB00A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampPoint_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_n.0"
+          },
+          "ExpressionGUID": "9A7B01F8-4BC5A113-5D80919D-0ACAC76A"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampPoint_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/LampPoint/LampPoint_r_ao_m.0"
+          },
+          "ExpressionGUID": "70304DC9-411701D9-BE7887AC-CA8A0104"
+        }
+      ]
+    }
+  }
+}

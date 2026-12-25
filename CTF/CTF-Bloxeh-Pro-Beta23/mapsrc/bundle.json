@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Bloxeh-Pro-Beta23.mapsrc-bundle.tar.gz",
+ "files": 75,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:854d875817a4ea90075600f09b8802548f13a7b6caf5b4893eead62956e3aaae",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bloxeh-pro-beta23-v1"
+ },
+ "sha256": "521618bcf480980c35523282ad8b14f1b5d886a3f3c852b3ff8cbb238b52f40c",
+ "size": 22894287
+}

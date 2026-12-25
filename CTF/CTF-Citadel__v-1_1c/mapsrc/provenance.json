@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Narayana",
+ "counts": {
+  "actors": 155,
+  "bundle_files": 53,
+  "exports": 2637,
+  "external_packages": 21,
+  "materials": 2
+ },
+ "exported_utc": "2026-12-25T05:15:30Z",
+ "map": "CTF-Citadel__v-1_1c",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "60902af69451ed0b22a549e6a587fcf4",
+  "name": "CTF-Citadel__v-1_1c-WindowsNoEditor.pak",
+  "sha256": "42a89292c48a15f0d83cac7bd58117dc0d60d1e6faf17089986510e856abea01"
+ },
+ "source_url": "https://utcustomcontent.com/version/2958/file",
+ "title": "CTF-Citadel",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

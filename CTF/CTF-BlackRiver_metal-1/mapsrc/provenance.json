@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 1211,
+  "bundle_files": 207,
+  "exports": 26706,
+  "external_packages": 74,
+  "materials": 5
+ },
+ "exported_utc": "2026-12-25T04:58:42Z",
+ "map": "CTF-BlackRiver_metal-1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "22fefb3fad6507c9a8932e24bf5334b1",
+  "name": "CTF-BlackRiver_metal-1-WindowsNoEditor.pak",
+  "sha256": "01699273b0d6f873d5dd2460f3bcb828f2bfec75291e138d56c2c1c7f99e51a2"
+ },
+ "source_url": "https://utcustomcontent.com/version/4196/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

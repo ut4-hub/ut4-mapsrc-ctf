@@ -1,0 +1,42 @@
+{
+  "name": "MI_Decal_RustRun01R2",
+  "target": "/Game/RestrictedAssets/Environments/Charon/MI_Decal_RustRun01R2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_RustRun01R2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_RGB_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MultiplyStrength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E8F70BC7-40BF75AC-E26557BF-E7C79131"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.074397,
+            "G": 0.09,
+            "B": 0.075108,
+            "A": 1.0,
+            "Hex": "4D544D"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  }
+}

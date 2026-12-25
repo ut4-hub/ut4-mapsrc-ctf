@@ -1,0 +1,171 @@
+{
+  "name": "Cobblestone-tile",
+  "target": "/Game/BurgerWars-Materials/Cobblestone-tile",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BurgerWars-Materials/20210403_105441-redstreettiles-zigzag-normal.20210403_105441-redstreettiles-zigzag-normal",
+    "/Game/BurgerWars-Materials/cobblestone-normal.cobblestone-normal",
+    "/Game/BurgerWars-Materials/darkcobblestone.darkcobblestone",
+    "/Game/BurgerWars-Materials/occlusion-cobblestone.occlusion-cobblestone"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Cobblestone-tile",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bTangentSpaceNormal": false,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": -352,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cobblestone-tile:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cobblestone-tile:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cobblestone-tile:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Cobblestone-tile:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Cobblestone-tile:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Cobblestone-tile:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cobblestone-tile:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D6C8D281-4C7163CF-B6926282-B01C1773"
+    }
+  }
+}

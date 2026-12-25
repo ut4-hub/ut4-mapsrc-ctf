@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Colosseum.mapsrc-bundle.tar.gz",
+ "files": 105,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2fc4b5e9bbc19665eb300c16d72b2be1556a64ce81346d9c3bb680a8f961176b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-colosseum-v1"
+ },
+ "sha256": "ef80c1ef5c7bd679bd866b053c6136aff3abb9cc1f0bc1dbb99ba52a54668c20",
+ "size": 21088157
+}

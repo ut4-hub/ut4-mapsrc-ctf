@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Bleakish.mapsrc-bundle.tar.gz",
+ "files": 17,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:469478a3abdab0a626f534c5498b77ca5f4fe9ba3852f6a0ef09196eae833a9a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bleakish-v1"
+ },
+ "sha256": "86ddbca3083f3b90e9aa69a6936b8aed5e48236aef7fe693295b5ecaceee7d9f",
+ "size": 5720038
+}

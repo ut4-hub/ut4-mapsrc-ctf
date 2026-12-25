@@ -1,0 +1,155 @@
+{
+  "name": "Mat_Opaque_colorMask",
+  "target": "/Game/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/House_exterior/House_exterior_d.House_exterior_d",
+    "/Game/HQ_ResidentialHouse/Textures/House_exterior/House_exterior_mask.House_exterior_mask",
+    "/Game/HQ_ResidentialHouse/Textures/House_exterior/House_exterior_n.House_exterior_n",
+    "/Game/HQ_ResidentialHouse/Textures/House_exterior/House_exterior_r_ao_m.House_exterior_r_ao_m"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_Opaque_colorMask",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 656,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Mat_Opaque_colorMask:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Mat_Opaque_colorMask:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Mat_Opaque_colorMask:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Mat_Opaque_colorMask:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mat_Opaque_colorMask:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Mat_Opaque_colorMask:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Mat_Opaque_colorMask:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Mat_Opaque_colorMask:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Mat_Opaque_colorMask:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mat_Opaque_colorMask:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C915F704-4861A244-46CD29B0-57A28B83"
+    }
+  }
+}

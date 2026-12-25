@@ -1,0 +1,135 @@
+{
+  "name": "M_BathTiles1",
+  "target": "/Game/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DemoRoom/Textures/T_RoomTiles_M.T_RoomTiles_M",
+    "/Game/DemoRoom/Textures/T_RoomTiles_N.T_RoomTiles_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BathTiles1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 432,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BathTiles1:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BathTiles1:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BathTiles1:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BathTiles1:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BathTiles1:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BathTiles1:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BathTiles1:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/M_BathTiles1.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CF3EED66-48658191-C857F495-5DA28420"
+    }
+  }
+}

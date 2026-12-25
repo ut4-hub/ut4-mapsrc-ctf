@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Beatitude-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 107,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cb89290d67268bbf0b83d5bae8f61c3099ab39a6167a5363214b948b96329d82",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-beatitude-ut99_metal-4-v1"
+ },
+ "sha256": "4b513aa3737b876faf4b673dc6be9e007b73221fa5d01883d58fdc8c6f96556c",
+ "size": 5847037
+}

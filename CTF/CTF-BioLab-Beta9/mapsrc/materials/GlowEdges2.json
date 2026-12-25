@@ -1,0 +1,52 @@
+{
+  "name": "GlowEdges2",
+  "target": "/Game/Maps/DarkHell/GLOW/GlowEdges2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "GlowEdges2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PlatformsGLOWingEdges'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/GLOW/PlatformsGLOWingEdges.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Edge sharpness",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "3F57EB93-4AE8AE4B-71CE9D8A-4AA0D074"
+        },
+        {
+          "ParameterName": "Edge Substraction",
+          "ParameterValue": 0.076106,
+          "ExpressionGUID": "DECA5F60-4C091DDF-77DB5293-5B1929A2"
+        },
+        {
+          "ParameterName": "glow strengt",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "4EFEB39B-428E4A16-806A2AA9-610F2ECD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": {
+            "R": 0.569507,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "C7FF00"
+          },
+          "ExpressionGUID": "6BA8A13F-4C44033B-154E2EB7-5D2A5D65"
+        }
+      ]
+    }
+  }
+}

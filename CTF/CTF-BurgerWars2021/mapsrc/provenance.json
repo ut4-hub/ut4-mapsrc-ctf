@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Jayyeeet",
+ "counts": {
+  "actors": 366,
+  "bundle_files": 204,
+  "exports": 1213,
+  "external_packages": 28,
+  "materials": 40
+ },
+ "exported_utc": "2026-12-25T05:12:11Z",
+ "map": "CTF-BurgerWars2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "4e0c949f64927334711f3f52eca4eea7",
+  "name": "CTF-BurgerWars2021-WindowsNoEditor.pak",
+  "sha256": "adec17dbd934dbf2107c425c45167fec28fafa35238be5d613a72588da5fb5e1"
+ },
+ "source_url": "https://utcustomcontent.com/version/6011/file",
+ "title": "CTF-BurgerWars2021",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

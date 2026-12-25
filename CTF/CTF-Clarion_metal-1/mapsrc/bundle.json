@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Clarion_metal-1.mapsrc-bundle.tar.gz",
+ "files": 942,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:65560f28559b2815cab3c95e20ffbae57e1a83b1ad48b6428d9abe68d3710767",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-clarion_metal-1-v1"
+ },
+ "sha256": "a71fcb0b9687fa41f1f15837560c2b5bc3ff6fb54fceae0b9d98eda1d4a5544d",
+ "size": 141089144
+}

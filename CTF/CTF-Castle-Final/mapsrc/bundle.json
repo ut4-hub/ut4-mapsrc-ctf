@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Castle-Final.mapsrc-bundle.tar.gz",
+ "files": 43,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b154c738c7096fc586c6186cfae0bfc0deedc21e83e64af2a7dd28fad0286077",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-castle-final-v1"
+ },
+ "sha256": "c0576d6e29021aabd9eb5269acc5eb2bdf4bd31f29ac8078a88bdd959a7d875a",
+ "size": 5963745
+}

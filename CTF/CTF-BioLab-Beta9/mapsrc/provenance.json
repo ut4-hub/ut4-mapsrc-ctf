@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 587,
+  "bundle_files": 133,
+  "exports": 5908,
+  "external_packages": 84,
+  "materials": 40
+ },
+ "exported_utc": "2026-12-25T05:11:52Z",
+ "map": "CTF-BioLab-Beta9",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "8b7d8594c06a2f33554cba1c730f5f29",
+  "name": "CTF-BioLab-Beta9-WindowsNoEditor.pak",
+  "sha256": "386e587a22f9d893597de2b448d96b7df135d5562eabe77640683e11a425909a"
+ },
+ "source_url": "https://utcustomcontent.com/version/819/file",
+ "title": "CTF-BioLab",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

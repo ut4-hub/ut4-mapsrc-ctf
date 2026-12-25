@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 291,
+  "bundle_files": 75,
+  "exports": 2560,
+  "external_packages": 22,
+  "materials": 33
+ },
+ "exported_utc": "2026-12-25T05:12:00Z",
+ "map": "CTF-Bloxeh-Pro-Beta23",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "3c7fdd0786f625454bea2345d22688d8",
+  "name": "CTF-Bloxeh-Pro-Beta23-WindowsNoEditor.pak",
+  "sha256": "b94102e2cf82fd79267d7e9718cc64a13c900229eb89812b8d5925916f14c31e"
+ },
+ "source_url": "https://utcustomcontent.com/version/7282/file",
+ "title": "Bloxeh-Pro-Beta23",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

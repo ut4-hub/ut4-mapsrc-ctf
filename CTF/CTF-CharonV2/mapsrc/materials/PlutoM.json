@@ -1,0 +1,82 @@
+{
+  "name": "PlutoM",
+  "target": "/Game/StarterContent/Meshesjk/PlutoM",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Meshesjk/Pluto.Pluto",
+    "/Game/StarterContent/Meshesjk/Pluto2.Pluto2",
+    "/Game/StarterContent/Meshesjk/Pluto_NRM.Pluto_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PlutoM",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlutoM:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/PlutoM.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlutoM:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/PlutoM.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlutoM:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/PlutoM.1"
+        }
+      ],
+      "StateId": "1E6EF34E-4C38FCB7-EA0FAFAD-BD7B0A10"
+    }
+  }
+}

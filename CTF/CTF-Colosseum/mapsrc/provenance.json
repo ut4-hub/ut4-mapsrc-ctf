@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 337,
+  "bundle_files": 105,
+  "exports": 7096,
+  "external_packages": 43,
+  "materials": 12
+ },
+ "exported_utc": "2026-12-24T05:54:11Z",
+ "map": "CTF-Colosseum",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "5c742e357bcbf56fbd19def4a7f7c8ca",
+  "name": "CTF-Colosseum-WindowsNoEditor.pak",
+  "sha256": "bec386b91d5c50ce39a2302d9dc6b70f515d5c09c5e2a694b3ff834c5420dea2"
+ },
+ "source_url": "https://utcustomcontent.com/version/3783/file",
+ "title": "CTF-Colosseum",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "M_Spinner_MainColor_Pink",
+  "target": "/Game/MetalCustom/Maps/CTF-Bedrooms2/M_Spinner_MainColor_Pink",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Spinner_MainColor_Pink",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 240,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Spinner_MainColor_Pink:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/M_Spinner_MainColor_Pink.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "23F1BB91-430A651D-4A53E7AD-EB0B8C45"
+    }
+  }
+}

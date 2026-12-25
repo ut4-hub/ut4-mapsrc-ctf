@@ -1,0 +1,49 @@
+{
+  "name": "M_Industrial_Proxy_DisplayMatrix_Inst3",
+  "target": "/Game/Maps/CTF-Command/M_Industrial_Proxy_DisplayMatrix_Inst3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_D.T_Liandri_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Industrial_Proxy_DisplayMatrix_Inst3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Industrial_Proxy_DisplayMatrix_2'",
+        "ObjectPath": "UnrealTournament/Content/Maps/CTF-Command/M_Industrial_Proxy_DisplayMatrix_2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_D"
+          },
+          "ExpressionGUID": "B28F70DA-4F1FD733-6F77AF84-81079539"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.760417,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "E2FFFF"
+          },
+          "ExpressionGUID": "A5B083DF-4DD350D5-825DB3A9-D7822181"
+        }
+      ]
+    }
+  }
+}

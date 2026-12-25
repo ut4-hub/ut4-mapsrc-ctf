@@ -1,0 +1,53 @@
+{
+  "name": "M_Decal_Stain_splatter",
+  "target": "/Game/RestrictedAssets/Environments/Charon/M_Decal_Stain_splatter",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_D.T_Stain_Splatter_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_N.T_Stain_Splatter_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_Stain_splatter",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Stain'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/M_Decal_Stain"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stain_Splatter_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_D"
+          },
+          "ExpressionGUID": "15323199-4171BD46-FA9C9FBF-6236BE62"
+        },
+        {
+          "ParameterName": "Main Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stain_Splatter_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_N"
+          },
+          "ExpressionGUID": "23980BFD-4AC8A44F-F7E7058C-98EE1C40"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stain_Splatter_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_D"
+          },
+          "ExpressionGUID": "7337F7F7-43DA369A-1DA22B94-A8CD3CDD"
+        }
+      ]
+    }
+  }
+}

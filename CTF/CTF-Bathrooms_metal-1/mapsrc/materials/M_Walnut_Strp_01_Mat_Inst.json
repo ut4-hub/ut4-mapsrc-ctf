@@ -1,0 +1,118 @@
+{
+  "name": "M_Walnut_Strp_01_Mat_Inst",
+  "target": "/Game/4K_WoodFlooring/Materials/M_Walnut_Strp_01_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/4K_WoodFlooring/Textures/T_Strp_01_M.T_Strp_01_M",
+    "/Game/4K_WoodFlooring/Textures/T_Walnut_Strp_01_AO.T_Walnut_Strp_01_AO",
+    "/Game/4K_WoodFlooring/Textures/T_Walnut_Strp_01_D.T_Walnut_Strp_01_D",
+    "/Game/4K_WoodFlooring/Textures/T_Walnut_Strp_01_N.T_Walnut_Strp_01_N",
+    "/Game/4K_WoodFlooring/Textures/T_Walnut_Strp_01_R.T_Walnut_Strp_01_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Walnut_Strp_01_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Flooring_Mat'",
+        "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Walnut_Strp_01_AO'",
+            "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Textures/T_Walnut_Strp_01_AO.0"
+          },
+          "ExpressionGUID": "E6C160EC-437E1EA7-67B66EB3-A5F9A19B"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Walnut_Strp_01_D'",
+            "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Textures/T_Walnut_Strp_01_D.0"
+          },
+          "ExpressionGUID": "15C3A7DE-4A53FF7D-D2FBCC95-975F253E"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Strp_01_M'",
+            "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Textures/T_Strp_01_M.0"
+          },
+          "ExpressionGUID": "BE2AF935-4AF9CCFA-C25DC3B7-B0753636"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Walnut_Strp_01_N'",
+            "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Textures/T_Walnut_Strp_01_N.0"
+          },
+          "ExpressionGUID": "DD757F0A-4B412B4C-D546A58F-9C5E42FB"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Walnut_Strp_01_R'",
+            "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Textures/T_Walnut_Strp_01_R.0"
+          },
+          "ExpressionGUID": "70B4E333-4E04BF3F-3F4726B5-76F5E82D"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WoodColor_01",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.737255,
+            "B": 0.545098,
+            "A": 1.0,
+            "Hex": "FFDFC3"
+          },
+          "ExpressionGUID": "47CB03DB-45A22D94-C638B990-D819FA7C"
+        },
+        {
+          "ParameterName": "WoodColor_02",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.737255,
+            "B": 0.545098,
+            "A": 1.0,
+            "Hex": "FFDFC3"
+          },
+          "ExpressionGUID": "28A57063-44BA8987-05A22E91-394FD79F"
+        },
+        {
+          "ParameterName": "WoodColor_03",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.737255,
+            "B": 0.545098,
+            "A": 1.0,
+            "Hex": "FFDFC3"
+          },
+          "ExpressionGUID": "0BDEA7FA-4F90C20D-6481E0B2-FF47AC4F"
+        },
+        {
+          "ParameterName": "WoodColor_04",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.737255,
+            "B": 0.545098,
+            "A": 1.0,
+            "Hex": "FFDFC3"
+          },
+          "ExpressionGUID": "0675AFEE-48DD8ED5-83B2A79E-9593CB99"
+        }
+      ]
+    }
+  }
+}

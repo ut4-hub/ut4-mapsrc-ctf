@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Command-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 150,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bc0188dfe9fedd7db95ee3340985c044bb0a0fe84a86af9ad7675ae965b3358e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-command-ut99_metal-4-v1"
+ },
+ "sha256": "a7907947c45f0b1ba5472b0d6c07e4fc39e1c00d33df50da04be82e3ad83df5c",
+ "size": 10410431
+}

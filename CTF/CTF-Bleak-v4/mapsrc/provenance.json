@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 345,
+  "bundle_files": 80,
+  "exports": 3481,
+  "external_packages": 23,
+  "materials": 21
+ },
+ "exported_utc": "2026-12-24T05:53:20Z",
+ "map": "CTF-Bleak-v4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "8f0040b9a555e175a617ef62b4a3adcd",
+  "name": "CTF-Bleak-v4-WindowsNoEditor.pak",
+  "sha256": "8539ebdd9ebc0b4857ace490a8c67c3659ecb905eaf7833ed91c8c526397de88"
+ },
+ "source_url": "https://utcustomcontent.com/version/421/file",
+ "title": "Bleak",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

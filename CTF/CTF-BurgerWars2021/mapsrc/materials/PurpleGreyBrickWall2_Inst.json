@@ -1,0 +1,17 @@
+{
+  "name": "PurpleGreyBrickWall2_Inst",
+  "target": "/Game/BurgerWars-Materials/PurpleGreyBrickWall2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "PurpleGreyBrickWall2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PurpleGreyBrickWall2'",
+        "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/PurpleGreyBrickWall2.0"
+      }
+    }
+  }
+}

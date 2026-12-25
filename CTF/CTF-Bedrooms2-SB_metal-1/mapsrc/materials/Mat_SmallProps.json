@@ -1,0 +1,81 @@
+{
+  "name": "Mat_SmallProps",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_SmallProps",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_d.SmallProps_d",
+    "/Game/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_e.SmallProps_e",
+    "/Game/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_n.SmallProps_n",
+    "/Game/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_r_ao_m.SmallProps_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_SmallProps",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_OpaqueEmissive'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_OpaqueEmissive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emission Intensity",
+          "ParameterValue": 140.0,
+          "ExpressionGUID": "711C4B1B-48D5B441-781D2D9A-0C3AE8FA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SmallProps_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_d.0"
+          },
+          "ExpressionGUID": "D3A4CFCE-4D6452B5-7B4F92AA-699E99C6"
+        },
+        {
+          "ParameterName": "Emission",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SmallProps_e'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_e.0"
+          },
+          "ExpressionGUID": "283AD802-46FEF4FF-14A172A6-C4DFB00A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SmallProps_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_n.0"
+          },
+          "ExpressionGUID": "9A7B01F8-4BC5A113-5D80919D-0ACAC76A"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SmallProps_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/SmallProps/SmallProps_r_ao_m.0"
+          },
+          "ExpressionGUID": "70304DC9-411701D9-BE7887AC-CA8A0104"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emission Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.83171,
+            "B": 0.439432,
+            "A": 1.0,
+            "Hex": "FFECB1"
+          },
+          "ExpressionGUID": "B6F6EF90-40239DFC-C667A7B0-17036708"
+        }
+      ]
+    }
+  }
+}

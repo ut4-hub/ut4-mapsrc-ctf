@@ -1,0 +1,13 @@
+{
+ "file": "CTF-BlackRiver_metal-1.mapsrc-bundle.tar.gz",
+ "files": 207,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cf61dadb9ed082adae00d540868fa77e2894844b12a0c98d5d8a8b1d8913a788",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-blackriver_metal-1-v1"
+ },
+ "sha256": "e065c85f241889439a88955a074510da417d0a9d3174c5e66f41ee04f3d4876e",
+ "size": 75724190
+}

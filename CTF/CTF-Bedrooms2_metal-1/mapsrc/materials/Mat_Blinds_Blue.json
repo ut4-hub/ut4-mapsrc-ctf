@@ -1,0 +1,125 @@
+{
+  "name": "Mat_Blinds_Blue",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_Blinds_Blue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_d.BlindsAndJalousie_d",
+    "/Game/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_mask.BlindsAndJalousie_mask",
+    "/Game/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_n.BlindsAndJalousie_n",
+    "/Game/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_r_ao_m.BlindsAndJalousie_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_Blinds_Blue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_SSS_colorMask'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_SSS_colorMask.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5DEA4397-45AB6E3D-034E1391-142A9358"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlindsAndJalousie_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_d.0"
+          },
+          "ExpressionGUID": "FA6AE942-4D47C84C-5D862398-AB9A4649"
+        },
+        {
+          "ParameterName": "Color Mask (RGB)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlindsAndJalousie_mask'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_mask.0"
+          },
+          "ExpressionGUID": "DF8E23F6-4740CEDE-E3ADA3A2-2E61791C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlindsAndJalousie_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_n.0"
+          },
+          "ExpressionGUID": "8D7E58A4-4A2ECE9E-08DE19AD-383207BE"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlindsAndJalousie_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_r_ao_m.0"
+          },
+          "ExpressionGUID": "9C11A623-4394DC12-2CC2B180-6CEE3119"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color01",
+          "ParameterValue": {
+            "R": 0.03414,
+            "G": 0.03414,
+            "B": 0.06,
+            "A": 1.0,
+            "Hex": "343445"
+          },
+          "ExpressionGUID": "77211DB8-425C2D98-AE9BD091-261CDC67"
+        },
+        {
+          "ParameterName": "Color02",
+          "ParameterValue": {
+            "R": 0.032375,
+            "G": 0.033699,
+            "B": 0.035,
+            "A": 1.0,
+            "Hex": "323334"
+          },
+          "ExpressionGUID": "E33FB1BD-4AF35DD9-B35F5CAB-C51B40CB"
+        },
+        {
+          "ParameterName": "Color03",
+          "ParameterValue": {
+            "R": 0.645,
+            "G": 0.645,
+            "B": 0.645,
+            "A": 1.0,
+            "Hex": "D2D2D2"
+          },
+          "ExpressionGUID": "3A14D55F-43706FD4-09B20080-DE4AAF15"
+        },
+        {
+          "ParameterName": "Color04",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "00E156F4-49716D60-B12DD188-B24D374C"
+        },
+        {
+          "ParameterName": "SSS Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.009667,
+            "B": 0.58,
+            "A": 1.0,
+            "Hex": "0019C9"
+          },
+          "ExpressionGUID": "4BDFC830-4FEB04BA-28A611BB-4024F02F"
+        }
+      ]
+    }
+  }
+}

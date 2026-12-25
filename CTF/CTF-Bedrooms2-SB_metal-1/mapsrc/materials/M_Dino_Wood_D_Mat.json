@@ -1,0 +1,83 @@
+{
+  "name": "M_Dino_Wood_D_Mat",
+  "target": "/Game/MetalCustom/Maps/CTF-Bedrooms2/M_Dino_Wood_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/CTF-Bedrooms2/T_Dino_Wood_BUMP.T_Dino_Wood_BUMP",
+    "/Game/MetalCustom/Maps/CTF-Bedrooms2/T_Dino_Wood_D.T_Dino_Wood_D",
+    "/Game/MetalCustom/Maps/CTF-Bedrooms2/T_Dino_Wood_SPEC.T_Dino_Wood_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Dino_Wood_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Dino_Wood_D_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/M_Dino_Wood_D_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Dino_Wood_D_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/M_Dino_Wood_D_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Dino_Wood_D_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/M_Dino_Wood_D_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "61E5F17A-413D54AE-4BA8C9B7-FA7CB31D"
+    }
+  }
+}

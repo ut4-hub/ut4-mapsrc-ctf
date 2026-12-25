@@ -1,0 +1,59 @@
+{
+  "name": "JpflagR_Mat",
+  "target": "/Game/MetalCustom/UT99Flags/JpflagR_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/UT99Flags/JpflagR.JpflagR"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "JpflagR_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "MaterialDecalResponse": "MDR_None",
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JpflagR_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/UT99Flags/JpflagR_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DFD7EB57-4623D4F8-75BEACBE-5AFD22E8"
+    }
+  }
+}

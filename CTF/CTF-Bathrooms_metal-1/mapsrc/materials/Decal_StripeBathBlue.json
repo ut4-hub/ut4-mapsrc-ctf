@@ -1,0 +1,89 @@
+{
+  "name": "Decal_StripeBathBlue",
+  "target": "/Game/MetalCustom/Maps/CTF-Bathrooms/Decal_StripeBathBlue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stripes_D.T_Stripes_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_StripeBathBlue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_StripeBathBlue:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/Decal_StripeBathBlue.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_StripeBathBlue:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/Decal_StripeBathBlue.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_StripeBathBlue:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/Decal_StripeBathBlue.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_StripeBathBlue:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/Decal_StripeBathBlue.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_StripeBathBlue:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bathrooms/Decal_StripeBathBlue.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "35B516BD-4BE09698-3A3BD194-666316DF"
+    }
+  }
+}

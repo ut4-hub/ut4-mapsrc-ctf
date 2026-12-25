@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 222,
+  "bundle_files": 82,
+  "exports": 7644,
+  "external_packages": 45,
+  "materials": 3
+ },
+ "exported_utc": "2026-12-24T05:52:34Z",
+ "map": "CTF-Babel",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2d875b896993b24e02037388bc20aa44",
+  "name": "CTF-Babel-WindowsNoEditor.pak",
+  "sha256": "a052a85f81a27cbec47ae36c5bd7e88be05df832413c1fb5d50d0382174df3e5"
+ },
+ "source_url": "https://utcustomcontent.com/version/3808/file",
+ "title": "CTF-Babel",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

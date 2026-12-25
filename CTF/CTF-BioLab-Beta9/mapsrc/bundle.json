@@ -1,0 +1,13 @@
+{
+ "file": "CTF-BioLab-Beta9.mapsrc-bundle.tar.gz",
+ "files": 133,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a0f4c29566c1fbb0ddcc82cdce1e2fc72475f6056e8204ca9a9ecbf6ffd5d8ed",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-biolab-beta9-v1"
+ },
+ "sha256": "cd6a4a1dbe53509be993b671a1779834154c91dc06b936e6431d35bc46e1b391",
+ "size": 91957119
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Babel.mapsrc-bundle.tar.gz",
+ "files": 82,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:316307e8223ed63cadd978cf573f2a04dbb609eb320a2120b0cec1c86bc6f432",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-babel-v1"
+ },
+ "sha256": "a5f2914ca6b79d267c115e6551391c5ac34d49d113a55bd64c4c9e836d511089",
+ "size": 43357103
+}

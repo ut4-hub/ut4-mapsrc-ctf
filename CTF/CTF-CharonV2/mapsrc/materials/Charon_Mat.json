@@ -1,0 +1,83 @@
+{
+  "name": "Charon_Mat",
+  "target": "/Game/StarterContent/Meshesjk/Charon_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Meshesjk/Charon.Charon",
+    "/Game/StarterContent/Meshesjk/Charon2.Charon2",
+    "/Game/StarterContent/Meshesjk/Charon_NRM.Charon_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Charon_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Charon_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/Charon_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Charon_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/Charon_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Charon_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/Charon_Mat.3"
+        }
+      ],
+      "StateId": "FD197A10-42C83272-36B396AA-49AF64D3"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-CharonV2.mapsrc-bundle.tar.gz",
+ "files": 166,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:443337cc88d6c9031402a07b2217c909b9d27a6a5b3bfa5219856c620cbd6353",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-charonv2-v1"
+ },
+ "sha256": "ca3fe4e7e0c926dcc0a30776ef9c77effe75322c1ce287084b62ec131023c136",
+ "size": 74958247
+}

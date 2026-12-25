@@ -1,0 +1,47 @@
+{
+  "name": "M_Pulse_Emissive_Red_Markings2_Inst2",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Red_Markings2_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Pulse_Emissive_Red_Markings2_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Pulse_Emissive_Red_Markings2'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Red_Markings2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "94EE3E17-4385371A-63FA048F-79F467B2"
+        },
+        {
+          "ParameterName": "Emissive Brightness2",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "E8D9827C-4E65C4B5-80B3838E-6C33C29F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.364894,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFA300"
+          },
+          "ExpressionGUID": "91A373CB-4E96885B-6F85F3AC-E61638FC"
+        }
+      ]
+    }
+  }
+}

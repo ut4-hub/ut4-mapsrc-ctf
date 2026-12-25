@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 127,
+  "bundle_files": 76,
+  "exports": 2160,
+  "external_packages": 39,
+  "materials": 3
+ },
+ "exported_utc": "2026-12-24T05:53:54Z",
+ "map": "CTF-Church",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "105429164261eba47daf14fd38fe7779",
+  "name": "CTF-Church-WindowsNoEditor.pak",
+  "sha256": "af006f687b662c55eb5ca3d76fe5345b1ec9e7128741a4d02a8111d515375a5d"
+ },
+ "source_url": "https://utcustomcontent.com/version/3890/file",
+ "title": "CTF-Church",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

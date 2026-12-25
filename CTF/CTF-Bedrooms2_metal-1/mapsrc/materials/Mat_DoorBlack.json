@@ -1,0 +1,81 @@
+{
+  "name": "Mat_DoorBlack",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_DoorBlack",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/Door/Door_d.Door_d",
+    "/Game/HQ_ResidentialHouse/Textures/Door/Door_mask.Door_mask",
+    "/Game/HQ_ResidentialHouse/Textures/Door/Door_n.Door_n",
+    "/Game/HQ_ResidentialHouse/Textures/Door/Door_r_ao_m.Door_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_DoorBlack",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_Opaque_colorMask'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "565C66AE-4B7FEB74-0F350794-E9DBEED9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Door_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Door/Door_d.0"
+          },
+          "ExpressionGUID": "FA6AE942-4D47C84C-5D862398-AB9A4649"
+        },
+        {
+          "ParameterName": "Color Mask (RGB)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Door_mask'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Door/Door_mask.0"
+          },
+          "ExpressionGUID": "DF8E23F6-4740CEDE-E3ADA3A2-2E61791C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Door_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Door/Door_n.0"
+          },
+          "ExpressionGUID": "8D7E58A4-4A2ECE9E-08DE19AD-383207BE"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Door_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Door/Door_r_ao_m.0"
+          },
+          "ExpressionGUID": "9C11A623-4394DC12-2CC2B180-6CEE3119"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color01",
+          "ParameterValue": {
+            "R": 0.016807,
+            "G": 0.016807,
+            "B": 0.016807,
+            "A": 1.0,
+            "Hex": "232323"
+          },
+          "ExpressionGUID": "77211DB8-425C2D98-AE9BD091-261CDC67"
+        }
+      ]
+    }
+  }
+}

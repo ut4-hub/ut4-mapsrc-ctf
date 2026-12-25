@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Bleak-IV.mapsrc-bundle.tar.gz",
+ "files": 62,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:89157ac4d70331cc7c4b9ca6c4fc6b146924a71e9401ffb710d9d82e08a44a1c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bleak-iv-v1"
+ },
+ "sha256": "99899b888626963f3ba5d253ef64a3d164b2f28d58eca828305ed2ca03b83924",
+ "size": 31253533
+}

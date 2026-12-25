@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Bathrooms_metal-1.mapsrc-bundle.tar.gz",
+ "files": 285,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d7adbcf412f76f3e8ac5de288f4ee34217cbdd7fe935d008dee21ea756927226",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bathrooms_metal-1-v1"
+ },
+ "sha256": "05f119867fea21c299755fa7464d659766febe95ab3bfef1d98bc42e85588912",
+ "size": 284272319
+}

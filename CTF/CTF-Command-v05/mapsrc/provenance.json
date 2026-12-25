@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 482,
+  "bundle_files": 85,
+  "exports": 2563,
+  "external_packages": 41,
+  "materials": 17
+ },
+ "exported_utc": "2026-12-25T05:15:42Z",
+ "map": "CTF-Command-v05",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "bbd42bdccb0d1cbc06ab1fece3e882dc",
+  "name": "CTF-Command-v05-WindowsNoEditor.pak",
+  "sha256": "a7a221d70c5a1ecba059d47f61ce8f95d839d24269e0d89165b3a27783f9b562"
+ },
+ "source_url": "https://utcustomcontent.com/version/8043/file",
+ "title": "Command v05",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

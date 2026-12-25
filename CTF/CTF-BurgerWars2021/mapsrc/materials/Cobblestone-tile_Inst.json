@@ -1,0 +1,17 @@
+{
+  "name": "Cobblestone-tile_Inst",
+  "target": "/Game/BurgerWars-Materials/Cobblestone-tile_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Cobblestone-tile_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Cobblestone-tile'",
+        "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Cobblestone-tile.0"
+      }
+    }
+  }
+}

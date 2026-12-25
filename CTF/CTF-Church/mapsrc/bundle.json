@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Church.mapsrc-bundle.tar.gz",
+ "files": 76,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a70222301a0dd37728d6dbbbe6572d7876fac99548bd76a092bab08095027e67",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-church-v1"
+ },
+ "sha256": "a8356bafa095c31182ad198866238e7a955c38f7c4348a8473aa722ac2809cad",
+ "size": 11186645
+}

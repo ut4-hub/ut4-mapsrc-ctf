@@ -1,0 +1,64 @@
+{
+  "name": "MI_BathWater",
+  "target": "/Game/MetalCustom/Maps/CTF-Bathrooms/MI_BathWater",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_BathWater",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Shallow Opacity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "9C786110-4DA23EF1-B96C36A3-B1DE27C7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DepthColor",
+          "ParameterValue": {
+            "R": 0.04,
+            "G": 0.08,
+            "B": 0.078,
+            "A": 1.0,
+            "Hex": "38504F"
+          },
+          "ExpressionGUID": "83CCD463-4DFFEE86-D7514CB3-0D6C0443"
+        },
+        {
+          "ParameterName": "SurfaceColorA",
+          "ParameterValue": {
+            "R": 0.065,
+            "G": 0.13,
+            "B": 0.12675,
+            "A": 1.0,
+            "Hex": "486564"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "SurfaceColorB",
+          "ParameterValue": {
+            "R": 0.448588,
+            "G": 0.51,
+            "B": 0.506929,
+            "A": 1.0,
+            "Hex": "B3BDBD"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

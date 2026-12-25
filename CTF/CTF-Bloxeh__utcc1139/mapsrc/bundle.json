@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Bloxeh__utcc1139.mapsrc-bundle.tar.gz",
+ "files": 162,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f0161cfc49409dff0a0eae10738b01a6fc9add923a8fa489388581d742510625",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bloxeh__utcc1139-v1"
+ },
+ "sha256": "b90f3284a78d6e5826f8ff6d7fd3060de8b843a058b45d662cc1e1d3580b0e19",
+ "size": 119087496
+}

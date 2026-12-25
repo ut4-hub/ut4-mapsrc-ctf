@@ -1,0 +1,26 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cylinder"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/Liandri/MI_Liandri_VentA_ML_BT"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/Liandri/M_White2shiney_RK2_Color_BT"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_metal_01"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/M_Decal_Circle2"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Trim/SM_Liandri_Cylindrical_Opening_Whole001"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Vents/SM_Liandri_VentA_Single"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Grate_Scale_03"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_LightDetail"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/TeamDecos/Meshes/SM_TeamDeco_LightDetail"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Model/IND_Light_Cage_1"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ShieldBelt"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/BioRifle/BP_BioRifle"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/LinkGun/BP_LinkGun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Minigun/BP_Minigun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/RocketLauncher/BP_RocketLauncher"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/ShockRifle/ShockRifle"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Class","path":"/Script/Engine"},
+  {"class":"Class","path":"/Script/UnrealTournament"}
+ ]
+}

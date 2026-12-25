@@ -1,0 +1,127 @@
+{
+  "name": "darkRedBrickWall2",
+  "target": "/Game/BurgerWars-Materials/darkRedBrickWall2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BurgerWars-Materials/20210403_105441-redstreettiles-zigzag-normal.20210403_105441-redstreettiles-zigzag-normal",
+    "/Game/BurgerWars-Materials/dark-red-brick-wall.dark-red-brick-wall",
+    "/Game/BurgerWars-Materials/red-brick-normal.red-brick-normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "darkRedBrickWall2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": -352,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'darkRedBrickWall2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/darkRedBrickWall2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'darkRedBrickWall2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/darkRedBrickWall2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'darkRedBrickWall2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/darkRedBrickWall2.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'darkRedBrickWall2:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/darkRedBrickWall2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'darkRedBrickWall2:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/darkRedBrickWall2.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "82209176-42A074B9-B834558A-0C4B66AE"
+    }
+  }
+}

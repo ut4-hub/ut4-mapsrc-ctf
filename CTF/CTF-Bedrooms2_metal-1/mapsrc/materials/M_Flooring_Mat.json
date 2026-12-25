@@ -1,0 +1,201 @@
+{
+  "name": "M_Flooring_Mat",
+  "target": "/Game/4K_WoodFlooring/Materials/M_Flooring_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/4K_WoodFlooring/Textures/T_Oak_Strp_01_AO.T_Oak_Strp_01_AO",
+    "/Game/4K_WoodFlooring/Textures/T_Oak_Strp_02_D.T_Oak_Strp_02_D",
+    "/Game/4K_WoodFlooring/Textures/T_Oak_Strp_02_N.T_Oak_Strp_02_N",
+    "/Game/4K_WoodFlooring/Textures/T_Oak_Strp_02_R.T_Oak_Strp_02_R",
+    "/Game/4K_WoodFlooring/Textures/T_Strp_01_M.T_Strp_01_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Flooring_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 608,
+      "EditorY": -96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flooring_Mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flooring_Mat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flooring_Mat:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flooring_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Flooring_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flooring_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flooring_Mat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flooring_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flooring_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flooring_Mat:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flooring_Mat:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flooring_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flooring_Mat:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flooring_Mat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flooring_Mat:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flooring_Mat:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Flooring_Mat:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flooring_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/4K_WoodFlooring/Materials/M_Flooring_Mat.10"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F49D234E-442DE2CE-116ED780-3BC22AA0"
+    }
+  }
+}

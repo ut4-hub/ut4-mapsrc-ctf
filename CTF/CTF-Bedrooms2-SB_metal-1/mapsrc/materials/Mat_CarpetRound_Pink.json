@@ -1,0 +1,72 @@
+{
+  "name": "Mat_CarpetRound_Pink",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_CarpetRound_Pink",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/CarpetRound/CarpetRound_d.CarpetRound_d",
+    "/Game/HQ_ResidentialHouse/Textures/CarpetRound/CarpetRound_n.CarpetRound_n",
+    "/Game/HQ_ResidentialHouse/Textures/CarpetRound/CarpetRound_r_ao_m.CarpetRound_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_CarpetRound_Pink",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_Masked'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Masked.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Mask Clamp",
+          "ParameterValue": 1.3371,
+          "ExpressionGUID": "E2E08AA0-41480F01-0B4361B4-95638459"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CarpetRound_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/CarpetRound/CarpetRound_d.0"
+          },
+          "ExpressionGUID": "D3A4CFCE-4D6452B5-7B4F92AA-699E99C6"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CarpetRound_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/CarpetRound/CarpetRound_n.0"
+          },
+          "ExpressionGUID": "9A7B01F8-4BC5A113-5D80919D-0ACAC76A"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CarpetRound_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/CarpetRound/CarpetRound_r_ao_m.0"
+          },
+          "ExpressionGUID": "70304DC9-411701D9-BE7887AC-CA8A0104"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.46,
+            "G": 0.0506,
+            "B": 0.216201,
+            "A": 1.0,
+            "Hex": "B53F80"
+          },
+          "ExpressionGUID": "26722690-45B184E2-E099A5A0-CE3ABC60"
+        }
+      ]
+    }
+  }
+}

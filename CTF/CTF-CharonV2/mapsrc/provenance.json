@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Genesislozenge",
+ "counts": {
+  "actors": 4494,
+  "bundle_files": 166,
+  "exports": 15691,
+  "external_packages": 64,
+  "materials": 44
+ },
+ "exported_utc": "2026-12-25T05:15:25Z",
+ "map": "CTF-CharonV2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "11dfc0dbdb3632bc8a4d8fc08b6e4367",
+  "name": "CTF-CharonV2-WindowsNoEditor.pak",
+  "sha256": "b8f1cefd5a7bc9fcb1798de3355f7de6928ee910638e3e321bdd3e5d045e2ea8"
+ },
+ "source_url": "https://utcustomcontent.com/version/789/file",
+ "title": "CTF-CharonV2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

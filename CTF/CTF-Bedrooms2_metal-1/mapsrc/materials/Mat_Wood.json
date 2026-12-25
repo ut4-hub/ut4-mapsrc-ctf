@@ -1,0 +1,44 @@
+{
+  "name": "Mat_Wood",
+  "target": "/Game/MetalCustom/Maps/CTF-Bedrooms2/Mat_Wood",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/CTF-Bedrooms2/wood_d.wood_d"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_Wood",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Wood:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/CTF-Bedrooms2/Mat_Wood.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56E843D4-4CB97443-424D2493-6BB886B5"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-BrokenLimits-v07.mapsrc-bundle.tar.gz",
+ "files": 131,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e33a8e31113173287cd8759f95696c3560fa6f742981d64bf5e6c060ad1a8b5f",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-brokenlimits-v07-v1"
+ },
+ "sha256": "9a2bc815c316fbc92b0dafaebe5720817b1dfd3b76e5d1bd8138e385d9c4b2aa",
+ "size": 35129257
+}

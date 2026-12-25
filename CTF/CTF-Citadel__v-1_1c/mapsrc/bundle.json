@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Citadel__v-1_1c.mapsrc-bundle.tar.gz",
+ "files": 53,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2c9e23a66d065dfc53df9505c0b0d70519a19997bddb3344163d08c7b714b556",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-citadel__v-1_1c-v1"
+ },
+ "sha256": "c501af562dcd8901ea4b6b5064430b67835dba671e3247e02fc492a67664d2ef",
+ "size": 4802961
+}

@@ -1,0 +1,153 @@
+{
+  "name": "WorldGridMaterial_2",
+  "target": "/Game/EngineMaterials/WorldGridMaterial_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/T_Default_Material_Grid_M.T_Default_Material_Grid_M",
+    "/Engine/EngineMaterials/T_Default_Material_Grid_N.T_Default_Material_Grid_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WorldGridMaterial_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_6",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 992,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WorldGridMaterial_2:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial_2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WorldGridMaterial_2:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial_2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WorldGridMaterial_2:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial_2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WorldGridMaterial_2:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial_2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WorldGridMaterial_2:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "Engine/Content/EngineMaterials/WorldGridMaterial_2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "69FF5D91-4DCADA75-CE70A2A7-7A478990"
+    }
+  }
+}

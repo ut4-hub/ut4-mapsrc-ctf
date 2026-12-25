@@ -1,0 +1,17 @@
+{
+  "name": "Barrel_Inst",
+  "target": "/Game/BurgerWars-Materials/Barrel_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Barrel_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Barrel'",
+        "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Barrel.0"
+      }
+    }
+  }
+}

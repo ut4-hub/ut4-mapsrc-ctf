@@ -1,0 +1,36 @@
+{
+  "name": "TEST_SolidMaterial_Red",
+  "target": "/Game/RestrictedAssets/Environments/Materials/TEST_SolidMaterial_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TEST_SolidMaterial_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 0.14,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "680000"
+          },
+          "ExpressionGUID": "526E927B-4D535940-382BBAB9-6A4BDB88"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

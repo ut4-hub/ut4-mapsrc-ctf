@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 345,
+  "bundle_files": 285,
+  "exports": 6351,
+  "external_packages": 23,
+  "materials": 50
+ },
+ "exported_utc": "2026-12-25T05:11:23Z",
+ "map": "CTF-Bathrooms_metal-1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "be3a463d0ed05a9fc5b3223283ba44db",
+  "name": "CTF-Bathrooms_metal-1-WindowsNoEditor.pak",
+  "sha256": "953205daf3e80ed7508e3b55cff7f7cd84e7a3bece13e7635d5343f87340030c"
+ },
+ "source_url": "https://utcustomcontent.com/version/4175/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

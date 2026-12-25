@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Command-v05.mapsrc-bundle.tar.gz",
+ "files": 85,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1d42f5f2e690e2df4fb5ac1fdf3437ed7cff01eb5bbfb4ba960099d755d8c63d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-command-v05-v1"
+ },
+ "sha256": "b25ffb1afd896c10e9d474bbddaac9342d3469b2dedbf232f7631e371d354117",
+ "size": 11061109
+}

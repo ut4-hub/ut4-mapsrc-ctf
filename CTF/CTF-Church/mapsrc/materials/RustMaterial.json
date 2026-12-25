@@ -1,0 +1,45 @@
+{
+  "name": "RustMaterial",
+  "target": "/Game/Map/Bell/RustMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Map/Bell/bell_topbit.bell_topbit"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RustMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 288,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RustMaterial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Map/Bell/RustMaterial.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "38B0907E-49CB0F1C-DC7419B4-B2175D92"
+    }
+  }
+}

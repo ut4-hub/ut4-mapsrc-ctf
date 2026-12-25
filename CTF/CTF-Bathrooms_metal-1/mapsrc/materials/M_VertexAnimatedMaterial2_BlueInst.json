@@ -1,0 +1,36 @@
+{
+  "name": "M_VertexAnimatedMaterial2_BlueInst",
+  "target": "/Game/MetalCustom/UT99Flags/M_VertexAnimatedMaterial2_BlueInst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MetalCustom/UT99Flags/JpflagB.JpflagB"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_VertexAnimatedMaterial2_BlueInst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_VertexAnimatedMaterial2'",
+        "ObjectPath": "UnrealTournament/Content/MetalCustom/UT99Flags/M_VertexAnimatedMaterial2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'JpflagB'",
+            "ObjectPath": "UnrealTournament/Content/MetalCustom/UT99Flags/JpflagB.0"
+          },
+          "ExpressionGUID": "AC9DDDDB-4F487D79-F208D29A-5E126F43"
+        }
+      ]
+    }
+  }
+}

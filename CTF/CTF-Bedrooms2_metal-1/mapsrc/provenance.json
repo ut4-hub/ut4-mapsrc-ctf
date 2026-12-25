@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 448,
+  "bundle_files": 532,
+  "exports": 8921,
+  "external_packages": 48,
+  "materials": 119
+ },
+ "exported_utc": "2026-12-25T05:11:48Z",
+ "map": "CTF-Bedrooms2_metal-1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0c01024c3367eaaa23a1372aad5a91b5",
+  "name": "CTF-Bedrooms2_metal-1-WindowsNoEditor.pak",
+  "sha256": "1583d1aa0a78ee85d9f053faa67aa7dc7a7d7217d3fe2c9b123bfefd8de9508a"
+ },
+ "source_url": "https://utcustomcontent.com/version/3235/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

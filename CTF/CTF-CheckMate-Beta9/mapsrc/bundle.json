@@ -1,0 +1,13 @@
+{
+ "file": "CTF-CheckMate-Beta9.mapsrc-bundle.tar.gz",
+ "files": 35,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e72c7a8956eddb690d5601ce663a25631a61a779d591ff22c58296d9a1d06a32",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-checkmate-beta9-v1"
+ },
+ "sha256": "c5092ec71a7822b32407b6046a36e4abf1ce44fefe7f2e10c700128d54ae82c0",
+ "size": 5656780
+}

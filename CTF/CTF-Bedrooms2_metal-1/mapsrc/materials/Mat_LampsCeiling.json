@@ -1,0 +1,86 @@
+{
+  "name": "Mat_LampsCeiling",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_LampsCeiling",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_d.LampsCeiling_d",
+    "/Game/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_e.LampsCeiling_e",
+    "/Game/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_n.LampsCeiling_n",
+    "/Game/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_r_ao_m.LampsCeiling_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_LampsCeiling",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_OpaqueEmissive'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_OpaqueEmissive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emission Intensity",
+          "ParameterValue": 13.0,
+          "ExpressionGUID": "711C4B1B-48D5B441-781D2D9A-0C3AE8FA"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "7A206C44-436B0524-6B51BAAB-D4ACFACD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampsCeiling_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_d.0"
+          },
+          "ExpressionGUID": "D3A4CFCE-4D6452B5-7B4F92AA-699E99C6"
+        },
+        {
+          "ParameterName": "Emission",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampsCeiling_e'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_e.0"
+          },
+          "ExpressionGUID": "283AD802-46FEF4FF-14A172A6-C4DFB00A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampsCeiling_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_n.0"
+          },
+          "ExpressionGUID": "9A7B01F8-4BC5A113-5D80919D-0ACAC76A"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'LampsCeiling_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Lamps/LampsCeiling_r_ao_m.0"
+          },
+          "ExpressionGUID": "70304DC9-411701D9-BE7887AC-CA8A0104"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emission Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.822786,
+            "B": 0.590619,
+            "A": 1.0,
+            "Hex": "FFEACA"
+          },
+          "ExpressionGUID": "B6F6EF90-40239DFC-C667A7B0-17036708"
+        }
+      ]
+    }
+  }
+}

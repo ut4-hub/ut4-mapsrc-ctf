@@ -1,0 +1,116 @@
+{
+  "name": "NewMaterial",
+  "target": "/Game/Maps/DarkHell/Materials/materials_and_texures/NewMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Materials/materials_and_texures/Slate_Tiles_COLOR.Slate_Tiles_COLOR",
+    "/Game/Maps/DarkHell/Materials/materials_and_texures/Slate_Tiles_NRM.Slate_Tiles_NRM",
+    "/Game/Maps/DarkHell/Materials/materials_and_texures/Slate_Tiles_OCC.Slate_Tiles_OCC",
+    "/Game/Maps/DarkHell/Materials/materials_and_texures/Slate_Tiles_SPEC.Slate_Tiles_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NewMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/materials_and_texures/NewMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/materials_and_texures/NewMaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/materials_and_texures/NewMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/materials_and_texures/NewMaterial.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NewMaterial:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/materials_and_texures/NewMaterial.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A9A08C27-43F1B022-A3E25C8E-EA1C1838"
+    }
+  }
+}

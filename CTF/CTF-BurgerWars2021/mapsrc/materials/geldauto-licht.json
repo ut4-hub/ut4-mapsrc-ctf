@@ -1,0 +1,70 @@
+{
+  "name": "geldauto-licht",
+  "target": "/Game/BurgerWars-Materials/geldauto-licht",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BurgerWars-Materials/geldautomaat-dif2.geldautomaat-dif2",
+    "/Game/BurgerWars-Materials/geldautomaat-emmsive4.geldautomaat-emmsive4"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "geldauto-licht",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'geldauto-licht:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/geldauto-licht.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'geldauto-licht:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/geldauto-licht.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9BCCAF74-462BDD6D-C60EF38C-56F7C38A"
+    }
+  }
+}

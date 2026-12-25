@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Cheops.mapsrc-bundle.tar.gz",
+ "files": 87,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:17119a7d4d4f1d41026e6bb1e13a8cd7d18aea1b0731ad233a3042403832194a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-cheops-v1"
+ },
+ "sha256": "3250d2b338dd0869231637fcd5439380aee195c1bbe0a2b1401722ac37f60936",
+ "size": 32510257
+}

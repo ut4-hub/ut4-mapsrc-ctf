@@ -1,0 +1,17 @@
+{
+  "name": "M_BioGoo_Inst",
+  "target": "/Game/Maps/DarkHell/Fun/M_BioGoo_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BioGoo_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BioGoo'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Fun/M_BioGoo.0"
+      }
+    }
+  }
+}

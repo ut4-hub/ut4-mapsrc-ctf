@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Canyon.mapsrc-bundle.tar.gz",
+ "files": 52,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:38f96a8910fec9b85740ee0485ad21d0f83b4c1f6161f69b5306cae61537ef70",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-canyon-v1"
+ },
+ "sha256": "a0dc45b968e713ef85fccf2ddabc5f1def340adf53ab73f475acf13f5781ecd9",
+ "size": 7107032
+}

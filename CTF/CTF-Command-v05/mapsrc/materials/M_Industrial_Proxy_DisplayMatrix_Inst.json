@@ -1,0 +1,49 @@
+{
+  "name": "M_Industrial_Proxy_DisplayMatrix_Inst",
+  "target": "/Game/Maps/CTF-Command/M_Industrial_Proxy_DisplayMatrix_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Pickups/Flags/Textures/UT_LogoBlue.UT_LogoBlue"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Industrial_Proxy_DisplayMatrix_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Industrial_Proxy_DisplayMatrix_2'",
+        "ObjectPath": "UnrealTournament/Content/Maps/CTF-Command/M_Industrial_Proxy_DisplayMatrix_2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UT_LogoBlue'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Flags/Textures/UT_LogoBlue"
+          },
+          "ExpressionGUID": "B28F70DA-4F1FD733-6F77AF84-81079539"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.086891,
+            "G": 0.586823,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "53CAFF"
+          },
+          "ExpressionGUID": "A5B083DF-4DD350D5-825DB3A9-D7822181"
+        }
+      ]
+    }
+  }
+}

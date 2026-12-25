@@ -1,0 +1,67 @@
+{
+  "name": "Mat_JalousieWhite",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_JalousieWhite",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_d.BlindsAndJalousie_d",
+    "/Game/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_n.BlindsAndJalousie_n",
+    "/Game/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_r_ao_m.BlindsAndJalousie_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_JalousieWhite",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_Opaque'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlindsAndJalousie_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_d.0"
+          },
+          "ExpressionGUID": "D3A4CFCE-4D6452B5-7B4F92AA-699E99C6"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlindsAndJalousie_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_n.0"
+          },
+          "ExpressionGUID": "9A7B01F8-4BC5A113-5D80919D-0ACAC76A"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlindsAndJalousie_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/BlindsAndJalousie/BlindsAndJalousie_r_ao_m.0"
+          },
+          "ExpressionGUID": "70304DC9-411701D9-BE7887AC-CA8A0104"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.985,
+            "G": 0.967763,
+            "B": 0.91605,
+            "A": 1.0,
+            "Hex": "FEFCF6"
+          },
+          "ExpressionGUID": "7DA2957C-479DD046-3A647A93-3FE5D8EB"
+        }
+      ]
+    }
+  }
+}

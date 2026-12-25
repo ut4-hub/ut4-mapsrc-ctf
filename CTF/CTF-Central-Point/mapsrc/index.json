@@ -1,0 +1,91 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [
+   "BP_CTFFlagBase2",
+   "BP_CTFFlagBase_2"
+  ],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [
+  "CineCameraActor_1"
+ ],
+ "class_counts": {
+  "BP_CTFFlagBase_C": 2,
+  "BP_Sky_Sphere_C": 1,
+  "BaseJumpPad_C": 34,
+  "CTF-Central-Point_C": 1,
+  "CineCameraActor": 1,
+  "DirectionalLight": 1,
+  "Health_Medium_C": 2,
+  "InstancedFoliageActor": 1,
+  "KillZVolume": 1,
+  "NavMeshBoundsVolume": 1,
+  "StaticMeshActor": 11,
+  "UTTeamPlayerStart": 2,
+  "UTWorldSettings": 1,
+  "WeaponBase_C": 3
+ },
+ "fog_sky": [
+  "BP_Sky_Sphere_84"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad10",
+  "BaseJumpPad11",
+  "BaseJumpPad12",
+  "BaseJumpPad13",
+  "BaseJumpPad14",
+  "BaseJumpPad15",
+  "BaseJumpPad16",
+  "BaseJumpPad17",
+  "BaseJumpPad18",
+  "BaseJumpPad19",
+  "BaseJumpPad2",
+  "BaseJumpPad20",
+  "BaseJumpPad21",
+  "BaseJumpPad22",
+  "BaseJumpPad23",
+  "BaseJumpPad24",
+  "BaseJumpPad25",
+  "BaseJumpPad26",
+  "BaseJumpPad27",
+  "BaseJumpPad28",
+  "BaseJumpPad29",
+  "BaseJumpPad3",
+  "BaseJumpPad30",
+  "BaseJumpPad31",
+  "BaseJumpPad32",
+  "BaseJumpPad33",
+  "BaseJumpPad34",
+  "BaseJumpPad4",
+  "BaseJumpPad5",
+  "BaseJumpPad6",
+  "BaseJumpPad7",
+  "BaseJumpPad8",
+  "BaseJumpPad9",
+  "BaseJumpPad_314"
+ ],
+ "lights": [
+  "LightSource"
+ ],
+ "pickups": [
+  "Health_Medium2_653",
+  "Health_Medium_370",
+  "WeaponBase2_452",
+  "WeaponBase3_635",
+  "WeaponBase_218"
+ ],
+ "player_starts": [
+  "UTTeamPlayerStart2",
+  "UTTeamPlayerStart_1"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 11,
+ "volumes": [
+  "KillZVolume_1",
+  "NavMeshBoundsVolume_1"
+ ]
+}

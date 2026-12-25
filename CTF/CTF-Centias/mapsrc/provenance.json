@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 134,
+  "bundle_files": 37,
+  "exports": 1983,
+  "external_packages": 27,
+  "materials": 3
+ },
+ "exported_utc": "2026-12-24T05:53:46Z",
+ "map": "CTF-Centias",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "895db4e23b57076a1b8bdea823482617",
+  "name": "CTF-Centias-WindowsNoEditor.pak",
+  "sha256": "f391e9c5ccfc2f2b84fd6d3bbb3b9312730e5a196906c93998dddf20a056fb95"
+ },
+ "source_url": "https://utcustomcontent.com/version/3910/file",
+ "title": "CTF-Centias",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

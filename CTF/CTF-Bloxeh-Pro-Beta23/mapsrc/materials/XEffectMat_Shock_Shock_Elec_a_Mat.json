@@ -1,0 +1,43 @@
+{
+  "name": "XEffectMat_Shock_Shock_Elec_a_Mat",
+  "target": "/Game/UT4Maps/Bloxeh-Pro/ASSETS/XEffectMat_Shock_Shock_Elec_a_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4Maps/Bloxeh-Pro/ASSETS/XEffectMat_Shock_Shock_Elec_a.XEffectMat_Shock_Shock_Elec_a"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "XEffectMat_Shock_Shock_Elec_a_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'XEffectMat_Shock_Shock_Elec_a_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/Bloxeh-Pro/ASSETS/XEffectMat_Shock_Shock_Elec_a_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DB5AF70A-4522E845-25A5CC83-303EB1E3"
+    }
+  }
+}

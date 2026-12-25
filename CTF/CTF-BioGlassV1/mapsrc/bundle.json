@@ -1,0 +1,13 @@
+{
+ "file": "CTF-BioGlassV1.mapsrc-bundle.tar.gz",
+ "files": 227,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c833b842ce6015198c400e0358fd772fb2df87ef77035018b77a64258bba6307",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bioglassv1-v1"
+ },
+ "sha256": "8c4a527029838a377a4463f335b0dc7f316dfdeb6654a79cf192f1d806b00910",
+ "size": 63873198
+}

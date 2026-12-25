@@ -1,0 +1,17 @@
+{
+  "name": "Ceiling_Inst",
+  "target": "/Game/BurgerWars-Materials/Ceiling_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Ceiling_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Ceiling'",
+        "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Ceiling.0"
+      }
+    }
+  }
+}

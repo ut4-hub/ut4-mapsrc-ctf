@@ -1,0 +1,17 @@
+{
+  "name": "RedBrickWall_Inst",
+  "target": "/Game/BurgerWars-Materials/RedBrickWall_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RedBrickWall_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RedBrickWall'",
+        "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/RedBrickWall.0"
+      }
+    }
+  }
+}

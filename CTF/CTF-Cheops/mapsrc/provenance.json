@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 491,
+  "bundle_files": 87,
+  "exports": 3666,
+  "external_packages": 30,
+  "materials": 23
+ },
+ "exported_utc": "2026-12-25T05:15:28Z",
+ "map": "CTF-Cheops",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a01970904c1406f4549edf4ba775a8fc",
+  "name": "CTF-Cheops-WindowsNoEditor.pak",
+  "sha256": "f01620fdedff4991b8b49e2dde14dd159b8afc0fa6100410110fa977431dbcd6"
+ },
+ "source_url": "https://utcustomcontent.com/version/4025/file",
+ "title": "Cheops",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,114 @@
+{
+  "name": "Mat_BoxesA",
+  "target": "/Game/HQ_ResidentialHouse/Materials/Mat_BoxesA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/HQ_ResidentialHouse/Textures/Boxes/Boxes_d.Boxes_d",
+    "/Game/HQ_ResidentialHouse/Textures/Boxes/Boxes_mask.Boxes_mask",
+    "/Game/HQ_ResidentialHouse/Textures/Boxes/Boxes_n.Boxes_n",
+    "/Game/HQ_ResidentialHouse/Textures/Boxes/Boxes_r_ao_m.Boxes_r_ao_m"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mat_BoxesA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Mat_Opaque_colorMask'",
+        "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Materials/MasterMaterials/Mat_Opaque_colorMask.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5DEA4397-45AB6E3D-034E1391-142A9358"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Boxes_d'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Boxes/Boxes_d.0"
+          },
+          "ExpressionGUID": "FA6AE942-4D47C84C-5D862398-AB9A4649"
+        },
+        {
+          "ParameterName": "Color Mask (RGB)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Boxes_mask'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Boxes/Boxes_mask.0"
+          },
+          "ExpressionGUID": "DF8E23F6-4740CEDE-E3ADA3A2-2E61791C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Boxes_n'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Boxes/Boxes_n.0"
+          },
+          "ExpressionGUID": "8D7E58A4-4A2ECE9E-08DE19AD-383207BE"
+        },
+        {
+          "ParameterName": "Rough (R) AO (G) Metallic (B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Boxes_r_ao_m'",
+            "ObjectPath": "UnrealTournament/Content/HQ_ResidentialHouse/Textures/Boxes/Boxes_r_ao_m.0"
+          },
+          "ExpressionGUID": "9C11A623-4394DC12-2CC2B180-6CEE3119"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color01",
+          "ParameterValue": {
+            "R": 0.181164,
+            "G": 0.068478,
+            "B": 0.042311,
+            "A": 1.0,
+            "Hex": "764A3A"
+          },
+          "ExpressionGUID": "77211DB8-425C2D98-AE9BD091-261CDC67"
+        },
+        {
+          "ParameterName": "Color02",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "E33FB1BD-4AF35DD9-B35F5CAB-C51B40CB"
+        },
+        {
+          "ParameterName": "Color03",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "3A14D55F-43706FD4-09B20080-DE4AAF15"
+        },
+        {
+          "ParameterName": "Color04",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "00E156F4-49716D60-B12DD188-B24D374C"
+        }
+      ]
+    }
+  }
+}

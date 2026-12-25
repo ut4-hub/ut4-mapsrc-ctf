@@ -1,0 +1,24 @@
+{
+  "name": "Modern-Brick_Inst",
+  "target": "/Game/BurgerWars-Materials/Modern-Brick_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Modern-Brick_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Modern-Brick'",
+        "ObjectPath": "UnrealTournament/Content/BurgerWars-Materials/Modern-Brick.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

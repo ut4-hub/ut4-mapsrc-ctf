@@ -1,0 +1,13 @@
+{
+ "file": "CTF-BurgerWars2021.mapsrc-bundle.tar.gz",
+ "files": 204,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:32a5e477c054360725f78073d70c3bf7ff10e497757814f389e71fa48293d0ec",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-burgerwars2021-v1"
+ },
+ "sha256": "3b4dedd99d9cd52a518cc0ced96aa63b502166a5eae62e4a48f2b7f240c6eabe",
+ "size": 220670934
+}

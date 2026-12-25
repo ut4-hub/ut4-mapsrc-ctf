@@ -1,0 +1,157 @@
+{
+  "name": "Matrix_UnrealTournament_Online_Blue",
+  "target": "/Game/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/HoloGRams/UOLOGO_1.UOLOGO_1",
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/matrix_square.matrix_square",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient.Scoria_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Matrix_UnrealTournament_Online_Blue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 368,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Matrix_UnrealTournament_Online_Blue:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Matrix_UnrealTournament_Online_Blue:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Matrix_UnrealTournament_Online_Blue:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Matrix_UnrealTournament_Online_Blue:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Matrix_UnrealTournament_Online_Blue:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Matrix_UnrealTournament_Online_Blue:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/Matrix_UnrealTournament_Online_Blue.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C60E0127-4E932B7C-5F34C291-794FB799"
+    }
+  }
+}
