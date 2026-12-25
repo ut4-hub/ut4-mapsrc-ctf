@@ -1,6 +1,6 @@
 {
   "name": "M_Metal_GenericMetal03",
-  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Metal/M_Metal_GenericMetal03",
+  "target": "/Game/Env/Materials/Surfaces/Metal/M_Metal_GenericMetal03",
   "type": "MaterialInstanceConstant",
   "textureRefs": [
     "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Concrete/T_Concrete01_D.T_Concrete01_D",

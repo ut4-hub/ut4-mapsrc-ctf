@@ -1,9 +1,9 @@
 {
   "name": "M_Floor_Tech_1_Edge",
-  "target": "/Game/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge",
+  "target": "/Game/Assets/Materials/M_Floor_Tech_1_Edge",
   "type": "Material",
   "textureRefs": [
-    "/Game/Env/Underground/Infrastructure/Textures/Floor_Tech_2_M.Floor_Tech_2_M"
+    "/Game/Assets/Textures/T_Floor_Tech_2_M.T_Floor_Tech_2_M"
   ],
   "properties": {
     "Type": "Material",
@@ -86,25 +86,23 @@
         }
       },
       "bUsedWithStaticLighting": true,
-      "EditorX": -32,
-      "EditorY": 80,
       "Expressions": [
         null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_95'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.3"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1_Edge.3"
         },
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1_Edge:MaterialExpressionTextureSample_2'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.4"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1_Edge.4"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_101'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.1"
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1_Edge.2"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_102'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.2"
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1_Edge.1"
         }
       ],
       "MaterialFunctionInfos": [
@@ -116,22 +114,21 @@
           }
         },
         {
-          "StateId": "E60D7200-47003FDE-47A800B1-B9B387D4",
+          "StateId": "F88DB605-4A049031-440695A7-29825E87",
           "Function": {
-            "ObjectName": "MaterialFunction'ML_Infil1_City_CopperMetal01'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_CopperMetal01.2"
+            "ObjectName": "MaterialFunction'ML_COG_Shiny_Grey_1'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Shiny_Grey_1.2"
           }
         },
         {
-          "StateId": "323435EB-469B2E68-34B38BBE-F9143C5F",
+          "StateId": "6616A7EB-47BC3CE3-4861C9B5-290E5F78",
           "Function": {
-            "ObjectName": "MaterialFunction'ML_Infil1_City_YellowPaint01'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_YellowPaint01.2"
+            "ObjectName": "MaterialFunction'ML_COG_Metal_Base_Light'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Metal_Base_Light.2"
           }
         }
       ],
-      "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "DA9F4091-42D22DDD-054E93B3-FAABA4AE"
+      "StateId": "1FB0F22B-46FBD2CB-9685BFA9-96C25EC2"
     }
   }
 }

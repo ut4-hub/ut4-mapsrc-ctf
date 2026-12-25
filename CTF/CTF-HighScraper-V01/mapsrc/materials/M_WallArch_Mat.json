@@ -1,11 +1,11 @@
 {
   "name": "M_WallArch_Mat",
-  "target": "/Game/Env/Infil1_Courthouse/Material/M_WallArch_Mat",
+  "target": "/Game/Env/Infil1_Buildings/Material/M_WallArch_Mat",
   "type": "Material",
   "textureRefs": [
     "/Game/Env/Infil1_Buildings/Texture/T_WallArch_M.T_WallArch_M",
     "/Game/Env/Infil1_Buildings/Texture/T_WallArch_N.T_WallArch_N",
-    "/Game/Env/Infrastructure/Concrete/Textures/T_Infil1_Generic_Concrete_Base02.T_Infil1_Generic_Concrete_Base02",
+    "/Game/Env/Infil1_City_Decos/Texture/T_Concrete_Dirty.T_Concrete_Dirty",
     "/Game/Env/Materials/Textures/Wet/T_Environment_Materials_Wet_Wall.T_Environment_Materials_Wet_Wall"
   ],
   "properties": {
@@ -102,132 +102,144 @@
         "Constant": 0.0
       },
       "bUsedWithStaticLighting": true,
-      "EditorX": -976,
-      "EditorY": 32,
+      "EditorX": -255,
+      "EditorY": 300,
       "Expressions": [
         null,
         {
           "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_2'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.21"
-        },
-        {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_22'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.4"
-        },
-        {
-          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_3'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.22"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.22"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_98'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.12"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.14"
         },
         {
           "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_0'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.19"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.21"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_93'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.9"
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_124'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_126'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_58'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_125'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.8"
         },
         null,
         {
-          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_6'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.23"
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_123'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.6"
         },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_115'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_55'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_118'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.10"
+        },
+        null,
         null,
         null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_99'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.13"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.15"
         },
         null,
         {
-          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_1'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.20"
+          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.23"
         },
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_WallArch_Mat:MaterialExpressionScalarParameter_11'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.15"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.17"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_96'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.11"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.13"
         },
         {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_119'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.5"
+        },
+        null,
+        {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_100'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.1"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.1"
         },
         {
           "ObjectName": "MaterialExpressionStaticSwitchParameter'M_WallArch_Mat:MaterialExpressionStaticSwitchParameter_1'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.18"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.20"
         },
         null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_95'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.10"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.12"
         },
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_WallArch_Mat:MaterialExpressionScalarParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.14"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.16"
         },
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_WallArch_Mat:MaterialExpressionScalarParameter_14'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.16"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.18"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_107'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.2"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.2"
         },
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_WallArch_Mat:MaterialExpressionScalarParameter_16'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.17"
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.19"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_20'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.3"
-        },
-        null,
-        null,
-        {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_25'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.5"
-        },
-        null,
-        {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_27'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.6"
+          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.24"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_29'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.7"
-        },
-        null,
-        null,
-        {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallArch_Mat:MaterialExpressionMaterialFunctionCall_33'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.8"
-        },
-        null,
-        {
-          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_7'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.24"
+          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_56'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.26"
         },
         {
-          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_9'",
-          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Courthouse/Material/M_WallArch_Mat.25"
-        },
-        null
+          "ObjectName": "MaterialExpressionTextureSample'M_WallArch_Mat:MaterialExpressionTextureSample_59'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_Buildings/Material/M_WallArch_Mat.28"
+        }
       ],
       "MaterialFunctionInfos": [
-        {
-          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
-          }
-        },
         {
           "StateId": "8EDB22FA-46340DE8-3359609B-697BC94E",
           "Function": {
@@ -240,6 +252,62 @@
           "Function": {
             "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
             "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "8138FD16-4BBC1B41-E3216D88-95ABBA16",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Stain'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Stain"
+          }
+        },
+        {
+          "StateId": "E1850F45-411E82B5-49FA3AA9-E712930C",
+          "Function": {
+            "ObjectName": "MaterialFunction'VertexBlend_Alpha'",
+            "ObjectPath": "UnrealTournament/Content/Env/Materials/Functions/AlphaBlend/VertexBlend_Alpha.1"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "E1850F45-411E82B5-49FA3AA9-E712930C",
+          "Function": {
+            "ObjectName": "MaterialFunction'VertexBlend_Alpha'",
+            "ObjectPath": "UnrealTournament/Content/Env/Materials/Functions/AlphaBlend/VertexBlend_Alpha.1"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
           }
         },
         {
@@ -261,6 +329,13 @@
           "Function": {
             "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
             "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
           }
         },
         {
@@ -297,87 +372,10 @@
             "ObjectName": "MaterialFunction'CheapContrast'",
             "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
           }
-        },
-        {
-          "StateId": "3CE063ED-4AD0BAD0-FDE40CB9-486F95B2",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_UNV_Wet01'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/UNV/Wet/ML_UNV_Wet01.5"
-          }
-        },
-        {
-          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
-          "Function": {
-            "ObjectName": "MaterialFunction'LinearGradient'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
-          }
-        },
-        {
-          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
-          "Function": {
-            "ObjectName": "MaterialFunction'CheapContrast'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
-          }
-        },
-        {
-          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
-          "Function": {
-            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
-          }
-        },
-        {
-          "StateId": "E1850F45-411E82B5-49FA3AA9-E712930C",
-          "Function": {
-            "ObjectName": "MaterialFunction'VertexBlend_Alpha'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/Functions/AlphaBlend/VertexBlend_Alpha.1"
-          }
-        },
-        {
-          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
-          }
-        },
-        {
-          "StateId": "3CE063ED-4AD0BAD0-FDE40CB9-486F95B2",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_UNV_Wet01'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/UNV/Wet/ML_UNV_Wet01.5"
-          }
-        },
-        {
-          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
-          "Function": {
-            "ObjectName": "MaterialFunction'LinearGradient'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
-          }
-        },
-        {
-          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
-          "Function": {
-            "ObjectName": "MaterialFunction'CheapContrast'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
-          }
-        },
-        {
-          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
-          "Function": {
-            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
-          }
-        },
-        {
-          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
-          }
         }
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "1177F7B0-48F32B4E-9A3C739F-3BE05F9B"
+      "StateId": "4B33E094-4A5CB734-AFB20092-971A2166"
     }
   }
 }

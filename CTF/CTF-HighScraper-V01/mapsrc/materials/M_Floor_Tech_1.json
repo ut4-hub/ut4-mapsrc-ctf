@@ -1,10 +1,10 @@
 {
   "name": "M_Floor_Tech_1",
-  "target": "/Game/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1",
+  "target": "/Game/Assets/Materials/M_Floor_Tech_1",
   "type": "Material",
   "textureRefs": [
-    "/Game/Env/Underground/Infrastructure/Textures/Floor_Tech_1_M.Floor_Tech_1_M",
-    "/Game/Env/Underground/Infrastructure/Textures/Floor_Tech_1_N.Floor_Tech_1_N"
+    "/Game/Assets/Textures/T_Floor_Tech_1_M.T_Floor_Tech_1_M",
+    "/Game/Assets/Textures/T_Floor_Tech_1_N.T_Floor_Tech_1_N"
   ],
   "properties": {
     "Type": "Material",
@@ -87,61 +87,84 @@
         }
       },
       "bUsedWithStaticLighting": true,
-      "EditorX": -320,
-      "EditorY": 384,
       "Expressions": [
         null,
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_96'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.6"
-        },
-        {
           "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1:MaterialExpressionTextureSample_1'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.8"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.8"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_95'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.5"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.5"
         },
         {
-          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1:MaterialExpressionTextureSample_4'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.9"
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.7"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_92'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.3"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.3"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_99'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.7"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.6"
         },
-        {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_100'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.1"
-        },
-        null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_94'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.4"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.4"
         },
         null,
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Floor_Tech_1:MaterialExpressionVectorParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.11"
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.9"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_16'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.2"
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.2"
         },
-        null,
         {
-          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1:MaterialExpressionTextureSample_5'",
-          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1.10"
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.1"
         }
       ],
       "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "F88DB605-4A049031-440695A7-29825E87",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_COG_Shiny_Grey_1'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Shiny_Grey_1.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0B3536E9-4FA904A3-D8EBA284-D5023BB6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_COG_Dull_Grey_1'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Dull_Grey_1.2"
+          }
+        },
+        {
+          "StateId": "46763303-47C7E916-571A41B1-240B17C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Metal_Rust'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_Metal_Rust.2"
+          }
+        },
         {
           "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
           "Function": {
@@ -155,52 +178,9 @@
             "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
             "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
           }
-        },
-        {
-          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
-          }
-        },
-        {
-          "StateId": "B8A57676-487B0BE1-965B3B84-BD614229",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_Infil1_Shiny_Grey_1'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_Shiny_Grey_1.2"
-          }
-        },
-        {
-          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
-          }
-        },
-        {
-          "StateId": "D169E9B6-4FEB49BC-0D6CA086-16C6A617",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_UNV_Grime01'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/UNV/Grime/ML_UNV_Grime01.2"
-          }
-        },
-        {
-          "StateId": "6D27635E-48259EA3-DED660BD-3A62E3C7",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_Infil1_Dull_Grey_1'",
-            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_Dull_Grey_1.2"
-          }
-        },
-        {
-          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
-            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
-          }
         }
       ],
-      "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "15D57171-47A664E1-74E6548C-4E0F6414"
+      "StateId": "E4E47CA1-426F5A12-B2641CA5-8CD6DFA1"
     }
   }
 }

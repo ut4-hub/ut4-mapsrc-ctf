@@ -1,6 +1,6 @@
 {
   "name": "Environment_Basic_Layered_MASTER",
-  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Master/Environment_Basic_Layered_MASTER",
+  "target": "/Game/Env/Materials/Master/Environment_Basic_Layered_MASTER",
   "type": "Material",
   "textureRefs": [
     "/Engine/EngineMaterials/DefaultDiffuse.DefaultDiffuse",

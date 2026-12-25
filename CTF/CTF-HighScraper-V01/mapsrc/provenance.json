@@ -7,12 +7,12 @@
  "author": "FX",
  "counts": {
   "actors": 2265,
-  "bundle_files": 415,
+  "bundle_files": 439,
   "exports": 10282,
   "external_packages": 86,
   "materials": 46
  },
- "exported_utc": "2026-12-25T05:26:25Z",
+ "exported_utc": "2026-12-25T21:54:33Z",
  "map": "CTF-HighScraper-V01",
  "mapsrc_version": 1,
  "origin": "cooked-pak",
@@ -25,7 +25,7 @@
  "title": "CTF-HighScraper-V01",
  "tools": {
   "converter": "ut4-hub/ut4-map-converter",
-  "converter_commit": "6825c32",
+  "converter_commit": "dd5cb31",
   "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
  }
 }

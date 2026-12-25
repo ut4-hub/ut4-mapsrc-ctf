@@ -1,13 +1,13 @@
 {
  "file": "CTF-LavaFury-5.mapsrc-bundle.tar.gz",
- "files": 586,
+ "files": 594,
  "mapsrc_version": 1,
  "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
  "oci": {
-  "digest": "sha256:219bee7df9a15a506081d09c77aa2b664b840096683e386aea9c1edad56c2dbc",
+  "digest": "sha256:872d18a63d2c0b55d6efcd6700ddc3f03791859fa8fe3956c8fc014a3836bf09",
   "published": true,
   "ref": "ghcr.io/ut4-hub/mapsrc:ctf-lavafury-5-v1"
  },
- "sha256": "1a51c5714472169cfe1e6fbad33eea2e7384c143aaec7dd33a0dddffec55dfa6",
- "size": 476289614
+ "sha256": "9c4295066944a825d6aa8f150433e16f5d58f3dc61bbb4eade209743f803219d",
+ "size": 494462262
 }

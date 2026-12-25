@@ -1,6 +1,6 @@
 {
   "name": "MI_Chill_MetalTrim_03_Patina",
-  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/MI_Chill_MetalTrim_03_Patina",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/MI_Chill_MetalTrim_03_Patina",
   "type": "MaterialInstanceConstant",
   "textureRefs": [
     "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D.T_Metal_Gray_D",
