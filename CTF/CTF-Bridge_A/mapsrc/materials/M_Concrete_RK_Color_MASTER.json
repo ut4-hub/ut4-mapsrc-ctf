@@ -1,6 +1,6 @@
 {
   "name": "M_Concrete_RK_Color_MASTER",
-  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER",
+  "target": "/Game/M_Concrete_RK_Color_MASTER",
   "type": "Material",
   "textureRefs": [
     "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Concrete_1_Rk.T_Concrete_1_Rk",
@@ -230,56 +230,57 @@
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Concrete_RK_Color_MASTER:MaterialExpressionVectorParameter_12'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.8"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.8"
         },
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_RK_Color_MASTER:MaterialExpressionScalarParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.1"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.1"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Concrete_RK_Color_MASTER:MaterialExpressionTextureSampleParameter2D_5'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.5"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.5"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Concrete_RK_Color_MASTER:MaterialExpressionVectorParameter_1'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.7"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.7"
         },
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_RK_Color_MASTER:MaterialExpressionScalarParameter_14'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.2"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.2"
         },
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_RK_Color_MASTER:MaterialExpressionScalarParameter_15'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.3"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.3"
         },
         null,
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Concrete_RK_Color_MASTER:MaterialExpressionVectorParameter_2'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.9"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.9"
         },
         null,
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Concrete_RK_Color_MASTER:MaterialExpressionTextureSampleParameter2D_4'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.4"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.4"
         },
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Concrete_RK_Color_MASTER:MaterialExpressionTextureSampleParameter2D_6'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.6"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.6"
         },
         null,
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Concrete_RK_Color_MASTER:MaterialExpressionVectorParameter_3'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.10"
+          "ObjectPath": "UnrealTournament/Content/M_Concrete_RK_Color_MASTER.10"
         },
         null,
         null,
         null
       ],
-      "StateId": "133E0228-421241FC-DCD4EA83-83284661"
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "18503E61-4C482932-245EDC9F-ED197254"
     }
   }
 }

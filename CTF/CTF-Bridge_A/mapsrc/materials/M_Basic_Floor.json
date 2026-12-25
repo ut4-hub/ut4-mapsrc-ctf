@@ -1,6 +1,6 @@
 {
   "name": "M_Basic_Floor",
-  "target": "/Game/StarterContent/Materials/M_Basic_Floor",
+  "target": "/Game/M_Basic_Floor",
   "type": "Material",
   "textureRefs": [],
   "properties": {
@@ -57,15 +57,16 @@
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Basic_Floor:MaterialExpressionVectorParameter_1'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Basic_Floor.2"
+          "ObjectPath": "UnrealTournament/Content/M_Basic_Floor.2"
         },
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_Basic_Floor:MaterialExpressionScalarParameter_7'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Basic_Floor.1"
+          "ObjectPath": "UnrealTournament/Content/M_Basic_Floor.1"
         }
       ],
-      "StateId": "3D5500D7-48F879BA-11DCD497-37AA2B27"
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "72AA9156-4F7C84BE-AB6392A8-73D208D4"
     }
   }
 }
