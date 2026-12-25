@@ -1,0 +1,137 @@
+{
+  "name": "Metal_Trim_Dark",
+  "target": "/Game/MyMaterials/Metal_Trim_Dark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Textures/Metal03.Metal03",
+    "/Game/MyMaterials/Textures/Metal03_NRM.Metal03_NRM",
+    "/Game/MyMaterials/Textures/Metal03_SPEC.Metal03_SPEC",
+    "/Game/MyMaterials/Textures/Sci_Fi_Wall.Sci_Fi_Wall"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_Trim_Dark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Trim_Dark:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim_Dark.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Trim_Dark:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim_Dark.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Trim_Dark:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim_Dark.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Metal_Trim_Dark:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim_Dark.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Trim_Dark:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim_Dark.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Trim_Dark:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim_Dark.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D0FDE987-4373F473-556BBBBE-139C6D5D"
+    }
+  }
+}

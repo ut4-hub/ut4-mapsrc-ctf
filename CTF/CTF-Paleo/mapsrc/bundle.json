@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Paleo.mapsrc-bundle.tar.gz",
+ "files": 34,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:be7e5ef1dc4aa0066f64b5d7915bee2d8918503f19f17e4d3b32958fc25935a5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-paleo-v1"
+ },
+ "sha256": "9807539252e40a16e37dc962dd714db6894cec03055f9844992efb8af7a7e612",
+ "size": 19538299
+}

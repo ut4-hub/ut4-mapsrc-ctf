@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 794,
+  "bundle_files": 109,
+  "exports": 7720,
+  "external_packages": 105,
+  "materials": 13
+ },
+ "exported_utc": "2026-12-25T05:33:53Z",
+ "map": "CTF-Pistola-Shell",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "9b8018f94e195b3bf4ca5adf6b72fe71",
+  "name": "CTF-Pistola-Shell-WindowsNoEditor.pak",
+  "sha256": "79d5ff3d08c9abb27d5eb9d9fb7d568052fc261b3edf0176363dfab64dac9453"
+ },
+ "source_url": "https://utcustomcontent.com/version/2809/file",
+ "title": "Pistola-LE",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

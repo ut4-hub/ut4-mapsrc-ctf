@@ -1,0 +1,13 @@
+{
+ "file": "CTF-MiningTown_v7.mapsrc-bundle.tar.gz",
+ "files": 121,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:6284a92e2a701e206e06da548d00bffff8d07f2722cd38a49fba6f229a68a97a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-miningtown_v7-v1"
+ },
+ "sha256": "9984e9868364b97b755477d09954098785464e0676f8922435aad5f8d43ddbbd",
+ "size": 41208405
+}

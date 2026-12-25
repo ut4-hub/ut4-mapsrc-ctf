@@ -1,0 +1,60 @@
+{
+  "name": "Decal_Liandri_Horiz_Stripe_Red",
+  "target": "/Game/MyMaterials/Decal_Liandri_Horiz_Stripe_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Horizontal1.T_Liandri_Horizontal1"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_Liandri_Horiz_Stripe_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_Liandri_Master'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_Liandri_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Horizontal1'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Horizontal1.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        },
+        {
+          "ParameterName": "Secondary",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "23FDEB0C-4D7BD805-FE5A348C-6D353F25"
+        }
+      ]
+    }
+  }
+}

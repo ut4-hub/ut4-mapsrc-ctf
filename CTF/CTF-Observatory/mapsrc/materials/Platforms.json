@@ -1,0 +1,37 @@
+{
+  "name": "Platforms",
+  "target": "/Game/MyMaterials/Platforms",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Platforms",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Basic_Mat'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.295985,
+            "A": 1.0,
+            "Hex": "00FF94"
+          },
+          "ExpressionGUID": "6B7A70A8-43D2BE8D-749BF2A9-5189E471"
+        }
+      ]
+    }
+  }
+}

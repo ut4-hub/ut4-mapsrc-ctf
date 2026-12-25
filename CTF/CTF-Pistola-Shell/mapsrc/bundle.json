@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Pistola-Shell.mapsrc-bundle.tar.gz",
+ "files": 109,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:6674357b397c22c287566cc02b9294c5516510185516123a024b25e69786dbb1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-pistola-shell-v1"
+ },
+ "sha256": "f8613b76f0f65026f8e51c9177930b95bc36c3b188b7e9f6a53dfd2d321c90c5",
+ "size": 18319704
+}

@@ -1,0 +1,15 @@
+{
+  "name": "M_Fort_Wall_01",
+  "target": "/Game/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_01",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fort_Wall_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "bUsedWithStaticLighting": true,
+      "StateId": "E03E6320-4018A426-1F44A3A8-A2660825"
+    }
+  }
+}

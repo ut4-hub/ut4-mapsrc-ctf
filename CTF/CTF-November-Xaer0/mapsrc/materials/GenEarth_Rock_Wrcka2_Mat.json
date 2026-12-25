@@ -1,0 +1,152 @@
+{
+  "name": "GenEarth_Rock_Wrcka2_Mat",
+  "target": "/Game/StarterContent/CTF-November/Material/GenEarth_Rock_Wrcka2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Wrcka2-AmbientOcclusion.GenEarth_Rock_Wrcka2-AmbientOcclusion",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Wrcka2-Displacement.GenEarth_Rock_Wrcka2-Displacement",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Wrcka2-Normal.GenEarth_Rock_Wrcka2-Normal",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Wrcka2-Specular.GenEarth_Rock_Wrcka2-Specular",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Wrcka2.GenEarth_Rock_Wrcka2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenEarth_Rock_Wrcka2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_32",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_30",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_29",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Wrcka2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Wrcka2_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Wrcka2_Mat:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Wrcka2_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Wrcka2_Mat:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Wrcka2_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Wrcka2_Mat:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Wrcka2_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Wrcka2_Mat:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Wrcka2_Mat.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "38B7A553-4ECA6B3A-74C8178A-0461DA9B"
+    }
+  }
+}

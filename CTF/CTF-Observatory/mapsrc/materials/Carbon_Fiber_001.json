@@ -1,0 +1,72 @@
+{
+  "name": "Carbon_Fiber_001",
+  "target": "/Game/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_ambientOcclusion.Carbon_Fiber_001_ambientOcclusion",
+    "/Game/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_basecolor.Carbon_Fiber_001_basecolor",
+    "/Game/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_metallic.Carbon_Fiber_001_metallic",
+    "/Game/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_normal.Carbon_Fiber_001_normal",
+    "/Game/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_roughness.Carbon_Fiber_001_roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Carbon_Fiber_001",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Substance_Mat'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/MyMaterials/Observatory_Mats/M_Substance_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Carbon_Fiber_001_basecolor'",
+            "ObjectPath": "UnrealTournament/Content/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_basecolor.0"
+          },
+          "ExpressionGUID": "482EC52B-4E19F881-4AA3739D-913ABC0F"
+        },
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Carbon_Fiber_001_ambientOcclusion'",
+            "ObjectPath": "UnrealTournament/Content/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_ambientOcclusion.0"
+          },
+          "ExpressionGUID": "D6EEDF9A-492F439E-417568A6-3BFC765F"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Carbon_Fiber_001_metallic'",
+            "ObjectPath": "UnrealTournament/Content/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_metallic.0"
+          },
+          "ExpressionGUID": "CF94788C-40CDBE17-D57FBC84-939A9ED0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Carbon_Fiber_001_normal'",
+            "ObjectPath": "UnrealTournament/Content/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_normal.0"
+          },
+          "ExpressionGUID": "25EB06A0-438FFD0F-22625D85-1D69FA75"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Carbon_Fiber_001_roughness'",
+            "ObjectPath": "UnrealTournament/Content/MyMaterials/MyMaterials/Observatory_Mats/Carbon_Fiber_001/Carbon_Fiber_001_roughness.0"
+          },
+          "ExpressionGUID": "C36BEC0A-47F7B7A6-09DE5099-3E07FAEA"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "LightGlow",
+  "target": "/Game/LightGlow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "LightGlow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'G_BlueGlow_Med'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_BlueGlow_Med"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.06,
+            "G": 0.00233,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "450700"
+          },
+          "ExpressionGUID": "AFF645FA-42702AE4-6BC7FAAB-633B4578"
+        }
+      ]
+    }
+  }
+}

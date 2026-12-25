@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 645,
+  "bundle_files": 53,
+  "exports": 3529,
+  "external_packages": 41,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-25T05:30:24Z",
+ "map": "CTF-November-IV",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "beda617d39871365b1e6bc703158f209",
+  "name": "CTF-November-IV-WindowsNoEditor.pak",
+  "sha256": "f283a6ee8df1e43637767a7e90120bc003fe8a08a5a552033c4c90a6b096c335"
+ },
+ "source_url": "https://utcustomcontent.com/version/6173/file",
+ "title": "CTF-November-IV",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

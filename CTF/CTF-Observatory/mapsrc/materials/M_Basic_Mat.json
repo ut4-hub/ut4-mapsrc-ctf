@@ -1,0 +1,87 @@
+{
+  "name": "M_Basic_Mat",
+  "target": "/Game/MyMaterials/M_Basic_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Textures/Metal04_SPEC.Metal04_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Basic_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Basic_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Basic_Mat:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Basic_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Basic_Mat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Basic_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E0C98321-4566DF46-DAA05F93-F3BA1E26"
+    }
+  }
+}

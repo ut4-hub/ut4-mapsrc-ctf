@@ -1,0 +1,39 @@
+{
+  "name": "Metal_Plate_026_basecolor_Mat_Inst",
+  "target": "/Game/MyMaterials/Metal_Plate_026_basecolor_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Metal_Plate_026_basecolor_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Metal_Plate_026_basecolor_Mat'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Plate_026_basecolor_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rotation Angle",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BEBB4E1C-47F76566-A81B098D-91F107D4"
+        },
+        {
+          "ParameterName": "Rotation Center",
+          "ParameterValue": 0.057339,
+          "ExpressionGUID": "80BD3218-45087FF6-175C3BB8-C312283D"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 0.185281,
+          "ExpressionGUID": "164E23EF-44234953-625E84B5-57CA4D34"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

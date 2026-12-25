@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Xaero",
+ "counts": {
+  "actors": 409,
+  "bundle_files": 127,
+  "exports": 3724,
+  "external_packages": 43,
+  "materials": 16
+ },
+ "exported_utc": "2026-12-25T05:30:29Z",
+ "map": "CTF-November-Xaer0",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "958a21ec9334464c1dc7fd3350be1b37",
+  "name": "CTF-November-Xaer0-WindowsNoEditor.pak",
+  "sha256": "748bec4c87667204c806f6adcfa731244281b97db8daa1419262f290b57f60f6"
+ },
+ "source_url": "https://utcustomcontent.com/version/4375/file",
+ "title": "CTF-November-Xaer0",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

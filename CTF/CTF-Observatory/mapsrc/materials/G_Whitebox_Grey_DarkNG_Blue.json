@@ -1,0 +1,86 @@
+{
+  "name": "G_Whitebox_Grey_DarkNG_Blue",
+  "target": "/Game/MyMaterials/Whitebox/G_Whitebox_Grey_DarkNG_Blue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Textures/GreenPaintedMetal_MTL.GreenPaintedMetal_MTL",
+    "/Game/MyMaterials/Textures/Metal03.Metal03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "G_Whitebox_Grey_DarkNG_Blue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 896,
+      "EditorY": -112,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'G_Whitebox_Grey_DarkNG_Blue:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Grey_DarkNG_Blue.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'G_Whitebox_Grey_DarkNG_Blue:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Grey_DarkNG_Blue.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CD39F67C-4C8269C7-FE6F408B-17D34A1F",
+      "LightmassSettings": {
+        "DiffuseBoost": 2.5
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Pillars",
+  "target": "/Game/MyMaterials/Pillars",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Pillars",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Basic_Mat'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4D3F211A-4C8314F6-3D3A3180-E23E7B49"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "48F7D1C8-4D1E0572-6BFA6AB4-9B4BC845"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.211123,
+            "G": 0.136606,
+            "B": 0.58,
+            "A": 1.0,
+            "Hex": "7F67C9"
+          },
+          "ExpressionGUID": "6B7A70A8-43D2BE8D-749BF2A9-5189E471"
+        }
+      ]
+    }
+  }
+}

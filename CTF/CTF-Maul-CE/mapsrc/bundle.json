@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Maul-CE.mapsrc-bundle.tar.gz",
+ "files": 225,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:da2d63fd8eaae1d43b58b71da4287f118d3307a470bb5ef65a575be4331709f4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-maul-ce-v1"
+ },
+ "sha256": "4a462b58125c9246d9938da0af6b07caa5ca1042a173454b865379bc7accda5b",
+ "size": 107305392
+}

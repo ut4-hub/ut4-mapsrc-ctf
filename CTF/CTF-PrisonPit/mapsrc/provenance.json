@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 525,
+  "bundle_files": 104,
+  "exports": 7163,
+  "external_packages": 38,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-25T05:34:06Z",
+ "map": "CTF-PrisonPit",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2e89511d952c1e792e045122b0bef5bd",
+  "name": "CTF-PrisonPit-WindowsNoEditor.pak",
+  "sha256": "de60a1c754289fd59d6d3423f534eaa0e6705aa58d8a295f7f279bd257b93124"
+ },
+ "source_url": "https://utcustomcontent.com/version/3849/file",
+ "title": "CTF-PrisonWithoutPit",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

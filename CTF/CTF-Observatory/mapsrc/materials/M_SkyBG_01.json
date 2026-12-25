@@ -1,0 +1,69 @@
+{
+  "name": "M_SkyBG_01",
+  "target": "/Game/RestrictedAssets/Effects/Materials/M_SkyBG_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_SkyBG_01.T_SkyBG_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SkyBG_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkyBG_01:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_SkyBG_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SkyBG_01:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_SkyBG_01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SkyBG_01:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_SkyBG_01.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5E0D5D84-496D82B5-8A48EFA9-18194F35"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Light",
+  "target": "/Game/MyMaterials/Light",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Light",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Emissive'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Emissive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "57FD7F63-4DE0A77D-A20B22B6-19F5D3EE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "90E12BAE-4C034C92-490DE499-C21122CF"
+        }
+      ]
+    }
+  }
+}

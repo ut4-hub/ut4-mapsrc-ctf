@@ -1,0 +1,13 @@
+{
+ "file": "CTF-PrisonPit.mapsrc-bundle.tar.gz",
+ "files": 104,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4657008e2806b609bcda4f0cec22ef08b68977fa921f3195b913e8e9363ab78a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-prisonpit-v1"
+ },
+ "sha256": "7728668ca6fd8584c82f5766b54d723ff2f38914ec4d401a04a17d1c943678c9",
+ "size": 31589557
+}

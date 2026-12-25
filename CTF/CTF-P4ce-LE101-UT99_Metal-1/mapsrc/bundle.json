@@ -1,0 +1,13 @@
+{
+ "file": "CTF-P4ce-LE101-UT99_Metal-1.mapsrc-bundle.tar.gz",
+ "files": 270,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:246e66eace4b76da0123aab98cec15cbeb9d21a109a8b36bdf63d2146ff8f413",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-p4ce-le101-ut99_metal-1-v1"
+ },
+ "sha256": "86b8b9b71959ea47a6f8a872c0fed5ba4abb0fe3bde6d475d3fca88a7ccadc02",
+ "size": 34726260
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Metal_Pillar_Inst_2",
+  "target": "/Game/MyMaterials/Metal_Pillar_Inst_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Metal_Pillar_Inst_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Metal_Pillar'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Pillar.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 0.651376,
+          "ExpressionGUID": "BB673F94-470E036D-221BBE9F-30A1CC1D"
+        },
+        {
+          "ParameterName": "x",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B8D6D914-40F3E56E-7184DD8F-2A4DBF21"
+        },
+        {
+          "ParameterName": "y",
+          "ParameterValue": 1.114139,
+          "ExpressionGUID": "3A4FBBAB-4483AEA7-10F8BE8E-63F65E12"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

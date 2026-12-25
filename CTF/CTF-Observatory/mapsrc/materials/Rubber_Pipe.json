@@ -1,0 +1,29 @@
+{
+  "name": "Rubber_Pipe",
+  "target": "/Game/MyMaterials/Rubber_Pipe",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Rubber_Pipe",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Hose_Rubber'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Hose_Rubber.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "7F69BE42-49F16740-FF7C1999-3245B533"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

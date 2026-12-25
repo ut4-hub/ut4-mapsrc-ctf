@@ -1,0 +1,13 @@
+{
+ "file": "CTF-LiandriDocks-UPUGs.mapsrc-bundle.tar.gz",
+ "files": 134,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f4bbd32cebd11e6eecae46ecb30d2ebcd3263170dd8414bc215fee2856297a03",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-liandridocks-upugs-v1"
+ },
+ "sha256": "db72e6bd46e51017679e4f88df7e0397587bb286439a50a5204a81e88eafd389",
+ "size": 31570933
+}

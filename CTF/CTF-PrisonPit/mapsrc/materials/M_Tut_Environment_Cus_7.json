@@ -1,0 +1,48 @@
+{
+  "name": "M_Tut_Environment_Cus_7",
+  "target": "/Game/Riccardo_content/CustomMaterialInstances/M_Tut_Environment_Cus_7",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_Environment_Cus_7",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Tut_Environment_Wall'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Wall"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.28,
+            "G": 0.28,
+            "B": 0.28,
+            "A": 1.0,
+            "Hex": "909090"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.52,
+            "G": 0.52,
+            "B": 0.52,
+            "A": 1.0,
+            "Hex": "BFBFBF"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mid_Floor_Trim_Metal",
+  "target": "/Game/MyMaterials/Mid_Floor_Trim_Metal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Mid_Floor_Trim_Metal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Basic_Mat'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.0"
+      }
+    }
+  }
+}

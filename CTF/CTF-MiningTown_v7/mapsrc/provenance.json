@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 493,
+  "bundle_files": 121,
+  "exports": 10800,
+  "external_packages": 62,
+  "materials": 27
+ },
+ "exported_utc": "2026-12-25T05:30:13Z",
+ "map": "CTF-MiningTown_v7",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2e151a5a6bacdb4cd24bf96abfa01013",
+  "name": "CTF-MiningTown_v7-WindowsNoEditor.pak",
+  "sha256": "9f3ac8470c0616df3859baa6622eea1cd2e1d11a2eb0a6e7950d4c228f11a4b5"
+ },
+ "source_url": "https://utcustomcontent.com/version/3825/file",
+ "title": "CTF-MiningTown",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

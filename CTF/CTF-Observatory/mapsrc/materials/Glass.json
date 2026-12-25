@@ -1,0 +1,34 @@
+{
+  "name": "Glass",
+  "target": "/Game/MyMaterials/Glass",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Glass",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Glass.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "F8C6164A-45814441-78E6DFA6-86ABA926"
+        },
+        {
+          "ParameterName": "FresnelFalloff",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "D74CE244-4EBB3DD8-EF844EB8-B655817A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

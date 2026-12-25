@@ -1,0 +1,37 @@
+{
+  "name": "Fence",
+  "target": "/Game/MyMaterials/Fence",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Fence",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Liandri_Fence_Mesh_Metal'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Liandri_Fence_Mesh_Metal.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 0.279817,
+          "ExpressionGUID": "BBD58673-47ACCBAF-05F8079E-D4C9639B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

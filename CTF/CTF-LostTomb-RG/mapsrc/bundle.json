@@ -1,0 +1,13 @@
+{
+ "file": "CTF-LostTomb-RG.mapsrc-bundle.tar.gz",
+ "files": 71,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2a79e35bb7ea43a1f4a71608c523a4b583404914162f6752f8700bc4e659857c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-losttomb-rg-v1"
+ },
+ "sha256": "38dc8eb6d4c5368cbb34ec38454c9147049e2d1f4e5a6a0e9626e7ac72782fce",
+ "size": 28157988
+}

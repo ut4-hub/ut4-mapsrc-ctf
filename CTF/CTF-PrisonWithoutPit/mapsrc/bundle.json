@@ -1,0 +1,13 @@
+{
+ "file": "CTF-PrisonWithoutPit.mapsrc-bundle.tar.gz",
+ "files": 104,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f3192b69b369ef45b92a967c3a746d0de0c1cf2f6029a8c60c428dbf2e07ae61",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-prisonwithoutpit-v1"
+ },
+ "sha256": "7728668ca6fd8584c82f5766b54d723ff2f38914ec4d401a04a17d1c943678c9",
+ "size": 31589557
+}

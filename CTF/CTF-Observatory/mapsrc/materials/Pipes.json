@@ -1,0 +1,17 @@
+{
+  "name": "Pipes",
+  "target": "/Game/MyMaterials/pIPES",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Pipes",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Infil1_Underground_Base_Pipe'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.0"
+      }
+    }
+  }
+}

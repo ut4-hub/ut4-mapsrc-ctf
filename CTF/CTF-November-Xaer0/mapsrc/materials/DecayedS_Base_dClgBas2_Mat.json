@@ -1,0 +1,152 @@
+{
+  "name": "DecayedS_Base_dClgBas2_Mat",
+  "target": "/Game/StarterContent/CTF-November/Material/DecayedS_Base_dClgBas2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/CTF-November/Texture/new/DecayedS_Base_dClgBas2-AmbientOcclucion.DecayedS_Base_dClgBas2-AmbientOcclucion",
+    "/Game/StarterContent/CTF-November/Texture/new/DecayedS_Base_dClgBas2-Displacement.DecayedS_Base_dClgBas2-Displacement",
+    "/Game/StarterContent/CTF-November/Texture/new/DecayedS_Base_dClgBas2-Normal.DecayedS_Base_dClgBas2-Normal",
+    "/Game/StarterContent/CTF-November/Texture/new/DecayedS_Base_dClgBas2-Specular.DecayedS_Base_dClgBas2-Specular",
+    "/Game/StarterContent/CTF-November/Texture/new/DecayedS_Base_dClgBas2.DecayedS_Base_dClgBas2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DecayedS_Base_dClgBas2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Base_dClgBas2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/DecayedS_Base_dClgBas2_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Base_dClgBas2_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/DecayedS_Base_dClgBas2_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Base_dClgBas2_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/DecayedS_Base_dClgBas2_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Base_dClgBas2_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/DecayedS_Base_dClgBas2_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Base_dClgBas2_Mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/DecayedS_Base_dClgBas2_Mat.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7D4823B5-4ADE17F3-2DBA9680-1FC6B4DB"
+    }
+  }
+}

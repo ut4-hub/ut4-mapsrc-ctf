@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Observatory.mapsrc-bundle.tar.gz",
+ "files": 802,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a0d97e0d2f952617c6a4a5ebefeeb2896bc7227c1f68f23846cd097f9add16f5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-observatory-v1"
+ },
+ "sha256": "9d0289ef5505692b837a140c8c333e597b5227fa2416d0d15fd4764767fbe43b",
+ "size": 344126025
+}

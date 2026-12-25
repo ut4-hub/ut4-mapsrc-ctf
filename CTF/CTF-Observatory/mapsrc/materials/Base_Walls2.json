@@ -1,0 +1,110 @@
+{
+  "name": "Base_Walls2",
+  "target": "/Game/MyMaterials/Base_Walls2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Textures/ScratchesLight008_NRM_HIRES.ScratchesLight008_NRM_HIRES",
+    "/Game/MyMaterials/Textures/ScratchesLight008_OVERLAY_VAR1_HIRES.ScratchesLight008_OVERLAY_VAR1_HIRES",
+    "/Game/MyMaterials/Textures/ScratchesLight008_OVERLAY_VAR2_HIRES.ScratchesLight008_OVERLAY_VAR2_HIRES"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Base_Walls2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Base_Walls2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Base_Walls2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Base_Walls2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Base_Walls2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Base_Walls2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Base_Walls2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Base_Walls2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Base_Walls2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_Walls2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Base_Walls2.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_Walls2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Base_Walls2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "55777F93-462D8B03-D2B643A0-51066FB2"
+    }
+  }
+}

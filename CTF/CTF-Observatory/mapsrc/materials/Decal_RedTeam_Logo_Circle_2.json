@@ -1,0 +1,100 @@
+{
+  "name": "Decal_RedTeam_Logo_Circle_2",
+  "target": "/Game/MyMaterials/Decal_RedTeam_Logo_Circle_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Redd_Team_Logo_Circle.Redd_Team_Logo_Circle"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_RedTeam_Logo_Circle_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_RedTeam_Logo_Circle_2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_RedTeam_Logo_Circle_2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_RedTeam_Logo_Circle_2:MaterialExpressionStaticComponentMaskParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_RedTeam_Logo_Circle_2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_RedTeam_Logo_Circle_2:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_RedTeam_Logo_Circle_2.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "386B48C9-478C37D3-9D225786-EFA5CA8E"
+    }
+  }
+}

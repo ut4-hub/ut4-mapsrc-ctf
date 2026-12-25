@@ -1,0 +1,97 @@
+{
+  "name": "Metal_Rollup",
+  "target": "/Game/MyMaterials/Metal_Rollup",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Metal_Rollup/Metal_RollupDoor_001_basecolor.Metal_RollupDoor_001_basecolor",
+    "/Game/MyMaterials/Metal_Rollup/Metal_RollupDoor_001_metallic.Metal_RollupDoor_001_metallic",
+    "/Game/MyMaterials/Metal_Rollup/Metal_RollupDoor_001_roughness.Metal_RollupDoor_001_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_Rollup",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Rollup:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Rollup.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Rollup:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Rollup.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Rollup:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Rollup.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Metal_Rollup:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Rollup.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "669EADFE-4F5DEB05-6703D59D-4F8CB459"
+    }
+  }
+}

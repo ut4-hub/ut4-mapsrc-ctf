@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 1303,
+  "bundle_files": 225,
+  "exports": 10796,
+  "external_packages": 87,
+  "materials": 30
+ },
+ "exported_utc": "2026-12-25T05:30:01Z",
+ "map": "CTF-Maul-CE",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "4b4eb0132c459c939fe5b0b8edc911a9",
+  "name": "CTF-Maul-CE-WindowsNoEditor.pak",
+  "sha256": "3dd5ad8ac00a2a5bff92613998cbee9f5662c4b9506d4ad228c88e248d1c7b61"
+ },
+ "source_url": "https://utcustomcontent.com/version/6050/file",
+ "title": "CTF-Maul-CE",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "DullMetal",
+  "target": "/Game/MyMaterials/DullMetal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DullMetal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Basic_Mat'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Basic_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4D3F211A-4C8314F6-3D3A3180-E23E7B49"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "48F7D1C8-4D1E0572-6BFA6AB4-9B4BC845"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "6B7A70A8-43D2BE8D-749BF2A9-5189E471"
+        }
+      ]
+    }
+  }
+}

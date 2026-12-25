@@ -1,0 +1,13 @@
+{
+ "file": "CTF-MiniArena-Beta8.mapsrc-bundle.tar.gz",
+ "files": 47,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4ac3cca21946d07757849da66ad42f036b314a87ac7f5e41fb2b20398055b86d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-miniarena-beta8-v1"
+ },
+ "sha256": "b86d896b295ec1c989f29a515ce61c1baa818e22cb43fc904be8ea287943c09e",
+ "size": 63978081
+}

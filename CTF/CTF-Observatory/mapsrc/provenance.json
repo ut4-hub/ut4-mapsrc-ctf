@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "SWcer3bro",
+ "counts": {
+  "actors": 3810,
+  "bundle_files": 802,
+  "exports": 15842,
+  "external_packages": 84,
+  "materials": 129
+ },
+ "exported_utc": "2026-12-25T05:33:36Z",
+ "map": "CTF-Observatory",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a0acf72221508ab458206ab07eda7adc",
+  "name": "CTF-Observatory-WindowsNoEditor.pak",
+  "sha256": "8b954a7dd743e244c932f661757d28f4b25089368bf41e2dc9bff43dd402d952"
+ },
+ "source_url": "https://utcustomcontent.com/version/5328/file",
+ "title": "CTF_Observatory",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

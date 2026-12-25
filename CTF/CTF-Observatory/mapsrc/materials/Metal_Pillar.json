@@ -1,0 +1,135 @@
+{
+  "name": "Metal_Pillar",
+  "target": "/Game/MyMaterials/Metal_Pillar",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Textures/Metal03.Metal03",
+    "/Game/MyMaterials/Textures/Metal03_NRM.Metal03_NRM",
+    "/Game/MyMaterials/Textures/Metal03_SPEC.Metal03_SPEC",
+    "/Game/MyMaterials/Textures/scifi_metal_pattern.scifi_metal_pattern"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_Pillar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Pillar:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Pillar.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Pillar:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Pillar.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Pillar:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Pillar.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Metal_Pillar:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Pillar.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Pillar:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Pillar.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Pillar:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Pillar.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0FFE6E37-41E4ED1B-5102988C-A341738E"
+    }
+  }
+}

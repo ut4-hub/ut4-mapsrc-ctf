@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Mine.mapsrc-bundle.tar.gz",
+ "files": 80,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:94d88854547786043e67498c31a1b1c67940fb95089cb8328e1060cc52f961c3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-mine-v1"
+ },
+ "sha256": "de96e41057e24ab0fbf5db0c8fe20caac99a7d332edef3adcc508356cac18797",
+ "size": 14129274
+}

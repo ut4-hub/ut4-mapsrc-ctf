@@ -1,0 +1,180 @@
+{
+  "name": "MaulWire",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/metal_0027_ao_2k.metal_0027_ao_2k",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/metal_0027_color_2k.metal_0027_color_2k",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/metal_0027_normal_2k.metal_0027_normal_2k",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/metal_0027_opacity_2k.metal_0027_opacity_2k",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/metal_0027_roughness_2k.metal_0027_roughness_2k"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MaulWire",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MaulWire:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MaulWire:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MaulWire:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MaulWire:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MaulWire:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MaulWire:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MaulWire:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MaulWire:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MaulWire:MaterialExpressionStaticBoolParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MaulWire:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MaulWire:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MaulWire:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MaulWire:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Maul-CE/New/MaulWire.9"
+        }
+      ],
+      "StateId": "7B320DA4-4CD7801B-7CF9CFA7-4F51C6F8"
+    }
+  }
+}

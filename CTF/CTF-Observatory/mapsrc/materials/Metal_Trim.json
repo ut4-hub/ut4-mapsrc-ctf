@@ -1,0 +1,113 @@
+{
+  "name": "Metal_Trim",
+  "target": "/Game/MyMaterials/Metal_Trim",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/Textures/ScratchesLight008_NRM_HIRES.ScratchesLight008_NRM_HIRES",
+    "/Game/MyMaterials/Textures/ScratchesLight008_OVERLAY_VAR2_HIRES.ScratchesLight008_OVERLAY_VAR2_HIRES"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_Trim",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Trim:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Trim:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Trim:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Metal_Trim:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Metal_Trim.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D0C2AF78-41A4754D-986CB49B-70BFE37B"
+    }
+  }
+}

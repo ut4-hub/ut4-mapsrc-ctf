@@ -1,0 +1,106 @@
+{
+  "name": "Decal_Liandri_Master",
+  "target": "/Game/MyMaterials/Decal_Liandri_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyMaterials/T_Liandri_Horizontal1.T_Liandri_Horizontal1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_Liandri_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_Liandri_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_Liandri_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_Liandri_Master:MaterialExpressionStaticComponentMaskParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_Liandri_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_Liandri_Master:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_Liandri_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_Liandri_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_Liandri_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_Liandri_Master:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Decal_Liandri_Master.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "35AC55A2-48493F58-BBAD929B-0A8F9428"
+    }
+  }
+}

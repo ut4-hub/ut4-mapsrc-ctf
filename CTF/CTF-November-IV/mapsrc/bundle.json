@@ -1,0 +1,13 @@
+{
+ "file": "CTF-November-IV.mapsrc-bundle.tar.gz",
+ "files": 53,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5676c1e496a55b67931612b3e1905b8793e0cf17f4e318b944c97bb71ca368ed",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-november-iv-v1"
+ },
+ "sha256": "afaea663838a74f3a207ff3f85aa08c3358c37da2253f501ab15644bfd41bfa1",
+ "size": 9490661
+}

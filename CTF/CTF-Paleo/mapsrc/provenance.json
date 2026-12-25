@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Criizp",
+ "counts": {
+  "actors": 132,
+  "bundle_files": 34,
+  "exports": 1926,
+  "external_packages": 34,
+  "materials": 0
+ },
+ "exported_utc": "2026-12-25T05:33:45Z",
+ "map": "CTF-Paleo",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "9b4b2b319cb365d1214d6b1fbf178ed6",
+  "name": "CTF-Paleo-WindowsNoEditor.pak",
+  "sha256": "5465ba28c7b36c081ca801305e21efa9edc9d19977b18597da5be989739ca0f1"
+ },
+ "source_url": "https://utcustomcontent.com/version/5252/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

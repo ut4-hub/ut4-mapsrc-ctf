@@ -1,0 +1,87 @@
+{
+  "name": "M_glass_Tube_3",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_glass_Tube_3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_glass_Tube_3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Glass_Thick'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Glass_Thick"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "OpacityGlass",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "452D68D5-4C331813-3C3D80AB-2FFD0D4B"
+        },
+        {
+          "ParameterName": "RoughnessGlass",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "8C52976B-4E66AC5B-102A8380-9D3565F0"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "CA1DB0AE-4B7399F8-0B9B008F-B1738BC5"
+        },
+        {
+          "ParameterName": "MaskHigh",
+          "ParameterValue": -0.612658,
+          "ExpressionGUID": "501F8EF9-4F56FF9B-B61FBA9C-CC325010"
+        },
+        {
+          "ParameterName": "MaskLow",
+          "ParameterValue": 0.701861,
+          "ExpressionGUID": "E0F12682-4B3C6DD4-5821518C-ED32E46E"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C635EEAD-462D38B1-5DF4B6B1-96541EE6"
+        },
+        {
+          "ParameterName": "ScandScale",
+          "ParameterValue": 1.507685,
+          "ExpressionGUID": "F9693074-470CC877-27E2C7BC-368F6551"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "GlassColor",
+          "ParameterValue": {
+            "R": 0.82025,
+            "G": 0.85,
+            "B": 0.827682,
+            "A": 1.0,
+            "Hex": "EAEEEB"
+          },
+          "ExpressionGUID": "AEDD503C-4108F834-CDEFA39C-5C6DC92A"
+        },
+        {
+          "ParameterName": "SandColorColor",
+          "ParameterValue": {
+            "R": 0.725,
+            "G": 0.450981,
+            "B": 0.316805,
+            "A": 1.0,
+            "Hex": "DEB399"
+          },
+          "ExpressionGUID": "16C0FABF-4162F6D6-169BF0A5-ADDABFF2"
+        }
+      ]
+    }
+  }
+}

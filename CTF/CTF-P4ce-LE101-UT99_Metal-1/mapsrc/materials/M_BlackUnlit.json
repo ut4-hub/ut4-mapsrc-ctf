@@ -1,0 +1,17 @@
+{
+  "name": "M_BlackUnlit",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-P4ce-LE101-UT99/M_BlackUnlit",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BlackUnlit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4464F9E6-4C3EAE4E-8F2DBCA3-0D5D01ED"
+    }
+  }
+}
