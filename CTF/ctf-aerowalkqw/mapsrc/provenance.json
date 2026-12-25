@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "joellll",
+ "counts": {
+  "actors": 776,
+  "bundle_files": 116,
+  "exports": 2825,
+  "external_packages": 33,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-25T08:30:45Z",
+ "map": "ctf-aerowalkqw",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2d5e655cc212e96907be403f1da4e02c",
+  "name": "ctf-aerowalkqw-WindowsNoEditor.pak",
+  "sha256": "12322ad1a07095e74b84f9d7dedc894d3d97fd119cceaa715bcff29447e8030e"
+ },
+ "source_url": "https://utcustomcontent.com/version/2895/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

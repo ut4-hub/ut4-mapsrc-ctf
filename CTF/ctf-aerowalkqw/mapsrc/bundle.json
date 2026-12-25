@@ -1,0 +1,13 @@
+{
+ "file": "ctf-aerowalkqw.mapsrc-bundle.tar.gz",
+ "files": 116,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f75458eb6f35084e293ff84326cb798fa9bce0c2cffe07b8e1108dbc862a8dd3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-aerowalkqw-v1"
+ },
+ "sha256": "f8dd350d2664e492d4e331c7e89a48fcdeef378c1fcc89394bbdfe0a5dbf5852",
+ "size": 38964944
+}
