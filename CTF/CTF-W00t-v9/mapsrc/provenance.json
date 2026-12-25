@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 297,
+  "bundle_files": 143,
+  "exports": 1080,
+  "external_packages": 52,
+  "materials": 18
+ },
+ "exported_utc": "2026-12-25T05:44:55Z",
+ "map": "CTF-W00t-v9",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a5d591305f346933942b22ffcee7e6ee",
+  "name": "CTF-W00t-v9-WindowsNoEditor.pak",
+  "sha256": "f04816af071bde9f34345aae86790ae9a59162f24aa84bf7b0fcc3c5c9b02cd6"
+ },
+ "source_url": "https://utcustomcontent.com/version/5896/file",
+ "title": "CTF-W00t-v9",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

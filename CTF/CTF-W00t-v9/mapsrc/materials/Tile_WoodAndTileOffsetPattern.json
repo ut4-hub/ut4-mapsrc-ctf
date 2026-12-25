@@ -1,0 +1,136 @@
+{
+  "name": "Tile_WoodAndTileOffsetPattern",
+  "target": "/Game/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GTFreeMaterials/Textures/4ChannelGrunge.4ChannelGrunge",
+    "/Game/GTFreeMaterials/Textures/Tile_WoodAndTileOffsetPattern/Tile_WoodAndTileOffsetPattern_2k_alb.Tile_WoodAndTileOffsetPattern_2k_alb",
+    "/Game/GTFreeMaterials/Textures/Tile_WoodAndTileOffsetPattern/Tile_WoodAndTileOffsetPattern_2k_mask.Tile_WoodAndTileOffsetPattern_2k_mask",
+    "/Game/GTFreeMaterials/Textures/Tile_WoodAndTileOffsetPattern/Tile_WoodAndTileOffsetPattern_2k_n.Tile_WoodAndTileOffsetPattern_2k_n",
+    "/Game/GTFreeMaterials/Textures/Tile_WoodAndTileOffsetPattern/Tile_WoodAndTileOffsetPattern_2k_s.Tile_WoodAndTileOffsetPattern_2k_s"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tile_WoodAndTileOffsetPattern",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_WoodAndTileOffsetPattern:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_WoodAndTileOffsetPattern:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_WoodAndTileOffsetPattern:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_WoodAndTileOffsetPattern:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_WoodAndTileOffsetPattern:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_WoodAndTileOffsetPattern:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_WoodAndTileOffsetPattern:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Tile_WoodAndTileOffsetPattern.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "2924000D-4339E3DA-C8BB9E82-D42BD359"
+    }
+  }
+}

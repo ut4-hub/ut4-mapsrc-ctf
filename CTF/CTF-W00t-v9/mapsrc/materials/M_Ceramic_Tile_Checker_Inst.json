@@ -1,0 +1,48 @@
+{
+  "name": "M_Ceramic_Tile_Checker_Inst",
+  "target": "/Game/StarterContent/Materials/M_Ceramic_Tile_Checker_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ceramic_Tile_Checker_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ceramic_Tile_Checker2'",
+        "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Ceramic_Tile_Checker2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color2",
+          "ParameterValue": {
+            "R": 0.41,
+            "G": 0.41,
+            "B": 0.385321,
+            "A": 0.0,
+            "Hex": "ACACA7"
+          },
+          "ExpressionGUID": "9B4FD16E-4C17C9D2-3D4599AD-4A13CD8A"
+        },
+        {
+          "ParameterName": "Color3",
+          "ParameterValue": {
+            "R": 0.54,
+            "G": 0.54,
+            "B": 0.54,
+            "A": 0.0,
+            "Hex": "C2C2C2"
+          },
+          "ExpressionGUID": "93D63B80-414599CA-073CAEAB-819D1575"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Wabajack.mapsrc-bundle.tar.gz",
+ "files": 379,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a4055e5c0716fb1d42f005bc81bf0e7ae4c2c48a4c6e26c0d2be76e8465080be",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-wabajack-v1"
+ },
+ "sha256": "2ed099249f19ffd9a8befaec48db454bec52d3d453ffc1021c4721bf1ca465a0",
+ "size": 78688783
+}

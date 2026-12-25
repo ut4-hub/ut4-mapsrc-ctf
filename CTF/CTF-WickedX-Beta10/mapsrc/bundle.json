@@ -1,0 +1,13 @@
+{
+ "file": "CTF-WickedX-Beta10.mapsrc-bundle.tar.gz",
+ "files": 96,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:34775820302e82896aa573442a4774a94a127503bf5bb10dc1355b3dddc5ee5a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-wickedx-beta10-v1"
+ },
+ "sha256": "84c1bf71a47293f7b06b46efb1cc74116ccfee13c49a14768099d993c519760c",
+ "size": 106926995
+}

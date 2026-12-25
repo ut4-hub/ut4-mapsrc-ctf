@@ -1,0 +1,57 @@
+{
+  "name": "M_Ocean2_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Skies/M_Ocean2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ocean2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ocean2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_Ocean2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": 0.270642,
+          "ExpressionGUID": "138A2131-4EAE66B6-83FDAB82-1F71F911"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5C2AF655-462A270B-075392B0-DC6D9E22"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 0.730365,
+          "ExpressionGUID": "F780794A-422B90FF-882FE0A1-057DCF3A"
+        },
+        {
+          "ParameterName": "WaterTiling",
+          "ParameterValue": 0.938736,
+          "ExpressionGUID": "70E04238-4D266701-967609AE-DD27CCB1"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "OceanColor",
+          "ParameterValue": {
+            "R": 0.035294,
+            "G": 0.043137,
+            "B": 0.047059,
+            "A": 1.0,
+            "Hex": "343A3D"
+          },
+          "ExpressionGUID": "E9EC4C58-4680081C-2E03E09A-1EEC4FF6"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "UTtech1_pillar_bmColumn2b_Mat",
+  "target": "/Game/Maps/CTF-w00tabulousFixed-UT99/UTtech1_pillar_bmColumn2b_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/CTF-w00tabulousFixed-UT99/UTtech1_pillar_bmColumn2b.UTtech1_pillar_bmColumn2b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTtech1_pillar_bmColumn2b_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_33",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_pillar_bmColumn2b_Mat:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CTF-w00tabulousFixed-UT99/UTtech1_pillar_bmColumn2b_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BC43BEBB-466B1C9A-DFA26DA9-033E5238"
+    }
+  }
+}

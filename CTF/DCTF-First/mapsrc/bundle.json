@@ -1,0 +1,13 @@
+{
+ "file": "DCTF-First.mapsrc-bundle.tar.gz",
+ "files": 34,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f151769dc1191a6864ce31a2bc804324f8bfcf07d52956eadc6506edd2f1cd3a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dctf-first-v1"
+ },
+ "sha256": "8455f6a6873f44cf0531167031162026681da693491e306d0aee0d2a8810ce38",
+ "size": 1414372
+}

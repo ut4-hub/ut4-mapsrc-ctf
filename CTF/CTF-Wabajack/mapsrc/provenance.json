@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "JackKnife",
+ "counts": {
+  "actors": 425,
+  "bundle_files": 379,
+  "exports": 5930,
+  "external_packages": 75,
+  "materials": 23
+ },
+ "exported_utc": "2026-12-25T05:45:00Z",
+ "map": "CTF-Wabajack",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "489080b73ec760fba0ee7fb397a7c420",
+  "name": "CTF-Wabajack-WindowsNoEditor.pak",
+  "sha256": "bbdbe02108107cfec58c37b5480b1eb1ba56d849fe74719c8c6be8e732e045de"
+ },
+ "source_url": "https://utcustomcontent.com/version/5964/file",
+ "title": "The Wabajack Arrives",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 131,
+  "bundle_files": 34,
+  "exports": 558,
+  "external_packages": 19,
+  "materials": 11
+ },
+ "exported_utc": "2026-12-25T05:46:48Z",
+ "map": "DCTF-First",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ea4f2de16101f365483f51802fcb9186",
+  "name": "DCTF-First-WindowsNoEditor.pak",
+  "sha256": "5c4d9c3de550c87b029959d6839b49bbace2a7f0feedfe74e713eb08cd26d600"
+ },
+ "source_url": "https://utcustomcontent.com/version/4429/file",
+ "title": "CTF-First",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

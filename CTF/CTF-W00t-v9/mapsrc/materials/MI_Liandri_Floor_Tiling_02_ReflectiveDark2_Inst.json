@@ -1,0 +1,88 @@
+{
+  "name": "MI_Liandri_Floor_Tiling_02_ReflectiveDark2_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Floors/MI_Liandri_Floor_Tiling_02_ReflectiveDark2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M.T_DirtLeakAO_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Floor_Tiling_02_ReflectiveDark2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Liandri_Floor_Tiling_02_ReflectiveDark2'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Floors/MI_Liandri_Floor_Tiling_02_ReflectiveDark2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_DirtPower Local Mult",
+          "ParameterValue": 0.939306,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "AO_DirtWeight Loca Mult",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "Grime01 Roughness Min",
+          "ParameterValue": 1.148616,
+          "ExpressionGUID": "E7CFEE78-456EBF15-C96A38AE-8460F168"
+        },
+        {
+          "ParameterName": "MEtal01 Roughness Max",
+          "ParameterValue": 1.122474,
+          "ExpressionGUID": "FC4DDD25-4C7CA05E-95D6CAA0-0EBA4456"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Power",
+          "ParameterValue": 1.15115,
+          "ExpressionGUID": "4D5A2EA9-4AFD1411-74E8CF80-F9F7A1CE"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 0.593519,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        },
+        {
+          "ParameterName": "Paint01Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "8875A2AF-41286F5C-CF77FC86-9DCF01C2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.205,
+            "G": 0.205,
+            "B": 0.205,
+            "A": 0.85,
+            "Hex": "D97D7D7D"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

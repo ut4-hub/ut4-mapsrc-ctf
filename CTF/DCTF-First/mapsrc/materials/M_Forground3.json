@@ -1,0 +1,37 @@
+{
+  "name": "M_Forground3",
+  "target": "/Game/Unreal2D/Materials/M_Forground3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Forground3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Master'",
+        "ObjectPath": "UnrealTournament/Content/Unreal2D/Materials/M_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.035105,
+            "B": 0.031124,
+            "A": 1.0,
+            "Hex": "593431"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        }
+      ]
+    }
+  }
+}
