@@ -1,0 +1,43 @@
+{
+  "name": "desert1",
+  "target": "/Game/UT4BombingRun/Map/TwinTombs/Textures/desert1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4BombingRun/Map/TwinTombs/Textures/DavesTextures_Skybox_OsirisFloor.DavesTextures_Skybox_OsirisFloor"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "desert1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'desert1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Map/TwinTombs/Textures/desert1.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6D8CAE76-474F8337-024B33B0-6953AFA2"
+    }
+  }
+}

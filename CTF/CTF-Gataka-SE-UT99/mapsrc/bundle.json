@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Gataka-SE-UT99.mapsrc-bundle.tar.gz",
+ "files": 241,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:90b49378aacb882fefe78b79b6244f31c2a24bd42d2d05a1188a85d5121f1895",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-gataka-se-ut99-v1"
+ },
+ "sha256": "f9e0dc3292387c48c6f421e89ff6ad35be31dbb081d2b5a3f2e8c7793b2970c0",
+ "size": 98290316
+}

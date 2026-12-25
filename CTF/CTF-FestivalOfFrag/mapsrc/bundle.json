@@ -1,0 +1,13 @@
+{
+ "file": "CTF-FestivalOfFrag.mapsrc-bundle.tar.gz",
+ "files": 51,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f8abf5b5b8e0f2331c9fc4a013cfb41266cec89cdb254d7eb30ed43d9739d783",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-festivaloffrag-v1"
+ },
+ "sha256": "63ff911c3d5a835bf7b02bf6efa9fcb5b9ae667336edd84f0fbc3d74de0450cf",
+ "size": 16010300
+}

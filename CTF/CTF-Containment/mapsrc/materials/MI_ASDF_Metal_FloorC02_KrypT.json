@@ -1,0 +1,60 @@
+{
+  "name": "MI_ASDF_Metal_FloorC02_KrypT",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Mtl/MI_ASDF_Metal_FloorC02_KrypT",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorC_01_N.T_Proto_FloorC_01_N",
+    "/Game/RestrictedAssets/Environments/ProtoFloors/Textures/FloorB/T_Proto_FloorB_03_D.T_Proto_FloorB_03_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ASDF_Metal_FloorC02_KrypT",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_LI_CenterPiece2_Inst_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_LI_CenterPiece2_Inst_Inst"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MetallicPaint1",
+          "ParameterValue": 0.911504,
+          "ExpressionGUID": "13E8D1EE-4041C88D-B5515ABD-8D0701A4"
+        },
+        {
+          "ParameterName": "RoughnessPaint1",
+          "ParameterValue": 0.488893,
+          "ExpressionGUID": "D9AEEBCB-453A81A1-9D28EDBF-9C31CB0A"
+        },
+        {
+          "ParameterName": "ScalePaint1",
+          "ParameterValue": 1.698131,
+          "ExpressionGUID": "FD167B3F-41C107A0-FA4A4097-00D4BDB1"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Proto_FloorB_03_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/Textures/FloorB/T_Proto_FloorB_03_D.0"
+          },
+          "ExpressionGUID": "8221A347-40B3722A-F8317DBE-9283679D"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Proto_FloorC_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorC_01_N"
+          },
+          "ExpressionGUID": "EAB07B61-4A9788AE-3E2B90B3-F8E65D3E"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "PlayrShp_Base_DANGER_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-High-UT99/PlayrShp_Base_DANGER_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-High-UT99/PlayrShp_Base_DANGER.PlayrShp_Base_DANGER"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PlayrShp_Base_DANGER_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_26",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlayrShp_Base_DANGER_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-High-UT99/PlayrShp_Base_DANGER_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A459B8B1-4353F85C-F57B16BB-DC0B6B7C"
+    }
+  }
+}

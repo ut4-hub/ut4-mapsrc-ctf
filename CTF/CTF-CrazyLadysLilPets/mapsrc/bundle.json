@@ -1,0 +1,13 @@
+{
+ "file": "CTF-CrazyLadysLilPets.mapsrc-bundle.tar.gz",
+ "files": 152,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:34161cf223b71a683d136632695b478aaf19a16ef2aad2667ad45fba9eb117df",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-crazyladyslilpets-v1"
+ },
+ "sha256": "1108281719538be1376e79fd31c8de64f29ad82f2064a14bc97c404a5cdfc134",
+ "size": 7976938
+}

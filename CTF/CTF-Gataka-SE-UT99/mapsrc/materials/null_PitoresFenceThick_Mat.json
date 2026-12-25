@@ -1,0 +1,61 @@
+{
+  "name": "null_PitoresFenceThick_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_PitoresFenceThick_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_FenceThick.HourIndus_FenceThick",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_FenceThick_BW.HourIndus_FenceThick_BW"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "null_PitoresFenceThick_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_PitoresFenceThick_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_PitoresFenceThick_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_PitoresFenceThick_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_PitoresFenceThick_Mat.2"
+        }
+      ],
+      "StateId": "F1B7DD10-4411631B-37C3849B-ADF52A99"
+    }
+  }
+}

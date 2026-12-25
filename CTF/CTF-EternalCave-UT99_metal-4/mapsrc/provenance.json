@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 269,
+  "bundle_files": 151,
+  "exports": 2016,
+  "external_packages": 27,
+  "materials": 36
+ },
+ "exported_utc": "2026-12-24T05:55:45Z",
+ "map": "CTF-EternalCave-UT99_metal-4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "1478ebb42d864330c8e66e14a305cdbf",
+  "name": "CTF-EternalCave-UT99_metal-4-WindowsNoEditor.pak",
+  "sha256": "6832d72c0a3b4699e7b33127f7aa14d88b18db508e83ed860635d9f5d60c3ee9"
+ },
+ "source_url": "https://utcustomcontent.com/version/1252/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

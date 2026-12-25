@@ -1,0 +1,13 @@
+{
+ "file": "CTF-LaunchSiteVersion4.mapsrc-bundle.tar.gz",
+ "files": 1011,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1a27b07a5c59ff54b92871d2bdf9fb04e46a13071e38f97aeb54f36147522b26",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-launchsiteversion4-v1"
+ },
+ "sha256": "a1895f4b0be63c1fa3e80989754d01743fa1a3773bb7d2d31d71376b4586feef",
+ "size": 63415023
+}

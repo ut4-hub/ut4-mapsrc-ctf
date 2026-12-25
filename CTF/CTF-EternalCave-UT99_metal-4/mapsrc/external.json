@@ -1,0 +1,31 @@
+{
+ "packages": [
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Audio/Music/Music_ForegoneDestruction"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Blueprints/EnvironmentalDamage/UTDMG_Lava"},
+  {"class":"TextureCube","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/Cubemap_DappledLight01"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Environments/Outside/FX/Fire/Effects/Particles/Fire/P_TorchFire_02"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/SM_Sheet_500"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/AmbAncient_Looping_Stower51_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/AmbAncient_Looping_afire1_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/AmbAncient_Looping_lava33_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/AmbOutside_Looping_wind02_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/AmbOutside_Looping_wind33_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/LavaEn_Cue1"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/LavaEx_Cue1"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/P_FireFlare"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/P_FireFlare_Blue"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/P_FireFlare_Red"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/P_TorchFire_02_Blue"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/P_TorchFire_02_Red"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Maps/WIP/CTF-EternalCave-UT99/P_TorchlightEternal_Blue"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ShieldBelt"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ThighPads"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/BioRifle/BP_BioRifle"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Enforcer/Enforcer"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Minigun/BP_Minigun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/RocketLauncher/BP_RocketLauncher"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/ShockRifle/ShockRifle"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Class","path":"/Script/UnrealTournament"}
+ ]
+}

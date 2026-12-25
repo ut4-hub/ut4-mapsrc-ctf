@@ -1,0 +1,37 @@
+{
+  "name": "M_LiquidFill_02_KrypT_Red",
+  "target": "/Game/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LiquidFill_02_KrypT_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LiquidFill_02_KrypT'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "LiquidColor",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 0.2,
+            "B": 0.2,
+            "A": 1.0,
+            "Hex": "FF7C7C"
+          },
+          "ExpressionGUID": "0CAB1DFE-4F3AAC3F-D93CB4B9-5FD19D90"
+        }
+      ]
+    }
+  }
+}

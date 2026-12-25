@@ -1,0 +1,71 @@
+{
+  "name": "MI_Liandri_DoorA_02_ML2_KrypT2",
+  "target": "/Game/KrypT/Map_Stuff/MI_Liandri_DoorA_02_ML2_KrypT2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_02_M.T_Liandri_DoorA_02_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_02_N.T_Liandri_DoorA_02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_DoorA_02_ML2_KrypT2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint01 Roughness Power",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "4D5A2EA9-4AFD1411-74E8CF80-F9F7A1CE"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DoorA_02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_02_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DoorA_02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_02_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Shinyfloor",
+        "value": true,
+        "overridden": true,
+        "guid": "F4AFC38F4612E2448D0080AB4184784B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

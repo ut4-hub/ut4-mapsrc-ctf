@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Cybrosis2-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 252,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:28bbbd70355f590401c2f4bd483c7e57222784a74159008bbad52436105aaea0",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-cybrosis2-ut99_metal-4-v1"
+ },
+ "sha256": "53846b9e2dbdf28b7e71c9deca357b0a1ed516e2814ac3c8a5e4c5fc188db9f3",
+ "size": 20284287
+}

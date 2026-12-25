@@ -1,0 +1,117 @@
+{
+  "name": "MI_Liandri_DrillA_KrypT",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Drill/MI_Liandri_DrillA_KrypT",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_M.T_Liandri_DrillWhole_A_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_N.T_Liandri_DrillWhole_A_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_DrillA_KrypT",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "56C76CE4-4BD4545C-AA0FF9A2-2368399E"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_A_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_A_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 0.2,
+            "B": 0.205,
+            "A": 0.85,
+            "Hex": "D97C7C7D"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.164,
+            "G": 0.442885,
+            "B": 0.8,
+            "A": 1.0,
+            "Hex": "71B2E8"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.946344,
+            "B": 0.885,
+            "A": 1.0,
+            "Hex": "FFF9F2"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Shinyfloor",
+        "value": true,
+        "overridden": true,
+        "guid": "F4AFC38F4612E2448D0080AB4184784B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

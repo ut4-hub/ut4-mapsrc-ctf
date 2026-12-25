@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Corrosion.mapsrc-bundle.tar.gz",
+ "files": 134,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:be4f764d4dd333d76c6b700ebdc7134bb03a5ed4391a06de459450cce3d0bb04",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-corrosion-v1"
+ },
+ "sha256": "3d90f86672ab17a5984ae6dfbc9f686e0ffc8cc9ad7210c377a9da6507fa4875",
+ "size": 89577936
+}

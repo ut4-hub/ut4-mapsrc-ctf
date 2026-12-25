@@ -1,0 +1,43 @@
+{
+  "name": "null_Pitorestrim1b_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorestrim1b_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorestrim1b.null_Pitorestrim1b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "null_Pitorestrim1b_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitorestrim1b_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorestrim1b_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "93EA05AB-46BA8321-F33F10BD-E4160AB3"
+    }
+  }
+}

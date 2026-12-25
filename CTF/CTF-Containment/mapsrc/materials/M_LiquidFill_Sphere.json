@@ -1,0 +1,140 @@
+{
+  "name": "M_LiquidFill_Sphere",
+  "target": "/Game/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_Seafoam_01.T_Seafoam_01",
+    "/Game/RestrictedAssets/Effects/Pickups/General/Textures/T_SplashMask.T_SplashMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LiquidFill_Sphere",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LiquidFill_Sphere:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LiquidFill_Sphere:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LiquidFill_Sphere:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LiquidFill_Sphere:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_Sphere:MaterialExpressionTextureObject_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LiquidFill_Sphere:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LiquidFill_Sphere:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LiquidFill_Sphere:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LiquidFill_Sphere:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_Sphere.4"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BBF50247-4B613B9B-17AF15B5-D18D00A4"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "SKIN000002",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-High-UT99/SentryGun1/SKIN000002",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-High-UT99/SentryGun1/jGrBase.jGrBase"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SKIN000002",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SKIN000002:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-High-UT99/SentryGun1/SKIN000002.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6DF3EB65-466BEE49-85FA2495-B14510D0"
+    }
+  }
+}

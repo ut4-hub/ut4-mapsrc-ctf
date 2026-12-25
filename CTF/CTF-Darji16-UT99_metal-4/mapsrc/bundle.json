@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Darji16-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 200,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:dba65073d42165a3d386197345be58dda091d7f4f461fe195532fbb4ea957cdd",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-darji16-ut99_metal-4-v1"
+ },
+ "sha256": "377abed89d6b62e5622cf33b45464ea9949517b46898cd4889ee209a0254e10e",
+ "size": 16948405
+}

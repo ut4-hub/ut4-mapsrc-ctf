@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 344,
+  "bundle_files": 113,
+  "exports": 2713,
+  "external_packages": 49,
+  "materials": 7
+ },
+ "exported_utc": "2026-12-25T05:16:03Z",
+ "map": "CTF-Corp",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "e13abef47ac668363841120ec6ad11e3",
+  "name": "CTF-Corp-WindowsNoEditor.pak",
+  "sha256": "a354aea70ecbd0f09e038ae63f991579d11f0d7f257a9df9c2c8452a1e434f72"
+ },
+ "source_url": "https://utcustomcontent.com/version/3874/file",
+ "title": "CTF-Corporation",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

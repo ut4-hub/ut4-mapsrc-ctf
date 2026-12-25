@@ -1,0 +1,120 @@
+{
+  "name": "null_Pitoreswalllined1b_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitoreswalllined1b_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/walllined1b_COLOR.walllined1b_COLOR",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/walllined1b_DISP.walllined1b_DISP",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/walllined1b_NRM.walllined1b_NRM",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/walllined1b_OCC.walllined1b_OCC",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/walllined1b_SPEC.walllined1b_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "null_Pitoreswalllined1b_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_23",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_24",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitoreswalllined1b_Mat:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitoreswalllined1b_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitoreswalllined1b_Mat:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitoreswalllined1b_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitoreswalllined1b_Mat:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitoreswalllined1b_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitoreswalllined1b_Mat:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitoreswalllined1b_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitoreswalllined1b_Mat:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitoreswalllined1b_Mat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4A452DC7-42C87594-F4D65589-70639EF8"
+    }
+  }
+}

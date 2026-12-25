@@ -1,0 +1,40 @@
+{
+  "name": "M_CillMoon2_KrypT_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_CillMoon2_KrypT_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CillMoon2_KrypT_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CillMoon2_KrypT'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_CillMoon2_KrypT.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MoonColor",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.75,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "BCE1FF"
+          },
+          "ExpressionGUID": "9E92A301-4D1C880D-675D4F9F-E9B9541A"
+        }
+      ],
+      "LightmassSettings": {
+        "EmissiveBoost": 0.0
+      }
+    }
+  }
+}

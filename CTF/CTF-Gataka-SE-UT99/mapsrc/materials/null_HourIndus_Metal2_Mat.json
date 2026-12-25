@@ -1,0 +1,121 @@
+{
+  "name": "null_HourIndus_Metal2_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_Metal2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_Metal2_COLOR.HourIndus_Metal2_COLOR",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_Metal2_DISP.HourIndus_Metal2_DISP",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_Metal2_NRM.HourIndus_Metal2_NRM",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_Metal2_OCC.HourIndus_Metal2_OCC",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_Metal2_SPEC.HourIndus_Metal2_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "null_HourIndus_Metal2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_33",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_34",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_Metal2_Mat:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_Metal2_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_Metal2_Mat:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_Metal2_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_Metal2_Mat:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_Metal2_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_Metal2_Mat:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_Metal2_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_Metal2_Mat:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_Metal2_Mat.5"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1AAAE0DD-4898B5A5-83593E90-19B639DC"
+    }
+  }
+}

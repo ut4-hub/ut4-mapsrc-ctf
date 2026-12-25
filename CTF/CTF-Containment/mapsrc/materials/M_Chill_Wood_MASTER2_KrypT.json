@@ -1,0 +1,291 @@
+{
+  "name": "M_Chill_Wood_MASTER2_KrypT",
+  "target": "/Game/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_A.T_Snow_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_N.T_Snow_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_02_A.T_Castle_Plank_Tiling_02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_02_N.T_Castle_Plank_Tiling_02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_A.T_Castle_Plank_Tiling_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_N.T_Castle_Plank_Tiling_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Planks_N.T_Castle_Planks_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_M.T_WoodBoard01_M",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Chill_Wood_MASTER2_KrypT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1184,
+      "EditorY": 176,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionStaticSwitchParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionStaticSwitchParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.31"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_62'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionVectorParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionVectorParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.38"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_69'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_70'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_73'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Wood_MASTER2_KrypT:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/KrypT/Map_Stuff/M_Chill_Wood_MASTER2_KrypT.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2822836D-4C9224FA-370BDC99-A10A3993",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt_Outpost'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt_Outpost"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "7446E718-4ED319AA-58767FB4-8ABEB54D"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Frosty.mapsrc-bundle.tar.gz",
+ "files": 159,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2a0c1874d759a3499a4548b2c95a178a2cbf1e0f1b43fba4e1bfc40e91c3ccb2",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-frosty-v1"
+ },
+ "sha256": "d7eb3de8ae6befca6f86af688aa89abb6b4244d569e0921d57d6107e36170c2a",
+ "size": 11216783
+}

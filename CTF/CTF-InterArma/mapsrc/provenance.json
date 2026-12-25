@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 137,
+  "bundle_files": 161,
+  "exports": 20286,
+  "external_packages": 22,
+  "materials": 8
+ },
+ "exported_utc": "2026-12-25T04:06:17Z",
+ "map": "CTF-InterArma",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d2c1d4d54e7eeb23974684151a5025b2",
+  "name": "CTF-InterArma-WindowsNoEditor.pak",
+  "sha256": "80f55c4b77708424a6912db43a73058d99e5ab83afbcea7811d14cc8025517b4"
+ },
+ "source_url": "https://utcustomcontent.com/version/3748/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "fdc444a",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

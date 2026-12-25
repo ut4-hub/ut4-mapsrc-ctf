@@ -1,0 +1,42 @@
+{
+  "name": "Emmisive_Green",
+  "target": "/Game/EmmisiveMats/Emmisive_Green",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Emmisive_Green",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Emmisive'",
+        "ObjectPath": "UnrealTournament/Content/EmmisiveMats/Emmisive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emmision",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "231C7111-45FF4600-2E17C298-B3921C2E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Colour",
+          "ParameterValue": {
+            "R": 0.129475,
+            "G": 0.76,
+            "B": 0.008542,
+            "A": 1.0,
+            "Hex": "65E217"
+          },
+          "ExpressionGUID": "25CBF792-492E72C0-42FC39A8-04E0EE38"
+        }
+      ]
+    }
+  }
+}

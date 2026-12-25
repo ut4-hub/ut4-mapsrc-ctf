@@ -1,0 +1,42 @@
+{
+  "name": "E_Redish",
+  "target": "/Game/RestrictedAssets/1Seb_Stuff/Material/E_Redish",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "E_Redish",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Emissive_White'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/1Seb_Stuff/Material/Emissive_White.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "55EF7822-4FFD0189-DAC126BE-96BF991F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.405,
+            "B": 0.418526,
+            "A": 1.0,
+            "Hex": "FFABAD"
+          },
+          "ExpressionGUID": "E8DAB54B-42366E11-5CA434B2-B3190D9A"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "M_Hologram_2D_BT_Inst_KrypT",
+  "target": "/Game/RestrictedAssets/Environments/BioTower/Materials/M_Hologram_2D_BT_Inst_KrypT",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Hammer_Logo1.T_Liandri_Hammer_Logo1"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Hologram_2D_BT_Inst_KrypT",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Hologram_2D_BT'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/BioTower/Materials/M_Hologram_2D_BT"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Hammer_Logo1'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Hammer_Logo1"
+          },
+          "ExpressionGUID": "09FD27B9-472584B2-C8C1BCAE-D4C79D56"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 10.0,
+            "B": 25.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B9AB2C7B-432C882F-FAF68389-5B98BE51"
+        },
+        {
+          "ParameterName": "HexScale",
+          "ParameterValue": {
+            "R": 64.0,
+            "G": 64.0,
+            "B": 64.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "FACB9E8B-4D061C74-79712FA9-D4D2DA79"
+        }
+      ]
+    }
+  }
+}

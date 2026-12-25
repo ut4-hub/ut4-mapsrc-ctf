@@ -1,0 +1,13 @@
+{
+ "file": "CTF-GreenCause_SHELL.mapsrc-bundle.tar.gz",
+ "files": 65,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:0c70b0dc9adf904eeb208fae893592df312f1ddd963a5d5b3fab1c5443c97c56",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-greencause_shell-v1"
+ },
+ "sha256": "a784d767c8d22375f896652621640365e534fac03ff0f08522ce2c8734f5d3ba",
+ "size": 7969693
+}

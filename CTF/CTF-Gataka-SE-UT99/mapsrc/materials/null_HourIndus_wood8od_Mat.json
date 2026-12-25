@@ -1,0 +1,120 @@
+{
+  "name": "null_HourIndus_wood8od_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_wood8od_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_wood8od_COLOR.HourIndus_wood8od_COLOR",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_wood8od_DISP.HourIndus_wood8od_DISP",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_wood8od_NRM.HourIndus_wood8od_NRM",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_wood8od_OCC.HourIndus_wood8od_OCC",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_wood8od_SPEC.HourIndus_wood8od_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "null_HourIndus_wood8od_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_27",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_30",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_29",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_wood8od_Mat:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_wood8od_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_wood8od_Mat:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_wood8od_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_wood8od_Mat:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_wood8od_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_wood8od_Mat:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_wood8od_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_wood8od_Mat:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_wood8od_Mat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0C3F889C-4BDDFE7A-4E0B2DB2-6D6E6A8A"
+    }
+  }
+}

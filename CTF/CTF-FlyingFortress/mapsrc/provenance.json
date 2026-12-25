@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 450,
+  "bundle_files": 94,
+  "exports": 9325,
+  "external_packages": 41,
+  "materials": 12
+ },
+ "exported_utc": "2026-12-24T05:56:28Z",
+ "map": "CTF-FlyingFortress",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "450c90ed93a0b35f1f1865f3c255652e",
+  "name": "CTF-FlyingFortress-WindowsNoEditor.pak",
+  "sha256": "55e41d833e0c0d5a6f9d14e9e7fa56612566248832edd2a995c2e01e93236842"
+ },
+ "source_url": "https://utcustomcontent.com/version/3975/file",
+ "title": "CTF-FlyingFortress",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

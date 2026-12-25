@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Kosov-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 483,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:69982b1b8932b1a4a2e387d0e4edf70dc1bed78e53d6bb35470a7073962bc61a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-kosov-ut99_metal-4-v1"
+ },
+ "sha256": "03553b8411d87a1dd344f01766051cc66bddcc1ea4fe09476402de033100a693",
+ "size": 49788942
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Danos",
+ "counts": {
+  "actors": 1000,
+  "bundle_files": 1011,
+  "exports": 43436,
+  "external_packages": 39,
+  "materials": 10
+ },
+ "exported_utc": "2026-12-24T05:58:30Z",
+ "map": "CTF-LaunchSiteVersion4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "caa696cc59573a32441738e957128f62",
+  "name": "CTF-LaunchSiteVersion4-WindowsNoEditor.pak",
+  "sha256": "064edc2803a471a38637cb36b9d9327fc3175c3e848d10ee7b0b97e56cb59b97"
+ },
+ "source_url": "https://utcustomcontent.com/version/5047/file",
+ "title": "CTF-LaunchSiteVersion2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

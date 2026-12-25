@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Coret-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 242,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:6349aa3c9f9f308b62f9eb3ce67934eed38b15218cf5bf502344cf437e4dca83",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-coret-ut99_metal-4-v1"
+ },
+ "sha256": "1f44885a7398ef8d9e46711940be2cd66954cd5b556f4e5ebb3fa77c64a66df5",
+ "size": 10133959
+}

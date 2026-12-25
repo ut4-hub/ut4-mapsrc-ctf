@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 1096,
+  "bundle_files": 252,
+  "exports": 4713,
+  "external_packages": 44,
+  "materials": 78
+ },
+ "exported_utc": "2026-12-24T05:54:50Z",
+ "map": "CTF-Cybrosis2-UT99_metal-4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "459e7b99521419664a7fab09f1d0ad96",
+  "name": "CTF-Cybrosis2-UT99_metal-4-WindowsNoEditor.pak",
+  "sha256": "6711c27b2348c56e17eb422bc865fa3ef0f12db7bd32ccea79778311f86ac305"
+ },
+ "source_url": "https://utcustomcontent.com/version/1247/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-HoleArena.mapsrc-bundle.tar.gz",
+ "files": 86,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ee37468433f22bb2c34d54a1a039a764ad96614de12613e5d68728d29020bfac",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-holearena-v1"
+ },
+ "sha256": "730e2ba72156ed92d0377252bbee3914c68c2b35d68c6ea8c432fe328322bda8",
+ "size": 6661819
+}

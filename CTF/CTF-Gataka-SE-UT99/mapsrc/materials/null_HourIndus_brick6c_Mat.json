@@ -1,0 +1,122 @@
+{
+  "name": "null_HourIndus_brick6c_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_brick6c_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_brick6c_COLOR.HourIndus_brick6c_COLOR",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_brick6c_DISP.HourIndus_brick6c_DISP",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_brick6c_NRM.HourIndus_brick6c_NRM",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_brick6c_OCC.HourIndus_brick6c_OCC",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/HourIndus_brick6c_SPEC.HourIndus_brick6c_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "null_HourIndus_brick6c_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_brick6c_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_brick6c_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_brick6c_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_brick6c_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_brick6c_Mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_brick6c_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_brick6c_Mat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_brick6c_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_HourIndus_brick6c_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_HourIndus_brick6c_Mat.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BA2C3417-4D302CEB-0E31E095-5E7F0D30"
+    }
+  }
+}

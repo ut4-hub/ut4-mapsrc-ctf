@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KuribohDueling",
+ "counts": {
+  "actors": 94,
+  "bundle_files": 91,
+  "exports": 5067,
+  "external_packages": 23,
+  "materials": 16
+ },
+ "exported_utc": "2026-12-25T05:16:01Z",
+ "map": "CTF-ContestRevised",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7d4b0b1f0234a1c2659c58ef7c768642",
+  "name": "CTF-ContestRevised-WindowsNoEditor.pak",
+  "sha256": "ec05b05cb19204286720e0910817f46c5a2fca5f05e7f77409b95020e0541dad"
+ },
+ "source_url": "https://utcustomcontent.com/version/3854/file",
+ "title": "CTF-Contestt",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

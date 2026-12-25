@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Grendelkeep_shell.mapsrc-bundle.tar.gz",
+ "files": 39,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:62b0fc327a9f17ed386d7a48188ac37e90ee33097ff010aa07aa7260eba05bac",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-grendelkeep_shell-v1"
+ },
+ "sha256": "501eccf3bed494672ade544707a1098c54ec73bf473999b73abed7872df64897",
+ "size": 9870649
+}

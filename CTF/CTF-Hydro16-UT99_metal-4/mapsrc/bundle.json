@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Hydro16-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 234,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:03b31458709d18b8a57f94239c012d1ba972d9cdc5838d8347d95e8e8e135ece",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-hydro16-ut99_metal-4-v1"
+ },
+ "sha256": "eb7e2076b09f2e4f173145efbf1c1907209d10aebae271c1147d464637885184",
+ "size": 19377623
+}

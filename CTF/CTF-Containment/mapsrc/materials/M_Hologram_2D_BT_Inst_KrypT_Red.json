@@ -1,0 +1,37 @@
+{
+  "name": "M_Hologram_2D_BT_Inst_KrypT_Red",
+  "target": "/Game/RestrictedAssets/Environments/BioTower/Materials/M_Hologram_2D_BT_Inst_KrypT_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Hologram_2D_BT_Inst_KrypT_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Hologram_2D_BT_Inst_KrypT'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/M_Hologram_2D_BT_Inst_KrypT.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 25.0,
+            "G": 7.5,
+            "B": 7.5,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B9AB2C7B-432C882F-FAF68389-5B98BE51"
+        }
+      ]
+    }
+  }
+}

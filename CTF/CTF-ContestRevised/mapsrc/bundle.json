@@ -1,0 +1,13 @@
+{
+ "file": "CTF-ContestRevised.mapsrc-bundle.tar.gz",
+ "files": 91,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:78344e4883a156628be5bc89b54303232f94c5a35d255fdfd3d046ccd373e2ae",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-contestrevised-v1"
+ },
+ "sha256": "6067ba6a4cf2aadaa5b41c9cdd88d8431cb911a4f3710c1c1c46f5ab9072c4a6",
+ "size": 80041827
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 930,
+  "bundle_files": 134,
+  "exports": 11751,
+  "external_packages": 66,
+  "materials": 21
+ },
+ "exported_utc": "2026-12-25T05:16:12Z",
+ "map": "CTF-Corrosion",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b9d228d780c79a3ee50871fd1fa58d48",
+  "name": "CTF-Corrosion-WindowsNoEditor.pak",
+  "sha256": "bc2dd87a98ae83f7dfe41927ac3608f995972fea928fd1ba07c82812c163b06f"
+ },
+ "source_url": "https://utcustomcontent.com/version/3899/file",
+ "title": "CTF-Corrosion",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

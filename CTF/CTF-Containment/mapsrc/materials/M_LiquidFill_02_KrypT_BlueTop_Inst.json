@@ -1,0 +1,49 @@
+{
+  "name": "M_LiquidFill_02_KrypT_BlueTop_Inst",
+  "target": "/Game/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT_BlueTop_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LiquidFill_02_KrypT_BlueTop_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LiquidFill_02_KrypT'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "LiquidColor",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 1.35,
+            "B": 2.0,
+            "A": 1.0,
+            "Hex": "DAFFFF"
+          },
+          "ExpressionGUID": "0CAB1DFE-4F3AAC3F-D93CB4B9-5FD19D90"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "normal switch",
+        "value": false,
+        "overridden": true,
+        "guid": "1598ADD54B2987F185DF3F94BD68B01D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

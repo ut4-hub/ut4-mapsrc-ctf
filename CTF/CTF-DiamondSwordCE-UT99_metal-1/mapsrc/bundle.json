@@ -1,0 +1,13 @@
+{
+ "file": "CTF-DiamondSwordCE-UT99_metal-1.mapsrc-bundle.tar.gz",
+ "files": 148,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:79e7ba9da79dc34ef5783a746779bbe001e6ebd588bad22602734a9444b451f2",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-diamondswordce-ut99_metal-1-v1"
+ },
+ "sha256": "029ff17c3bf6dc0167912984abd062ce65ea6a806d1d624ee88f7ace97d7918a",
+ "size": 11750970
+}

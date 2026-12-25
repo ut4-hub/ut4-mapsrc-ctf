@@ -1,0 +1,122 @@
+{
+  "name": "null_Pitorescrate1blue_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorescrate1blue_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/null_Pitorescrate1_COLOR.null_Pitorescrate1_COLOR",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/null_Pitorescrate1_DISP.null_Pitorescrate1_DISP",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/null_Pitorescrate1_NRM.null_Pitorescrate1_NRM",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/null_Pitorescrate1_OCC.null_Pitorescrate1_OCC",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/High_Textures/null_Pitorescrate1_SPEC.null_Pitorescrate1_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "null_Pitorescrate1blue_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitorescrate1blue_Mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorescrate1blue_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitorescrate1blue_Mat:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorescrate1blue_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitorescrate1blue_Mat:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorescrate1blue_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitorescrate1blue_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorescrate1blue_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'null_Pitorescrate1blue_Mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Gataka-SE/null_Pitorescrate1blue_Mat.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FB1BCAAE-491A0315-D16656AA-77EECA39"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Glacier-v1.mapsrc-bundle.tar.gz",
+ "files": 145,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1c49ab8c383b6438f095784abc4d9ceaeb119de04654cce60c36cabab4487507",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-glacier-v1-v1"
+ },
+ "sha256": "6e8882533bd87a0b2bb4ab9f5ed2f129f67a124ce4ec1422c938c37ac60fe0ad",
+ "size": 9965468
+}

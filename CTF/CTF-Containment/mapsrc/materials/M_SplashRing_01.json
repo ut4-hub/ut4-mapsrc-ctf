@@ -1,0 +1,85 @@
+{
+  "name": "M_SplashRing_01",
+  "target": "/Game/RestrictedAssets/Effects/Pickups/General/Materials/M_SplashRing_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_Seafoam_01.T_Seafoam_01",
+    "/Game/RestrictedAssets/Effects/Pickups/General/Textures/T_SplashRing_Mask.T_SplashRing_Mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SplashRing_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_SplashRing_01:MaterialExpressionTextureObject_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_SplashRing_01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SplashRing_01:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_SplashRing_01.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SplashRing_01:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_SplashRing_01.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5EC92D1C-40157375-740ED385-D87B84A3"
+    }
+  }
+}

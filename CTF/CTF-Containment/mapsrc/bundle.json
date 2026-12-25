@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Containment.mapsrc-bundle.tar.gz",
+ "files": 428,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e454394f7cd31f56ff17182f2daba4dd97a926e2588ed3ddd45a194d17e5c382",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-containment-v1"
+ },
+ "sha256": "1206661c49b125a4d4eccf13c8e7a425c7ff3cfff416142beee1ba89e72f651f",
+ "size": 177981045
+}

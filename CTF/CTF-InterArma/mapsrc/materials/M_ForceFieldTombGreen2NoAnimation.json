@@ -1,0 +1,194 @@
+{
+  "name": "M_ForceFieldTombGreen2NoAnimation",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_HexGrid.T_HexGrid",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient_small.Scoria_Gradient_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ForceFieldTombGreen2NoAnimation",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_78",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 352,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionVectorParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionTextureObject_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionVectorParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionVectorParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionVectorParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionTextureObject_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTombGreen2NoAnimation:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTombGreen2NoAnimation.12"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AD5C94FE-44C79D98-B5D35F84-9F6F5A1B"
+    }
+  }
+}

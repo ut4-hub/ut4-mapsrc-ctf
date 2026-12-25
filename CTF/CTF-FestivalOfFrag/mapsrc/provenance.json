@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 1041,
+  "bundle_files": 51,
+  "exports": 7423,
+  "external_packages": 33,
+  "materials": 5
+ },
+ "exported_utc": "2026-12-24T05:56:19Z",
+ "map": "CTF-FestivalOfFrag",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "c2a3858eeee3b49f9eb4eadcd429ad16",
+  "name": "CTF-FestivalOfFrag-WindowsNoEditor.pak",
+  "sha256": "2997f444dcfc00dfa8c68127c6ad3280b9e07fc331fdcd574d7b5953815bff9a"
+ },
+ "source_url": "https://utcustomcontent.com/version/3934/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

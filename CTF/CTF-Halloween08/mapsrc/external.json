@@ -1,0 +1,13 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineDebugMaterials/BlackUnlitMaterial"},
+  {"class":"Material","path":"/Engine/EngineMaterials/DefaultMaterial"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/BR-SIG-Halloween-08-UT3/SITUATION58CUE"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Powerups/BP_IcarusBoots01"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/TestMap_Assets/SM_Skydome"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"},
+  {"class":"Class","path":"/Script/UnrealTournament"}
+ ]
+}

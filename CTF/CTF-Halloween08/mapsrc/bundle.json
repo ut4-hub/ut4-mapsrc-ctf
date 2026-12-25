@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Halloween08.mapsrc-bundle.tar.gz",
+ "files": 91,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ebb0cb5c7eeae82fd559e77c056dfa17d692df40bee7fafd4bec19a957a21f32",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-halloween08-v1"
+ },
+ "sha256": "b680cf48cd7cf1bebb84607cdf8e9fdacc8cde29871516ea75036bbbf0cc7c84",
+ "size": 25788584
+}

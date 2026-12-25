@@ -1,0 +1,42 @@
+{
+  "name": "Emmisive_Blue",
+  "target": "/Game/EmmisiveMats/Emmisive_Blue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Emmisive_Blue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Emmisive'",
+        "ObjectPath": "UnrealTournament/Content/EmmisiveMats/Emmisive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emmision",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "231C7111-45FF4600-2E17C298-B3921C2E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Colour",
+          "ParameterValue": {
+            "R": 0.088,
+            "G": 0.122041,
+            "B": 0.8,
+            "A": 1.0,
+            "Hex": "5462E8"
+          },
+          "ExpressionGUID": "25CBF792-492E72C0-42FC39A8-04E0EE38"
+        }
+      ]
+    }
+  }
+}

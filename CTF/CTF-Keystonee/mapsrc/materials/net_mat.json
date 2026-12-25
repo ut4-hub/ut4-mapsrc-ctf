@@ -1,0 +1,60 @@
+{
+  "name": "net_mat",
+  "target": "/Game/OwnStuff/Exports/net_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/OwnStuff/Exports/net_opacity.net_opacity"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "net_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'net_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/OwnStuff/Exports/net_mat.1"
+        },
+        null
+      ],
+      "StateId": "D02F7751-400571DD-84FE06B2-A24ABFE8"
+    }
+  }
+}

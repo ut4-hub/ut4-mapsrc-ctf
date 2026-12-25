@@ -1,0 +1,46 @@
+{
+  "name": "Emmisive",
+  "target": "/Game/EmmisiveMats/Emmisive",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Emmisive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Emmisive:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/EmmisiveMats/Emmisive.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Emmisive:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/EmmisiveMats/Emmisive.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FCC927AE-42A606F5-8BFA0585-1C548E7A"
+    }
+  }
+}

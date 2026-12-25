@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Iztac-v10.mapsrc-bundle.tar.gz",
+ "files": 157,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:414b4e32bc722a98225e7060e100d6c74d6e3eb5a8ace3ac72a2255454a6da75",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-iztac-v10-v1"
+ },
+ "sha256": "7225f16d7fa5961c5aabc0aa8d0e1323aac422ebe103933eb1d70ad4063e4648",
+ "size": 169777987
+}

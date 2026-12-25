@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Dreary-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 218,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:76b790abe7684409d239d64fbbfb5810e635e7326876dc4f5bab49d2aad25e7e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-dreary-ut99_metal-4-v1"
+ },
+ "sha256": "0c449263c7a5f3bde7a8a7b7e8e15291981dfe3aa994c286913bd153bd8cf218",
+ "size": 12511844
+}

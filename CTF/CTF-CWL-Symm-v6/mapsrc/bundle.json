@@ -1,0 +1,13 @@
+{
+ "file": "CTF-CWL-Symm-v6.mapsrc-bundle.tar.gz",
+ "files": 340,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b02f4a1eda73023ede0df15745ba6ce88743c00eded4bd8a80b711d110fc7a7e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-cwl-symm-v6-v1"
+ },
+ "sha256": "e23637420edad937651471b17071e69abc2151d403d0adfaffb85c54f6290a83",
+ "size": 79447595
+}

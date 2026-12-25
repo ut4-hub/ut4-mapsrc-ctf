@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Gauntlet-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 91,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:6818be351a35b4af3f18de913b0fe5fde9c2789b65de4c91d70cc773b08cf709",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-gauntlet-ut99_metal-4-v1"
+ },
+ "sha256": "ca84181a80d16d0f3e149ff23af954aa21e8abb3b246de4b9504b137e4537f2e",
+ "size": 4310730
+}

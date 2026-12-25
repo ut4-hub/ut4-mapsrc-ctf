@@ -1,0 +1,78 @@
+{
+  "name": "MI_BT_Glass_02_KrypT",
+  "target": "/Game/KrypT/Map_Stuff/MI_BT_Glass_02_KrypT",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_BT_Glass_02_KrypT",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass_Thick'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Glass_Thick"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "OpacityGlass",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "452D68D5-4C331813-3C3D80AB-2FFD0D4B"
+        },
+        {
+          "ParameterName": "RoughnessGlass",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "8C52976B-4E66AC5B-102A8380-9D3565F0"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "CA1DB0AE-4B7399F8-0B9B008F-B1738BC5"
+        },
+        {
+          "ParameterName": "MaskHigh",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "501F8EF9-4F56FF9B-B61FBA9C-CC325010"
+        },
+        {
+          "ParameterName": "MaskLow",
+          "ParameterValue": -0.3,
+          "ExpressionGUID": "E0F12682-4B3C6DD4-5821518C-ED32E46E"
+        },
+        {
+          "ParameterName": "ScandScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F9693074-470CC877-27E2C7BC-368F6551"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "GlassColor",
+          "ParameterValue": {
+            "R": 0.615,
+            "G": 0.615,
+            "B": 0.615,
+            "A": 1.0,
+            "Hex": "CECECE"
+          },
+          "ExpressionGUID": "AEDD503C-4108F834-CDEFA39C-5C6DC92A"
+        },
+        {
+          "ParameterName": "SandColorColor",
+          "ParameterValue": {
+            "R": 0.835,
+            "G": 0.835,
+            "B": 0.835,
+            "A": 1.0,
+            "Hex": "ECECEC"
+          },
+          "ExpressionGUID": "16C0FABF-4162F6D6-169BF0A5-ADDABFF2"
+        }
+      ]
+    }
+  }
+}

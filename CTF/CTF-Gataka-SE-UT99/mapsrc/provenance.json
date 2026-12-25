@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "firebird",
+ "counts": {
+  "actors": 966,
+  "bundle_files": 241,
+  "exports": 4922,
+  "external_packages": 18,
+  "materials": 72
+ },
+ "exported_utc": "2026-12-24T05:56:37Z",
+ "map": "CTF-Gataka-SE-UT99",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0e589b959e2fb4b25873ec27fbea092a",
+  "name": "CTF-Gataka-SE-UT99-WindowsNoEditor.pak",
+  "sha256": "400a974a4ec5ba0faeeba66fb86335af4d17b61688e791584c2248f0f6ca82bc"
+ },
+ "source_url": "https://utcustomcontent.com/version/644/file",
+ "title": "CTF-Gataka-UT99",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "M_BlackUnlit",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Gauntlet-UT99/M_BlackUnlit",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BlackUnlit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56A00281-4E19914A-1FCD3BB7-2FE2B068"
+    }
+  }
+}

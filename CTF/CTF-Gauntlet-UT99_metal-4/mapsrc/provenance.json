@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 281,
+  "bundle_files": 91,
+  "exports": 1808,
+  "external_packages": 27,
+  "materials": 31
+ },
+ "exported_utc": "2026-12-24T05:56:39Z",
+ "map": "CTF-Gauntlet-UT99_metal-4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "658ad9b8b32cfbf1b4694f7f3a46a852",
+  "name": "CTF-Gauntlet-UT99_metal-4-WindowsNoEditor.pak",
+  "sha256": "50d91f742c76937b1651c883e3194b28a12b31c9689a94fb9a6a2cac752eaddc"
+ },
+ "source_url": "https://utcustomcontent.com/version/1254/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,257 @@
+{
+  "name": "M_LiquidFill_02_KrypT",
+  "target": "/Game/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise.T_BioNoise",
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise_N.T_BioNoise_N",
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_Seafoam_01.T_Seafoam_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_2_D.Foam_2_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_N.Foam_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LiquidFill_02_KrypT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_78",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_68",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1216,
+      "EditorY": -144,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LiquidFill_02_KrypT:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_02_KrypT:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LiquidFill_02_KrypT:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LiquidFill_02_KrypT:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_02_KrypT:MaterialExpressionTextureObject_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LiquidFill_02_KrypT:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LiquidFill_02_KrypT:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LiquidFill_02_KrypT:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LiquidFill_02_KrypT:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_02_KrypT:MaterialExpressionTextureObject_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LiquidFill_02_KrypT:MaterialExpressionVectorParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LiquidFill_02_KrypT:MaterialExpressionVectorParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LiquidFill_02_KrypT:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LiquidFill_02_KrypT:MaterialExpressionMaterialFunctionCall_44'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_02_KrypT:MaterialExpressionTextureObject_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_02_KrypT:MaterialExpressionTextureObject_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_02_KrypT:MaterialExpressionTextureObject_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LiquidFill_02_KrypT:MaterialExpressionMaterialFunctionCall_38'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LiquidFill_02_KrypT:MaterialExpressionVectorParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LiquidFill_02_KrypT:MaterialExpressionTextureObject_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LiquidFill_02_KrypT:MaterialExpressionMaterialFunctionCall_39'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LiquidFill_02_KrypT:MaterialExpressionVectorParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Pickups/General/Materials/M_LiquidFill_02_KrypT.22"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A53718DB-472092C3-7FA3B390-D476BA36"
+    }
+  }
+}

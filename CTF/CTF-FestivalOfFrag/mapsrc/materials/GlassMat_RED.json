@@ -1,0 +1,37 @@
+{
+  "name": "GlassMat_RED",
+  "target": "/Game/MyMaterials/GlassMat_RED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "GlassMat_RED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'GlassMat'",
+        "ObjectPath": "UnrealTournament/Content/MyMaterials/GlassMat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.5,
+            "Hex": "7FFF0000"
+          },
+          "ExpressionGUID": "697D77DB-424A9035-BC3C168E-3F7AA9E3"
+        }
+      ]
+    }
+  }
+}

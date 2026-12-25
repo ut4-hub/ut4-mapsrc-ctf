@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 218,
+  "bundle_files": 159,
+  "exports": 2952,
+  "external_packages": 36,
+  "materials": 11
+ },
+ "exported_utc": "2026-12-24T05:56:32Z",
+ "map": "CTF-Frosty",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "30acc95b080f0581be2e220876ef7e07",
+  "name": "CTF-Frosty-WindowsNoEditor.pak",
+  "sha256": "d21319ee11c66d28667879f7b7fb1b6c24868da80984adc4435e97771e86563d"
+ },
+ "source_url": "https://utcustomcontent.com/version/6181/file",
+ "title": "CTF-Frosty",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-FlyingFortress.mapsrc-bundle.tar.gz",
+ "files": 94,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:69f4a73ef8d083c6f23d16f29bd4ca32e66d9420cda9f8d14b802906f6d67f6e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-flyingfortress-v1"
+ },
+ "sha256": "9ecc514ec8e32b01570abd6ebaf106e90853f9a18f14919dc0e9bbd077f8f463",
+ "size": 22271876
+}

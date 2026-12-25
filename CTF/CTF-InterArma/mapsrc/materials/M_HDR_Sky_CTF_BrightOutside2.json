@@ -1,0 +1,86 @@
+{
+  "name": "M_HDR_Sky_CTF_BrightOutside2",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Brighter/textures/Sky_ChillDark2_LDR.Sky_ChillDark2_LDR"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HDR_Sky_CTF_BrightOutside2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_BrightOutside2:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HDR_Sky_CTF_BrightOutside2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_BrightOutside2:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_BrightOutside2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HDR_Sky_CTF_BrightOutside2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HDR_Sky_CTF_BrightOutside2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_CTF_BrightOutside2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_CTF_BrightOutside2.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A164A327-4F224ACE-CAF8D89A-6A2060BC",
+          "Function": {
+            "ObjectName": "MaterialFunction'LongLatToUV'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/LongLatToUV"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5A2347F4-434B8E8C-616DBC91-E3FB4404"
+    }
+  }
+}

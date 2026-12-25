@@ -1,0 +1,104 @@
+{
+  "name": "ice_creep",
+  "target": "/Game/OwnStuff/Exports/ice_creep",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/OwnStuff/Exports/ice_creep_texture.ice_creep_texture",
+    "/Game/OwnStuff/Exports/ice_creep_texture_mask.ice_creep_texture_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ice_creep",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 304,
+      "EditorY": 224,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ice_creep:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/OwnStuff/Exports/ice_creep.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ice_creep:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/OwnStuff/Exports/ice_creep.2"
+        }
+      ],
+      "StateId": "45BC8F60-4744D734-F969BC9C-74322FF6"
+    }
+  }
+}

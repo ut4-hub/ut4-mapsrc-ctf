@@ -1,0 +1,13 @@
+{
+ "file": "CTF-InterArma.mapsrc-bundle.tar.gz",
+ "files": 161,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:06b54106c992d4730e934a9941cc7edd236a9599372bbf39f269869783739094",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-interarma-v1"
+ },
+ "sha256": "c75d375fc6475ae7df217e7cebf610246aefe88d953295c027630bc346db2db0",
+ "size": 14344299
+}

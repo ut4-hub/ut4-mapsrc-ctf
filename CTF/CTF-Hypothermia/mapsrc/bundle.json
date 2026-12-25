@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Hypothermia.mapsrc-bundle.tar.gz",
+ "files": 135,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:15f81d549987560953c887f5cad00090dfb041143b71cbac808d1964febcb956",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-hypothermia-v1"
+ },
+ "sha256": "a04af9028201eecb23f4907beccba8a13cbe3fa2a0bffef2c2d98aeb8f92ca77",
+ "size": 37773055
+}

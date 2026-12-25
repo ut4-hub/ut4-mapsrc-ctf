@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 860,
+  "bundle_files": 483,
+  "exports": 6547,
+  "external_packages": 37,
+  "materials": 91
+ },
+ "exported_utc": "2026-12-24T02:42:34Z",
+ "map": "CTF-Kosov-UT99_metal-4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a7c56b32ddeb5649af0981eb0a282ffd",
+  "name": "CTF-Kosov-UT99_metal-4-WindowsNoEditor.pak",
+  "sha256": "c5b8fd5af869111fb753bcb3781f4fa6be01fac05652603a6d8895567e500421"
+ },
+ "source_url": "https://utcustomcontent.com/version/1258/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "aad7043",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

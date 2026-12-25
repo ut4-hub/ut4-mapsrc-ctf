@@ -1,0 +1,42 @@
+{
+  "name": "E_White_Low",
+  "target": "/Game/RestrictedAssets/1Seb_Stuff/Material/E_White_Low",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "E_White_Low",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Emissive_White'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/1Seb_Stuff/Material/Emissive_White.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "55EF7822-4FFD0189-DAC126BE-96BF991F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "E8DAB54B-42366E11-5CA434B2-B3190D9A"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Keystonee.mapsrc-bundle.tar.gz",
+ "files": 46,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:68dea2254c63e889e68baf7d23333688eaf9720193ad45415cddeab27511fa22",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-keystonee-v1"
+ },
+ "sha256": "904bcf2e2e4ac156a25f6b27e3c6b78b48ea0ebf45e3999cdd05c090446dff9e",
+ "size": 33740688
+}

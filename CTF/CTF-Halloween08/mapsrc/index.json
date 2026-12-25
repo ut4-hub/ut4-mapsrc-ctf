@@ -1,0 +1,66 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [
+   "UTBlueFlagBase_74",
+   "UTRedFlagBase_94"
+  ],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "AmbientSound": 1,
+  "BlockingVolume": 1,
+  "CTF-Halloween08_C": 1,
+  "ExponentialHeightFog": 1,
+  "LightmassImportanceVolume": 1,
+  "NavMeshBoundsVolume": 1,
+  "PointLight": 3,
+  "StaticMeshActor": 6,
+  "UTBlueFlagBase_C": 1,
+  "UTPickupInventory": 1,
+  "UTRedFlagBase_C": 1,
+  "UTTeamPlayerStart": 16,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "ExponentialHeightFog_1"
+ ],
+ "jump_pads_lifts": [],
+ "lights": [
+  "PointLight_0",
+  "PointLightMovable_1",
+  "PointLightMovable_2"
+ ],
+ "pickups": [
+  "UTPickupInventory_1"
+ ],
+ "player_starts": [
+  "UTTeamPlayerStart_0",
+  "UTTeamPlayerStart_1",
+  "UTTeamPlayerStart_10",
+  "UTTeamPlayerStart_11",
+  "UTTeamPlayerStart_12",
+  "UTTeamPlayerStart_13",
+  "UTTeamPlayerStart_14",
+  "UTTeamPlayerStart_15",
+  "UTTeamPlayerStart_2",
+  "UTTeamPlayerStart_3",
+  "UTTeamPlayerStart_4",
+  "UTTeamPlayerStart_5",
+  "UTTeamPlayerStart_6",
+  "UTTeamPlayerStart_7",
+  "UTTeamPlayerStart_8",
+  "UTTeamPlayerStart_9"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 6,
+ "volumes": [
+  "BlockingVolume_1",
+  "LightMassImpVolume",
+  "NavMeshBoundsVolume_1"
+ ]
+}

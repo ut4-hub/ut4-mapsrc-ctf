@@ -1,0 +1,13 @@
+{
+ "file": "CTF-HallOfGiants-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 186,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:97668f85c5bbe4eeabd212ccf99e470ecf0c541a7be7a966a07c8c3b4579a1ba",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-hallofgiants-ut99_metal-4-v1"
+ },
+ "sha256": "492d2ce139cfdc1cd7965d3e94198f3e32e0d7bbe4670a2b64a63419aee0cccd",
+ "size": 25329718
+}

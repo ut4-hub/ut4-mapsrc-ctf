@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Face2-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 120,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:013283b3a9f9a52786724635eef4ca1ffa5281c2217c921e431d1f50ad8b79e5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-face2-ut99_metal-4-v1"
+ },
+ "sha256": "8cbf97f19fff128f66ddceb4c0d601a1f182273ab0097d1725f5c7484c57184b",
+ "size": 10015413
+}

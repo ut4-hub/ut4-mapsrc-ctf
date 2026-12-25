@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 566,
+  "bundle_files": 186,
+  "exports": 6164,
+  "external_packages": 29,
+  "materials": 24
+ },
+ "exported_utc": "2026-12-24T05:57:13Z",
+ "map": "CTF-HallOfGiants-UT99_metal-4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ee9fe8bd23e4b09e5ea0e1fea1350a9b",
+  "name": "CTF-HallOfGiants-UT99_metal-4-WindowsNoEditor.pak",
+  "sha256": "570cccaf0bcb422413133237cb94db0d93b7f7a2b2178b06f1d5caac3d025766"
+ },
+ "source_url": "https://utcustomcontent.com/version/1255/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

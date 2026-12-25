@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Crab.mapsrc-bundle.tar.gz",
+ "files": 21,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:990bae6b33b0c43621e407a673550f1bb7b830b996dcdafef5795f9ee555bfe8",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-crab-v1"
+ },
+ "sha256": "b246215a4fc40cbe557187ecd7b8aaedf23f1e9b856b383f672a7b7e0950dd88",
+ "size": 4558625
+}

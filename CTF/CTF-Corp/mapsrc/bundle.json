@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Corp.mapsrc-bundle.tar.gz",
+ "files": 113,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:633816b689eb8ece4b530a998f1493941e3dcc8e7498e5c53641f85ebed56b3d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-corp-v1"
+ },
+ "sha256": "1eae47d8d22d20e2c8bbc056b20a9a83bbb0625bdd69ac3cd9d45c1e79a35451",
+ "size": 20670495
+}
