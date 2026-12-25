@@ -1,9 +1,9 @@
 {
   "name": "JFan21_Mat",
-  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-November-UT99/JFan21_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Coret-UT99/JFan21_Mat",
   "type": "Material",
   "textureRefs": [
-    "/Game/RestrictedAssets/Maps/WIP/CTF-November-UT99/JFan21.JFan21"
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Coret-UT99/JFan21.JFan21"
   ],
   "properties": {
     "Type": "Material",
@@ -45,12 +45,12 @@
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionTextureSample'JFan21_Mat:MaterialExpressionTextureSample_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-November-UT99/JFan21_Mat.1"
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Coret-UT99/JFan21_Mat.1"
         },
         null
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "20A5E26E-4137D073-DF7CA7AA-5BE79608"
+      "StateId": "B189D499-449E066F-FA26D1B7-7DDB6956"
     }
   }
 }

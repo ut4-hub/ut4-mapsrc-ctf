@@ -1,6 +1,6 @@
 {
   "name": "G_Whitebox_Wall_Darker_XYproj",
-  "target": "/Game/MyMaterials/Whitebox/G_Whitebox_Wall_Darker_XYproj",
+  "target": "/Game/G_Whitebox_Wall_Darker_XYproj",
   "type": "Material",
   "textureRefs": [
     "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_N.T_MetalBare_N",
@@ -51,29 +51,29 @@
         null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_Wall_Darker_XYproj:MaterialExpressionMaterialFunctionCall_5'",
-          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Wall_Darker_XYproj.1"
+          "ObjectPath": "UnrealTournament/Content/G_Whitebox_Wall_Darker_XYproj.1"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_Wall_Darker_XYproj:MaterialExpressionMaterialFunctionCall_7'",
-          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Wall_Darker_XYproj.2"
+          "ObjectPath": "UnrealTournament/Content/G_Whitebox_Wall_Darker_XYproj.2"
         },
         null,
         {
           "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_Wall_Darker_XYproj:MaterialExpressionTextureObject_4'",
-          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Wall_Darker_XYproj.5"
+          "ObjectPath": "UnrealTournament/Content/G_Whitebox_Wall_Darker_XYproj.5"
         },
         {
           "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_Wall_Darker_XYproj:MaterialExpressionTextureObject_2'",
-          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Wall_Darker_XYproj.4"
+          "ObjectPath": "UnrealTournament/Content/G_Whitebox_Wall_Darker_XYproj.4"
         },
         null,
         {
           "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_Wall_Darker_XYproj:MaterialExpressionTextureObject_5'",
-          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Wall_Darker_XYproj.6"
+          "ObjectPath": "UnrealTournament/Content/G_Whitebox_Wall_Darker_XYproj.6"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_Wall_Darker_XYproj:MaterialExpressionMaterialFunctionCall_8'",
-          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_Wall_Darker_XYproj.3"
+          "ObjectPath": "UnrealTournament/Content/G_Whitebox_Wall_Darker_XYproj.3"
         },
         null,
         null,
@@ -145,7 +145,7 @@
         }
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "C8710E55-42FEAEF5-1944B298-48CDB9F6",
+      "StateId": "5C47BC73-4B4855E1-F7A4D9B8-EF34081A",
       "LightmassSettings": {
         "DiffuseBoost": 2.5
       }

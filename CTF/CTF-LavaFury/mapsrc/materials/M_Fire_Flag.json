@@ -1,6 +1,6 @@
 {
   "name": "M_Fire_Flag",
-  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_Flag",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_BlueFlag",
   "type": "Material",
   "textureRefs": [
     "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Textures/T_Env_Fire_Flags_D.T_Env_Fire_Flags_D",
@@ -45,11 +45,11 @@
       },
       "Normal": {
         "Expression": null,
-        "OutputIndex": 0,
+        "OutputIndex": 3,
         "InputName": "",
         "Mask": 1,
-        "MaskR": 1,
-        "MaskG": 1,
+        "MaskR": 0,
+        "MaskG": 0,
         "MaskB": 1,
         "MaskA": 0,
         "ExpressionName": "MaterialExpressionTextureSample_90",
@@ -113,29 +113,31 @@
       },
       "TwoSided": true,
       "bUsedWithStaticLighting": true,
+      "EditorX": 16,
+      "EditorY": -112,
       "Expressions": [
         null,
         null,
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Fire_Flag:MaterialExpressionTextureSample_90'",
-          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_Flag.4"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_BlueFlag.4"
         },
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Fire_Flag:MaterialExpressionTextureSample_10'",
-          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_Flag.2"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_BlueFlag.2"
         },
         null,
         null,
         null,
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Fire_Flag:MaterialExpressionTextureSample_9'",
-          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_Flag.3"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_BlueFlag.3"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fire_Flag:MaterialExpressionMaterialFunctionCall_2'",
-          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_Flag.1"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_deco/Materials/M_Fire_BlueFlag.1"
         },
         null,
         null,
@@ -151,7 +153,7 @@
           }
         }
       ],
-      "StateId": "B874ECE9-438BE862-FBD8BD8C-8104BE23"
+      "StateId": "16DDF4CA-4F696D1E-AC3CCEBC-BC51318F"
     }
   }
 }

@@ -7,12 +7,12 @@
  "author": "garuDa",
  "counts": {
   "actors": 2201,
-  "bundle_files": 667,
+  "bundle_files": 675,
   "exports": 10627,
   "external_packages": 22,
   "materials": 64
  },
- "exported_utc": "2026-12-25T05:29:37Z",
+ "exported_utc": "2026-12-25T21:59:07Z",
  "map": "CTF-LavaFury",
  "mapsrc_version": 1,
  "origin": "cooked-pak",
@@ -25,7 +25,7 @@
  "title": "CTF-LavaFury",
  "tools": {
   "converter": "ut4-hub/ut4-map-converter",
-  "converter_commit": "6825c32",
+  "converter_commit": "dd5cb31",
   "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
  }
 }

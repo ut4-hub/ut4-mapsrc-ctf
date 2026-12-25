@@ -1,6 +1,6 @@
 {
   "name": "G_Whitebox_FloorDark_Zproj",
-  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_FloorDark_Zproj",
+  "target": "/Game/MyMaterials/Whitebox/G_Whitebox_FloorDark_Zproj",
   "type": "Material",
   "textureRefs": [
     "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_N.T_MetalBare_N",
@@ -68,29 +68,29 @@
         null,
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_FloorDark_Zproj:MaterialExpressionMaterialFunctionCall_5'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_FloorDark_Zproj.1"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_FloorDark_Zproj.1"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_FloorDark_Zproj:MaterialExpressionMaterialFunctionCall_7'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_FloorDark_Zproj.2"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_FloorDark_Zproj.2"
         },
         null,
         {
           "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_FloorDark_Zproj:MaterialExpressionTextureObject_4'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_FloorDark_Zproj.5"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_FloorDark_Zproj.5"
         },
         {
           "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_FloorDark_Zproj:MaterialExpressionTextureObject_2'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_FloorDark_Zproj.4"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_FloorDark_Zproj.4"
         },
         null,
         {
           "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_FloorDark_Zproj:MaterialExpressionTextureObject_5'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_FloorDark_Zproj.6"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_FloorDark_Zproj.6"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_FloorDark_Zproj:MaterialExpressionMaterialFunctionCall_8'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_FloorDark_Zproj.3"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/Whitebox/G_Whitebox_FloorDark_Zproj.3"
         },
         null,
         null,
@@ -162,7 +162,7 @@
         }
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "7FEB9FEE-4D450F42-8A137D9F-BBC719B9",
+      "StateId": "D6A5A3FD-41098A17-DC166A94-F17D2ADE",
       "LightmassSettings": {
         "DiffuseBoost": 2.5
       }

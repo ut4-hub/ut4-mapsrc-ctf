@@ -1,9 +1,9 @@
 {
   "name": "SkyBox_2nd_Lnd2_4_Mat",
-  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Curse-UT99/SkyBox_2nd_Lnd2_4_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-November-UT99/SkyBox_2nd_Lnd2_4_Mat",
   "type": "Material",
   "textureRefs": [
-    "/Game/RestrictedAssets/Maps/WIP/DM-Curse-UT99/SkyBox_2nd_Lnd2_4.SkyBox_2nd_Lnd2_4"
+    "/Game/RestrictedAssets/Maps/WIP/CTF-November-UT99/SkyBox_2nd_Lnd2_4.SkyBox_2nd_Lnd2_4"
   ],
   "properties": {
     "Type": "Material",
@@ -38,7 +38,7 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionConstant_5",
+        "ExpressionName": "MaterialExpressionConstant_34",
         "UseConstant": false,
         "Constant": 0.5
       },
@@ -56,15 +56,14 @@
         "Constant": 1.0
       },
       "BlendMode": "BLEND_Masked",
-      "bUsedWithStaticLighting": true,
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionTextureSample'SkyBox_2nd_Lnd2_4_Mat:MaterialExpressionTextureSample_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Curse-UT99/SkyBox_2nd_Lnd2_4_Mat.1"
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-November-UT99/SkyBox_2nd_Lnd2_4_Mat.1"
         },
         null
       ],
-      "StateId": "3D3F0746-47922B4D-D169DA88-7E3143AE"
+      "StateId": "A04C736D-4F1F6D38-36812BAD-0E1E1C60"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "M_Infil1_Underground_Base_Pipe",
-  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe",
+  "target": "/Game/MyMaterials/M_Infil1_Underground_Base_Pipe",
   "type": "Material",
   "textureRefs": [
     "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rust_Blends_02_M.T_Infil1_Metal_Rust_Blends_02_M",
@@ -80,37 +80,37 @@
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_Underground_Base_Pipe:MaterialExpressionScalarParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.6"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.6"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Underground_Base_Pipe:MaterialExpressionMaterialFunctionCall_110'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.1"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.1"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Underground_Base_Pipe:MaterialExpressionMaterialFunctionCall_111'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.2"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.2"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Underground_Base_Pipe:MaterialExpressionTextureSample_12'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.7"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.7"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Underground_Base_Pipe:MaterialExpressionMaterialFunctionCall_166'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.3"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.3"
         },
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Underground_Base_Pipe:MaterialExpressionTextureSample_28'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.8"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.8"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Underground_Base_Pipe:MaterialExpressionMaterialFunctionCall_167'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.4"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.4"
         },
         {
           "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Underground_Base_Pipe:MaterialExpressionMaterialFunctionCall_4'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Underground_Base_Pipe.5"
+          "ObjectPath": "UnrealTournament/Content/MyMaterials/M_Infil1_Underground_Base_Pipe.5"
         }
       ],
       "MaterialFunctionInfos": [
@@ -151,7 +151,7 @@
         }
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "E0FE0366-45B50117-689BE79E-0AC5283D"
+      "StateId": "46393F84-4C20630F-D6CABBA7-462EAED5"
     }
   }
 }

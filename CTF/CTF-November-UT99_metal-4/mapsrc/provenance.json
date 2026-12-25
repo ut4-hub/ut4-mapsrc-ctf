@@ -7,12 +7,12 @@
  "author": "Metalfist",
  "counts": {
   "actors": 708,
-  "bundle_files": 177,
+  "bundle_files": 183,
   "exports": 4766,
   "external_packages": 22,
   "materials": 58
  },
- "exported_utc": "2026-12-24T02:42:41Z",
+ "exported_utc": "2026-12-25T22:01:22Z",
  "map": "CTF-November-UT99_metal-4",
  "mapsrc_version": 1,
  "origin": "cooked-pak",
@@ -25,7 +25,7 @@
  "title": null,
  "tools": {
   "converter": "ut4-hub/ut4-map-converter",
-  "converter_commit": "aad7043",
+  "converter_commit": "dd5cb31",
   "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
  }
 }
