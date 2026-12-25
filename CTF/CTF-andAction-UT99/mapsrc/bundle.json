@@ -1,0 +1,13 @@
+{
+ "file": "CTF-andAction-UT99.mapsrc-bundle.tar.gz",
+ "files": 40,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:34a742e317b1eca8201ada20c945a003db00acaefc802647ef4fe65fe1625805",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-andaction-ut99-v1"
+ },
+ "sha256": "d56703edc3c4a2e7cd0cdd2f3f5bde2fc1417020c60875f45e920dcd2fbb0c3d",
+ "size": 23957315
+}
