@@ -1,0 +1,16 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/AntiAliasedTextMaterialTranslucent"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"Texture2D","path":"/Engine/MapTemplates/Bokeh_5Sides"},
+  {"class":"Texture2D","path":"/Engine/MapTemplates/T_ScreenDirt02_w"},
+  {"class":"MaterialInstanceConstant","path":"/Engine/TemplateResources/MI_Template_BaseGray"},
+  {"class":"MaterialInstanceConstant","path":"/Engine/TemplateResources/MI_Template_BaseGray_03_Metal"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Meshes/TemplateCube_Rounded"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Flak/BP_FlakCannon2"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Supsun/FS_Gamemode"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

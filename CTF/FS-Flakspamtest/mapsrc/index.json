@@ -1,0 +1,62 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [
+   "UTBlueFlagBase_2",
+   "UTRedFlagBase_2"
+  ],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "AtmosphericFog": 1,
+  "BP_Sky_Sphere_C": 1,
+  "DirectionalLight": 1,
+  "FS-Flakspamtest_C": 1,
+  "FS_character_C": 1,
+  "InstancedFoliageActor": 1,
+  "LightmassImportanceVolume": 1,
+  "PostProcessVolume": 1,
+  "PrecomputedVisibilityVolume": 1,
+  "SphereReflectionCapture": 1,
+  "StaticMeshActor": 15,
+  "TextRenderActor": 1,
+  "UTBlueFlagBase_C": 1,
+  "UTRedFlagBase_C": 1,
+  "UTTeamPlayerStart": 6,
+  "UTWorldSettings": 1,
+  "WeaponBase_C": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog1",
+  "BP_Sky_Sphere"
+ ],
+ "jump_pads_lifts": [],
+ "lights": [
+  "DirectionalLightStationary"
+ ],
+ "pickups": [
+  "WeaponBase_5"
+ ],
+ "player_starts": [
+  "UTTeamPlayerStart8",
+  "UTTeamPlayerStart9",
+  "UTTeamPlayerStart_1",
+  "UTTeamPlayerStart_3",
+  "UTTeamPlayerStart_5",
+  "UTTeamPlayerStart_7"
+ ],
+ "post_process": [
+  "GLOBALPostProcess"
+ ],
+ "reflection_captures": [
+  "SphereReflectionCapture1"
+ ],
+ "static_mesh_actors": 15,
+ "volumes": [
+  "LightmassImportanceVolume_0",
+  "PrecomputedVisibilityVolume_1"
+ ]
+}

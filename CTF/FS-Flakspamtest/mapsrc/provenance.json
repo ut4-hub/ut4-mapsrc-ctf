@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "supsun",
+ "counts": {
+  "actors": 36,
+  "bundle_files": 103,
+  "exports": 121,
+  "external_packages": 12,
+  "materials": 19
+ },
+ "exported_utc": "2026-12-25T08:29:17Z",
+ "map": "FS-Flakspamtest",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ca2a0f0d09458335665b7558121ddbaa",
+  "name": "FS-Flakspamtest-WindowsNoEditor.pak",
+  "sha256": "7865d16c12f6b35a14400575cf2e87ac341944490d325c8067c8a6eeef1696cc"
+ },
+ "source_url": "https://utcustomcontent.com/version/873/file",
+ "title": "FS-Flakspamtest",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "FS-ConeJump.mapsrc-bundle.tar.gz",
+ "files": 116,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:51bcf48997a8e031bbcb7c4ffccd74629976d4f34c5992f694978278116eb80e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:fs-conejump-v1"
+ },
+ "sha256": "e4be8d15ab14eca036d92aa69c967c09d93e564f82346d225ea5e84b1ae92e4a",
+ "size": 77182176
+}

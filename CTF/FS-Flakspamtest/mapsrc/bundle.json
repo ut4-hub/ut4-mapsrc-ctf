@@ -1,0 +1,13 @@
+{
+ "file": "FS-Flakspamtest.mapsrc-bundle.tar.gz",
+ "files": 103,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:156cbca452ffc36808fd4a6aed9edecad8d6a38f37d9c3cddbe9d8117d597b77",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:fs-flakspamtest-v1"
+ },
+ "sha256": "cfda033750b3933789fafffa3b7441b85902e85103bc554e6ecd82a2c3a04a63",
+ "size": 46717674
+}

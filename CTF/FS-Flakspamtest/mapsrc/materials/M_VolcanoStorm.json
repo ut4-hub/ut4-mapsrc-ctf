@@ -1,0 +1,44 @@
+{
+  "name": "M_VolcanoStorm",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Background/Materials/M_VolcanoStorm",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Background/Textures/VolcanoStorm.VolcanoStorm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_VolcanoStorm",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VolcanoStorm:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Background/Materials/M_VolcanoStorm.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3F73D772-49FDB172-D9C737B6-6A2FF5B6"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "supsun",
+ "counts": {
+  "actors": 19,
+  "bundle_files": 116,
+  "exports": 105,
+  "external_packages": 5,
+  "materials": 15
+ },
+ "exported_utc": "2026-12-25T08:29:16Z",
+ "map": "FS-ConeJump",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "476f7404f0f3db32ffd380d81d1279c7",
+  "name": "FS-ConeJump-WindowsNoEditor.pak",
+  "sha256": "ea041b2e13ca4577a9a79f4d5b18a663f4f1e4deef6accd429d620357af2b6f1"
+ },
+ "source_url": "https://utcustomcontent.com/version/868/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

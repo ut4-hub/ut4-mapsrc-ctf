@@ -1,0 +1,9 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"StaticMesh","path":"/Engine/MapTemplates/SM_Template_Map_Floor"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagBase_BLUE"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Supsun/FS_Gamemode"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}
