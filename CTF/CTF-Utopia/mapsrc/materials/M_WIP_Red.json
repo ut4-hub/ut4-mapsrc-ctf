@@ -1,0 +1,48 @@
+{
+  "name": "M_WIP_Red",
+  "target": "/Game/MyContent/M_WIP_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WIP_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.255,
+            "G": 0.01275,
+            "B": 0.018006,
+            "A": 1.0,
+            "Hex": "8A1D24"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.265,
+            "G": 0.0106,
+            "B": 0.014395,
+            "A": 1.0,
+            "Hex": "8D1A20"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ]
+    }
+  }
+}

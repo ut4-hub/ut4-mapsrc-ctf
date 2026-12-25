@@ -1,0 +1,43 @@
+{
+  "name": "AlleriaArchitecture_Bases_bas21AL_Mat2",
+  "target": "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/AlleriaArchitecture_Bases_bas21AL_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/AlleriaArchitecture_Bases_bas21AL.AlleriaArchitecture_Bases_bas21AL"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AlleriaArchitecture_Bases_bas21AL_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaArchitecture_Bases_bas21AL_Mat2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/AlleriaArchitecture_Bases_bas21AL_Mat2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1D2C96BE-47C106D2-FF298EA2-AE6AFDE4"
+    }
+  }
+}

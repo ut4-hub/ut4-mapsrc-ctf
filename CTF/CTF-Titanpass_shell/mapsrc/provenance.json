@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 325,
+  "bundle_files": 3,
+  "exports": 7648,
+  "external_packages": 41,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-24T06:02:26Z",
+ "map": "CTF-Titanpass_shell",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "00d07a924a6517e3874358060856fd09",
+  "name": "CTF-Titanpass_shell-WindowsNoEditor.pak",
+  "sha256": "62462dd9c03298be2b51e272c70948ea8c30d56df5948d361adc47c4e4df08c0"
+ },
+ "source_url": "https://utcustomcontent.com/version/424/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

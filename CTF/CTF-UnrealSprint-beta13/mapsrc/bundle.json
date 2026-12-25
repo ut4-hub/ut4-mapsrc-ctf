@@ -1,0 +1,13 @@
+{
+ "file": "CTF-UnrealSprint-beta13.mapsrc-bundle.tar.gz",
+ "files": 175,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7f8e73bd49324e444ac3bbae0b509d9fd9740adcec0ea8b38c3d74c9a10d222e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-unrealsprint-beta13-v1"
+ },
+ "sha256": "3c1434d228877c705261b87c64410e4bbd62d2a5fcccbf9375ca69b1d9bf34f6",
+ "size": 189087359
+}

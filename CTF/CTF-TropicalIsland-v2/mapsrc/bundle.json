@@ -1,0 +1,13 @@
+{
+ "file": "CTF-TropicalIsland-v2.mapsrc-bundle.tar.gz",
+ "files": 50,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:320580b863a6bfedeadddfbd2fca69e20641e7c43aa86e207be6f60b83a20fb5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-tropicalisland-v2-v1"
+ },
+ "sha256": "c661b4ccfe2796b5f6358d878cbc176f075d0a49407c111291d32c5df8c02e28",
+ "size": 8241989
+}

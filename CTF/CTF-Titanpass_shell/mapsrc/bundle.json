@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Titanpass_shell.mapsrc-bundle.tar.gz",
+ "files": 3,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f6842f5dace2292ceadd8f9b04bf035704eccf3f2b6fcf224c100653cc498858",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-titanpass_shell-v1"
+ },
+ "sha256": "32fc811824679477f852973192bcc2cf48df153b1111af3b3d91adff602e0bc4",
+ "size": 1802668
+}

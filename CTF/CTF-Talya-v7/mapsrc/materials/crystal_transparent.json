@@ -1,0 +1,101 @@
+{
+  "name": "crystal_transparent",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Talya-UT2004/crystal_transparent",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Environment/Ice_Assets/Textures/T_Ice_Crystal_D_01.T_Ice_Crystal_D_01",
+    "/Game/Elemental/Environment/Ice_Assets/Textures/T_Ice_Crystal_N_01.T_Ice_Crystal_N_01",
+    "/Game/Elemental/Environment/Ice_Assets/Textures/T_Ice_Crystal_S_01.T_Ice_Crystal_S_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "crystal_transparent",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal_transparent:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Talya-UT2004/crystal_transparent.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal_transparent:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Talya-UT2004/crystal_transparent.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal_transparent:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Talya-UT2004/crystal_transparent.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8166970E-4E3B6C7C-7E2B0BA2-D5DDB842"
+    }
+  }
+}

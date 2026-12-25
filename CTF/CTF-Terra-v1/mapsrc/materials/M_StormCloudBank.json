@@ -1,0 +1,245 @@
+{
+  "name": "M_StormCloudBank",
+  "target": "/Game/RestrictedAssets/Effects/Materials/M_StormCloudBank",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_CloudScape_01_D.T_CloudScape_01_D",
+    "/Game/RestrictedAssets/Effects/Textures/T_CloudScape_01_Height.T_CloudScape_01_Height",
+    "/Game/RestrictedAssets/Effects/Textures/T_CloudScape_01_Mask.T_CloudScape_01_Mask",
+    "/Game/RestrictedAssets/Effects/Textures/T_CloudScape_01_N.T_CloudScape_01_N",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Stinger/Textures/T_FX_TracerModulate.T_FX_TracerModulate"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StormCloudBank",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bEnableResponsiveAA": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucencyDirectionalLightingIntensity": 4.0,
+      "TranslucentSelfShadowSecondDensityScale": 5.0,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 4256,
+      "EditorY": -96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StormCloudBank:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StormCloudBank:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StormCloudBank:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.28"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StormCloudBank:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StormCloudBank:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StormCloudBank:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StormCloudBank:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StormCloudBank:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StormCloudBank:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.24"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StormCloudBank:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Materials/M_StormCloudBank.11"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "67C0D0D8-42156D22-DF6359B5-B9F196C3"
+    }
+  }
+}

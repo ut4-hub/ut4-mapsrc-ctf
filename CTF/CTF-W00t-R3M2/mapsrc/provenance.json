@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "AlDollaz",
+ "counts": {
+  "actors": 118,
+  "bundle_files": 36,
+  "exports": 1536,
+  "external_packages": 36,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-25T04:59:20Z",
+ "map": "CTF-W00t-R3M2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "3538f7418a3ea3b52398db2010efb2f9",
+  "name": "CTF-W00t-R3M2-WindowsNoEditor.pak",
+  "sha256": "f4dc6cdd097164be0e3555e2a67d2791aee9d55b4c4523c63eb61b38c7480a71"
+ },
+ "source_url": "https://utcustomcontent.com/version/7410/file",
+ "title": "iCTF-W00T by \"Loque\"",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

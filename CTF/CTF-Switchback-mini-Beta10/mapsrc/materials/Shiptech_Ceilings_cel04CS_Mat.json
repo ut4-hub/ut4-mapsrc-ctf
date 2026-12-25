@@ -1,0 +1,43 @@
+{
+  "name": "Shiptech_Ceilings_cel04CS_Mat",
+  "target": "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/Shiptech_Ceilings_cel04CS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/Shiptech_Ceilings_cel04CS.Shiptech_Ceilings_cel04CS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Shiptech_Ceilings_cel04CS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech_Ceilings_cel04CS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/Shiptech_Ceilings_cel04CS_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5AC69016-4BCA7E77-91927B86-54ECDABD"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Talya-v7.mapsrc-bundle.tar.gz",
+ "files": 220,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:433dc6858bf6b110fabd0588d44ca3bb0b3826f7010139dc6d3dc8d3403baa44",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-talya-v7-v1"
+ },
+ "sha256": "b76b68aff70ffdf94ad4238e5a5cf57c3bbd0be99dc23ddc85a0fc88abe2c823",
+ "size": 94486810
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Nitro",
+ "counts": {
+  "actors": 524,
+  "bundle_files": 92,
+  "exports": 4752,
+  "external_packages": 33,
+  "materials": 8
+ },
+ "exported_utc": "2026-12-24T06:02:31Z",
+ "map": "CTF-TomBofRA-v02",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "5a89d61cc522e0e437001480b487c735",
+  "name": "CTF-TomBofRA-v02-WindowsNoEditor.pak",
+  "sha256": "05fe8138eebbf2ed09466ab4a0b77196d425cf6d013ed3ba31b3b4df73902a8e"
+ },
+ "source_url": "https://utcustomcontent.com/version/7918/file",
+ "title": "CTF-TomBofRa-v02",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

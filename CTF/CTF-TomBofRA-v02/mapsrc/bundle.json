@@ -1,0 +1,13 @@
+{
+ "file": "CTF-TomBofRA-v02.mapsrc-bundle.tar.gz",
+ "files": 92,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:96adc05d7f7e9dcf0264e879ca2b9c560a05000baa4511d1186711141aa35ecc",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-tombofra-v02-v1"
+ },
+ "sha256": "c627a4872b61c35446a73ad1d919c6e95f6c5902751eeb62512392487011ff3f",
+ "size": 110886019
+}

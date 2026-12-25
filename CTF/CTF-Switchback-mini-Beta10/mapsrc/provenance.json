@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 792,
+  "bundle_files": 127,
+  "exports": 3991,
+  "external_packages": 26,
+  "materials": 73
+ },
+ "exported_utc": "2026-12-24T06:02:09Z",
+ "map": "CTF-Switchback-mini-Beta10",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "291d0e07c256fee30bacf3a3d3023be2",
+  "name": "CTF-Switchback-mini-Beta10-WindowsNoEditor.pak",
+  "sha256": "15df2afabd9a3d4e8d473daf99ba4a2d059c9f9d87505638201e043882e489d4"
+ },
+ "source_url": "https://utcustomcontent.com/version/3669/file",
+ "title": "SwitchBack Mini Beta10",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

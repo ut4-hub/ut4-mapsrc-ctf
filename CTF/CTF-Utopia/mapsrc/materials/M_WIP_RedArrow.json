@@ -1,0 +1,37 @@
+{
+  "name": "M_WIP_RedArrow",
+  "target": "/Game/MyContent/M_WIP_RedArrow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WIP_RedArrow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'Decal_Arrow_Blue'",
+        "ObjectPath": "UnrealTournament/Content/MyContent/Decal_Arrow_Blue.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.725,
+            "G": 0.286375,
+            "B": 0.286375,
+            "A": 1.0,
+            "Hex": "DE9292"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

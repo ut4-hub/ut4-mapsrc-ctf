@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 1046,
+  "bundle_files": 176,
+  "exports": 4268,
+  "external_packages": 36,
+  "materials": 73
+ },
+ "exported_utc": "2026-12-24T02:58:45Z",
+ "map": "CTF-Terra-v1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "5febe6da3725327e3d5b97f5d421ff16",
+  "name": "CTF-Terra-v1-WindowsNoEditor.pak",
+  "sha256": "f9a888af6e9d8cfd6eb7a5275bea1d1ee88b5cf28ec33f8b1980b3d6eb2ad4e2"
+ },
+ "source_url": "https://utcustomcontent.com/version/425/file",
+ "title": "Terra",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "aad7043",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Pipe_Set_General_tubeceilingb_t_Mat",
+  "target": "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/Pipe_Set_General_tubeceilingb_t_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Pipe_Set_General_tubeceilingb_t_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8CB8597B-41E59360-FDFB529D-D8A89CD7"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "AW-Shaders_Lights_AW-Bandedlight1_Mat",
+  "target": "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/AW-Shaders_Lights_AW-Bandedlight1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/AW-Shaders_Lights_AW-Bandedlight1.AW-Shaders_Lights_AW-Bandedlight1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AW-Shaders_Lights_AW-Bandedlight1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AW-Shaders_Lights_AW-Bandedlight1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/AW-Shaders_Lights_AW-Bandedlight1_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7144D211-4541FDF1-73E0F1BD-ED12C372"
+    }
+  }
+}

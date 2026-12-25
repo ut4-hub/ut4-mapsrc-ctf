@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 1861,
+  "bundle_files": 160,
+  "exports": 6207,
+  "external_packages": 100,
+  "materials": 15
+ },
+ "exported_utc": "2026-12-25T04:59:18Z",
+ "map": "CTF-Switchback-PRO",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "50d199d351228d81d35d6ba195d17155",
+  "name": "CTF-Switchback-PRO-WindowsNoEditor.pak",
+  "sha256": "bc7a3144a04e2832f6a1de973f6af2bd48b5debaecc331b86774393a28143bf2"
+ },
+ "source_url": "https://utcustomcontent.com/version/1698/file",
+ "title": "CTF-Switchback-PRO",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

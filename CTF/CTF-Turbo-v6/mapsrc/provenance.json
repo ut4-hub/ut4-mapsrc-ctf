@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "garuDa",
+ "counts": {
+  "actors": 1475,
+  "bundle_files": 141,
+  "exports": 5484,
+  "external_packages": 24,
+  "materials": 31
+ },
+ "exported_utc": "2026-12-24T06:03:05Z",
+ "map": "CTF-Turbo-v6",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "1cbc767925a263f940da646782ade02e",
+  "name": "CTF-Turbo-v6-WindowsNoEditor.pak",
+  "sha256": "9dd5d915c56ec462a8ef7d521dacb4185cd669aaf210788a35aff3896db10a25"
+ },
+ "source_url": "https://utcustomcontent.com/version/7904/file",
+ "title": "CTF-Turbo-v6",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

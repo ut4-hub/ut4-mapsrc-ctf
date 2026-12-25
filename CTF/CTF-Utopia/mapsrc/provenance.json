@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 316,
+  "bundle_files": 115,
+  "exports": 4694,
+  "external_packages": 30,
+  "materials": 22
+ },
+ "exported_utc": "2026-12-24T06:03:40Z",
+ "map": "CTF-Utopia",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "c3ae3a41274bdde00f636977db2a6a3b",
+  "name": "CTF-Utopia-WindowsNoEditor.pak",
+  "sha256": "62d03eb50c00ef45c9f2195e14234dbae62ba43628ccfea3c91fc0e6bf5f1245"
+ },
+ "source_url": "https://utcustomcontent.com/version/3885/file",
+ "title": "CTF-Utopia",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "M_Floor",
+  "target": "/Game/MyContent/M_Floor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Floor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.144128,
+            "G": 0.144128,
+            "B": 0.144128,
+            "A": 1.0,
+            "Hex": "6A6A6A"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.165,
+            "G": 0.165,
+            "B": 0.165,
+            "A": 1.0,
+            "Hex": "717171"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ],
+      "LightmassSettings": {
+        "EmissiveBoost": 0.0,
+        "DiffuseBoost": 0.0,
+        "bOverrideEmissiveBoost": true,
+        "bOverrideDiffuseBoost": true
+      }
+    }
+  }
+}

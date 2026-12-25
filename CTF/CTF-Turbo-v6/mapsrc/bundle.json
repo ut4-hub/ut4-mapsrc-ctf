@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Turbo-v6.mapsrc-bundle.tar.gz",
+ "files": 141,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c87529b6efa19e21c1204aae82eac6c71c625292df53ae5a85dcc240871b61c9",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-turbo-v6-v1"
+ },
+ "sha256": "dbb086493b3eb5762287a092e8e1cbae239ce18af86098e20aa699bbb17af065",
+ "size": 33454526
+}

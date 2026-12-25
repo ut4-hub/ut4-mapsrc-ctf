@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Switchback-v2.mapsrc-bundle.tar.gz",
+ "files": 151,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e54342ac0287b84d46262290dc0ad6276d5defce44e9e4d6d765908c7dbabbb4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-switchback-v2-v1"
+ },
+ "sha256": "c6ecad43197e635a07b3cb4794bf87ff5b370d61a6c28a5e0f416ef8a8401888",
+ "size": 64345405
+}

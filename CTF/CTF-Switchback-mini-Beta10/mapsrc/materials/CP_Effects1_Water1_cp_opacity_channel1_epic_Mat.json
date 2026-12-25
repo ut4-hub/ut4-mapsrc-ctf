@@ -1,0 +1,43 @@
+{
+  "name": "CP_Effects1_Water1_cp_opacity_channel1_epic_Mat",
+  "target": "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/CP_Effects1_Water1_cp_opacity_channel1_epic_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/CP_Effects1_Water1_cp_opacity_channel1_epic.CP_Effects1_Water1_cp_opacity_channel1_epic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CP_Effects1_Water1_cp_opacity_channel1_epic_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CP_Effects1_Water1_cp_opacity_channel1_epic_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/CP_Effects1_Water1_cp_opacity_channel1_epic_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4CF18190-4D4BD0CE-2E236088-CE197E42"
+    }
+  }
+}

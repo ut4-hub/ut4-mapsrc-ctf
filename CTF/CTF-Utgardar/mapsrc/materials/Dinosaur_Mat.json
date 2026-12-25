@@ -1,0 +1,64 @@
+{
+  "name": "Dinosaur_Mat",
+  "target": "/Game/181747/Materials/Dinosaur_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/181747/Textures/Dinosaur.Dinosaur",
+    "/Game/181747/Textures/Dinosaur_1.Dinosaur_1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Dinosaur_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Dinosaur_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/181747/Materials/Dinosaur_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Dinosaur_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/181747/Materials/Dinosaur_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "30EBBD38-4DAF1685-49CB2DB2-B856E7DE"
+    }
+  }
+}

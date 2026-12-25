@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "garuDa",
+ "counts": {
+  "actors": 2940,
+  "bundle_files": 220,
+  "exports": 8994,
+  "external_packages": 24,
+  "materials": 36
+ },
+ "exported_utc": "2026-12-24T06:02:20Z",
+ "map": "CTF-Talya-v7",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "8b76b5f6e2c2a876f9b71ef2cff8c9d1",
+  "name": "CTF-Talya-v7-WindowsNoEditor.pak",
+  "sha256": "470d0982b40653c46be0d08521ccd866072062662992a5c51a750c6fd0b6edd7"
+ },
+ "source_url": "https://utcustomcontent.com/version/7970/file",
+ "title": "CTF-Talya-v7",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

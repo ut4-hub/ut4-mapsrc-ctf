@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Danos",
+ "counts": {
+  "actors": 38,
+  "bundle_files": 50,
+  "exports": 675,
+  "external_packages": 13,
+  "materials": 1
+ },
+ "exported_utc": "2026-12-24T06:02:56Z",
+ "map": "CTF-TropicalIsland-v2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "cd68c03b48715ceda0650a114eb235e1",
+  "name": "CTF-TropicalIsland-v2-WindowsNoEditor.pak",
+  "sha256": "4508f1d1098943b4383e92078aa78e172829fcf62c8d5f6f659e1ac9ec8e5186"
+ },
+ "source_url": "https://utcustomcontent.com/version/5039/file",
+ "title": "CTF-TropicalIsland-v2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Utopia.mapsrc-bundle.tar.gz",
+ "files": 115,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e9d518bbd55759e8b946d752fad4e1c721d72bec122473cd579cba09c1bd3b10",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-utopia-v1"
+ },
+ "sha256": "018b8e2bee9d5b13b81d02f66557ed681d978484e71e861fa23af29e499788e7",
+ "size": 14418941
+}

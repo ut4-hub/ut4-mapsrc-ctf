@@ -1,0 +1,12 @@
+{
+ "mapsrc_version": 1,
+ "assets": [
+  {"file":"level/bsp.json.gz","in":"bundle","kind":"level","sha256":"ef79fe9901f007d1a38b2b9821c8970863b0120bc494534245ee986827b55f89","size":901461},
+  {"file":"level/nav.json.gz","in":"bundle","kind":"level","sha256":"33ec38ab34583862f92035ba12e2e7956680229a4e7bde0dd7822cc5227b05e4","size":905260},
+  {"file":"level/order.json.gz","in":"bundle","kind":"level","sha256":"5053e0ac25bc28b8c3b1f78354a42860e32382064749cca0ca5a81d8a8c512c2","size":22118},
+  {"file":"mapsrc/materials/M_Shell_Planks_B.json","in":"git","kind":"material","name":"M_Shell_Planks_B","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Planks_B","sha256":"d285e56ec1dccdd400606b332e22bade68ed4444cd923b7ab268343107a30ae9","size":3299},
+  {"file":"mapsrc/materials/M_Shell_Planks_b_blue.json","in":"git","kind":"material","name":"M_Shell_Planks_b_blue","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Planks_b_blue","sha256":"c570b4b4f39a7e16d5bbf87a03dc9991df726c4d819eb190ac8690d4264f2ceb","size":1303},
+  {"file":"mapsrc/materials/M_Shell_Rock_cafefix.json","in":"git","kind":"material","name":"M_Shell_Rock_cafefix","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock_cafefix","sha256":"89dfa36ee61bc7efe2287e86f2eaf8bd2f01ec4dedbb372340c22bc8a8a3faba","size":6505},
+  {"file":"mapsrc/materials/M_Shell_Water_outside.json","in":"git","kind":"material","name":"M_Shell_Water_outside","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water_outside","sha256":"6f837c00172edcad8493af841cbee8421fefa54abaea497af9c1d3f5182029fa","size":2118}
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Shiptech_Floors_flr07dCS_Mat",
+  "target": "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/Shiptech_Floors_flr07dCS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/Shiptech_Floors_flr07dCS.Shiptech_Floors_flr07dCS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Shiptech_Floors_flr07dCS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech_Floors_flr07dCS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-SwitchBack-Pro2/ASSETS/Shiptech_Floors_flr07dCS_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7629EB59-45EFB6D1-E0F4DFB7-C36AEEAE"
+    }
+  }
+}

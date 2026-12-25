@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Terra-v1.mapsrc-bundle.tar.gz",
+ "files": 176,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1428d6188751e0fee5cd42a0ce5ec3293376545872cbd1f6a9d84df5d38e09cc",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-terra-v1-v1"
+ },
+ "sha256": "811c19d9dea7ceebea90ee24a4e163ae104826d9de005a1d99a687c5148ec3df",
+ "size": 11452312
+}

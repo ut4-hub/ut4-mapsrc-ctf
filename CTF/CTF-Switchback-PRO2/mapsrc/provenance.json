@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "garuDa",
+ "counts": {
+  "actors": 1859,
+  "bundle_files": 160,
+  "exports": 6207,
+  "external_packages": 100,
+  "materials": 15
+ },
+ "exported_utc": "2026-12-24T06:02:07Z",
+ "map": "CTF-Switchback-PRO2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ff7417bffdd9b639243760ebf0cd85f8",
+  "name": "CTF-Switchback-PRO2-WindowsNoEditor.pak",
+  "sha256": "8110695293de63bf448f434fb50bacad4a67ca59c95677e31a1c6777c447a566"
+ },
+ "source_url": "https://utcustomcontent.com/version/8056/file",
+ "title": "CTF-Switchback-PRO2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

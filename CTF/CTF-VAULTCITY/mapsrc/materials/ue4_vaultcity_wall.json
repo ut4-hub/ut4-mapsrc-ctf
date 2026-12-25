@@ -1,0 +1,186 @@
+{
+  "name": "ue4_vaultcity_wall",
+  "target": "/Game/CTF-Vaultcity/Materials/ue4_vaultcity_wall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CTF-Vaultcity/Texture/UE4Brick_SharpBrown_pbr_Ambient_Occlusion.UE4Brick_SharpBrown_pbr_Ambient_Occlusion",
+    "/Game/CTF-Vaultcity/Texture/UE4Brick_SharpBrown_pbr_Base_Color.UE4Brick_SharpBrown_pbr_Base_Color",
+    "/Game/CTF-Vaultcity/Texture/UE4Brick_SharpBrown_pbr_Normal.UE4Brick_SharpBrown_pbr_Normal",
+    "/Game/CTF-Vaultcity/Texture/UE4Brick_SharpBrown_pbr_Roughness.UE4Brick_SharpBrown_pbr_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ue4_vaultcity_wall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "000000"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 16,
+      "EditorY": -128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ue4_vaultcity_wall:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/ue4_vaultcity_wall.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ue4_vaultcity_wall:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/ue4_vaultcity_wall.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ue4_vaultcity_wall:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/ue4_vaultcity_wall.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ue4_vaultcity_wall:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/ue4_vaultcity_wall.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C9BC118F-45C2679E-7018C3AA-B34D67AC"
+    }
+  }
+}

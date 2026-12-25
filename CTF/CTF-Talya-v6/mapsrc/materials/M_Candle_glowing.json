@@ -1,0 +1,81 @@
+{
+  "name": "M_Candle_glowing",
+  "target": "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Candle_glowing",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_MapTable_Candles_D.T_Forge_MapTable_Candles_D",
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_MapTable_Candles_E.T_Forge_MapTable_Candles_E"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Candle_glowing",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Candle_glowing:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Candle_glowing.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Candle_glowing:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Candle_glowing.2"
+        }
+      ],
+      "StateId": "6E35899C-4F50B6EA-DCB2FBA0-F6CE4647"
+    }
+  }
+}

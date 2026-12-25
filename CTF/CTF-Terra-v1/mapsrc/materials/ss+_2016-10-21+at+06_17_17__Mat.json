@@ -1,0 +1,42 @@
+{
+  "name": "ss+_2016-10-21+at+06_17_17__Mat",
+  "target": "/Game/Terra/ss+_2016-10-21+at+06_17_17__Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Terra/ss+_2016-10-21+at+06_17_17_.ss+_2016-10-21+at+06_17_17_"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ss+_2016-10-21+at+06_17_17__Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ss+_2016-10-21+at+06_17_17__Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Terra/ss+_2016-10-21+at+06_17_17__Mat.1"
+        }
+      ],
+      "StateId": "6BDD7250-449A9AD7-7F8EB3B5-4BB25678"
+    }
+  }
+}

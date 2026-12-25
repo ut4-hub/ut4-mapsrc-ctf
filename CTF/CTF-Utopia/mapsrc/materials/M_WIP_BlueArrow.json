@@ -1,0 +1,17 @@
+{
+  "name": "M_WIP_BlueArrow",
+  "target": "/Game/MyContent/M_WIP_BlueArrow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WIP_BlueArrow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'Decal_Arrow_Blue'",
+        "ObjectPath": "UnrealTournament/Content/MyContent/Decal_Arrow_Blue.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 10250,
+  "bundle_files": 549,
+  "exports": 27414,
+  "external_packages": 45,
+  "materials": 26
+ },
+ "exported_utc": "2026-12-24T06:03:37Z",
+ "map": "CTF-Utgardar",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "1015b01b89afc28c34de3b2061c47f35",
+  "name": "CTF-Utgardar-WindowsNoEditor.pak",
+  "sha256": "df2671fa1c31f8f5fd9654545574676d00d0333f3ee8a97e5895d2e1b6a8d752"
+ },
+ "source_url": "https://utcustomcontent.com/version/3855/file",
+ "title": "CTF-Utgardar",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

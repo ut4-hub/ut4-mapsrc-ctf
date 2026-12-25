@@ -1,0 +1,57 @@
+{
+  "name": "GenTerra_Terrain_G1d1ea03_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Terra-LE102-UT99/GenTerra_Terrain_G1d1ea03_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Terra-LE102-UT99/GenTerra_Terrain_G1d1ea03.GenTerra_Terrain_G1d1ea03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenTerra_Terrain_G1d1ea03_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenTerra_Terrain_G1d1ea03_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Terra-LE102-UT99/GenTerra_Terrain_G1d1ea03_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8C11D426-4A48A82C-7FC07AB5-EF72F7D9"
+    }
+  }
+}

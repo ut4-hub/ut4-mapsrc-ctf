@@ -1,0 +1,60 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [
+   "BlueFlag",
+   "RedFlag"
+  ],
+  "rally_points": [],
+  "team_doors": [
+   "BlueTeamDoor",
+   "TeamDoor"
+  ]
+ },
+ "cameras": [
+  "Line-UpZone"
+ ],
+ "class_counts": {
+  "BP_Sky_Sphere_C": 1,
+  "BP_TeamDoor_C": 2,
+  "DirectionalLight": 1,
+  "Emitter": 2,
+  "Landscape": 1,
+  "LandscapeGizmoActiveActor": 1,
+  "LineUpZone_C": 1,
+  "NavMeshBoundsVolume": 1,
+  "PointLight": 3,
+  "StaticMeshActor": 16,
+  "UTBlueFlagBase_C": 1,
+  "UTRedFlagBase_C": 1,
+  "UTTeamPlayerStart": 2,
+  "UTWaterVolume": 4,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "BP_Sky_Sphere_298"
+ ],
+ "jump_pads_lifts": [],
+ "lights": [
+  "LightSource",
+  "PointLight2_6",
+  "PointLight3",
+  "PointLight_3"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "BlueTeamSpawn",
+  "TeamSpawn"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 16,
+ "volumes": [
+  "NavMeshBoundsVolume_1",
+  "PhysicsLake",
+  "PhysicsRiver1",
+  "PhysicsRiver2",
+  "PhysicsSea"
+ ]
+}

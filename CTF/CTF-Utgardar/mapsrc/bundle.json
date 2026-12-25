@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Utgardar.mapsrc-bundle.tar.gz",
+ "files": 549,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e403817b276bc0eadad937ca443e3f9d638f06146b869f65f6dbf988046dbdb4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-utgardar-v1"
+ },
+ "sha256": "8320fc9aafc0ae879400272b0aa2792243d99e01b4e16716a72c58a3c28b2bf6",
+ "size": 113592921
+}

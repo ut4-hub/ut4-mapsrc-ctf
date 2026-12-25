@@ -1,0 +1,53 @@
+{
+  "name": "M_Glass",
+  "target": "/Game/MyContent/M_Glass",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Glass"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "65CB964C-483459ED-ABFB35A0-4AFA9D06"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.791298,
+            "G": 0.791298,
+            "B": 0.791298,
+            "A": 1.0,
+            "Hex": "E6E6E6"
+          },
+          "ExpressionGUID": "DFF19E83-41A40E08-72CE179B-CB94C490"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.791298,
+            "G": 0.791298,
+            "B": 0.791298,
+            "A": 1.0,
+            "Hex": "E6E6E6"
+          },
+          "ExpressionGUID": "CD3520C3-4F9CB8E0-81534286-5FD639EF"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": "m_box",
+  "target": "/Game/CTF-Vaultcity/Materials/m_box",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CTF-Vaultcity/Texture/UE4Brick_SharpBrown_pbr_Roughness.UE4Brick_SharpBrown_pbr_Roughness",
+    "/Game/CTF-Vaultcity/Texture/UE4Metal_HangarDirty1_pbr_Ambient_Occlusion.UE4Metal_HangarDirty1_pbr_Ambient_Occlusion",
+    "/Game/CTF-Vaultcity/Texture/UE4Metal_HangarDirty1_pbr_Base_Color.UE4Metal_HangarDirty1_pbr_Base_Color",
+    "/Game/CTF-Vaultcity/Texture/UE4Metal_HangarDirty1_pbr_Metallic.UE4Metal_HangarDirty1_pbr_Metallic",
+    "/Game/CTF-Vaultcity/Texture/UE4Metal_HangarDirty1_pbr_Normal.UE4Metal_HangarDirty1_pbr_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m_box",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_box:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/m_box.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_box:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/m_box.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_box:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/m_box.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_box:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/m_box.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_box:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/CTF-Vaultcity/Materials/m_box.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "288861A7-47D525D1-5F41808D-16A8BC09"
+    }
+  }
+}

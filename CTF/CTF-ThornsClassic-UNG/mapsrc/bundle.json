@@ -1,0 +1,13 @@
+{
+ "file": "CTF-ThornsClassic-UNG.mapsrc-bundle.tar.gz",
+ "files": 57,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a50cf3560291f84ae5168fd8aa0bd6e97f7c10ad54b8cec56c27c8c0da1f5084",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-thornsclassic-ung-v1"
+ },
+ "sha256": "d19a1d040bdfbcdf4308841d7ebdd7e76786ca338522bcb12973f523acc56dbf",
+ "size": 45344819
+}

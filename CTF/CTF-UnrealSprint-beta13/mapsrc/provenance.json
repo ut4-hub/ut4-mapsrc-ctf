@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 419,
+  "bundle_files": 175,
+  "exports": 3810,
+  "external_packages": 29,
+  "materials": 39
+ },
+ "exported_utc": "2026-12-24T02:34:32Z",
+ "map": "CTF-UnrealSprint-beta13",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d839530af7942cc9bb25dc55f0f191d3",
+  "name": "CTF-UnrealSprint-beta13-WindowsNoEditor.pak",
+  "sha256": "d573ad69235b378c3810de90c1bfe2e1b7b8d8bef9619d5892787451f7c1bbee"
+ },
+ "source_url": "https://utcustomcontent.com/version/7272/file",
+ "title": "UnrealSprint-Beta13",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "aad7043",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}
