@@ -1,6 +1,6 @@
 {
   "name": "M_Glow",
-  "target": "/Game/_DenysR/SciFiCity/Materials/M_Glow",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_Glow",
   "type": "Material",
   "textureRefs": [],
   "properties": {
@@ -69,15 +69,15 @@
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_Glow:MaterialExpressionScalarParameter_18'",
-          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_Glow.1"
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_Glow.1"
         },
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Glow:MaterialExpressionVectorParameter_4'",
-          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_Glow.2"
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_Glow.2"
         }
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "E8750A06-436F6194-B6BCC082-2E1A61B0"
+      "StateId": "F2BB981B-49270D7C-3D7E7C8C-4A9EA55B"
     }
   }
 }

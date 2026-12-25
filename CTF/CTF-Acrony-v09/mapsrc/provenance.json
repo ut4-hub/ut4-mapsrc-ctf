@@ -7,12 +7,12 @@
  "author": "barsam2",
  "counts": {
   "actors": 234,
-  "bundle_files": 306,
+  "bundle_files": 320,
   "exports": 3089,
   "external_packages": 23,
   "materials": 64
  },
- "exported_utc": "2026-12-25T05:03:31Z",
+ "exported_utc": "2026-12-25T21:49:05Z",
  "map": "CTF-Acrony-v09",
  "mapsrc_version": 1,
  "origin": "cooked-pak",
@@ -25,7 +25,7 @@
  "title": null,
  "tools": {
   "converter": "ut4-hub/ut4-map-converter",
-  "converter_commit": "6825c32",
+  "converter_commit": "dd5cb31",
   "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
  }
 }

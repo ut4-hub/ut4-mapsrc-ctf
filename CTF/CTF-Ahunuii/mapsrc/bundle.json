@@ -1,13 +1,13 @@
 {
  "file": "CTF-Ahunuii.mapsrc-bundle.tar.gz",
- "files": 199,
+ "files": 203,
  "mapsrc_version": 1,
  "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
  "oci": {
-  "digest": "sha256:7c5d443f30e09d72ebd3d9a8cada4d59e32f92d68f59455ba32180956a98ac14",
+  "digest": "sha256:4c336ce36ac12b18011c8ffcda604d51ab259e0006e91575621c14bd5da6d45f",
   "published": true,
   "ref": "ghcr.io/ut4-hub/mapsrc:ctf-ahunuii-v1"
  },
- "sha256": "4f2c8f5173993b2feeee1257c13283f8b2edc1d40d4a8e218014292fb10740e1",
- "size": 91447128
+ "sha256": "1dbab1dd7dff923cc93791857b6acc7fb767dbed60fd1e7609aa96054a283fe4",
+ "size": 92229505
 }
