@@ -1,0 +1,19 @@
+{
+  "name": "M_Blank",
+  "target": "/Game/TS_Fireworks/Materials/M_Blank",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Blank",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "bUsedWithSkeletalMesh": true,
+      "bUseTranslucencyVertexFog": false,
+      "StateId": "327D48B1-4F25C1B2-C0CE2386-4CB24529"
+    }
+  }
+}

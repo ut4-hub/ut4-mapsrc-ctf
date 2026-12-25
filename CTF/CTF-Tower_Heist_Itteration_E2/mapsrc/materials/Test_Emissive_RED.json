@@ -1,0 +1,42 @@
+{
+  "name": "Test_Emissive_RED",
+  "target": "/Game/Tower_Heist/Materials/Test_Emissive_RED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Test_Emissive_RED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Test_Emissive'",
+        "ObjectPath": "UnrealTournament/Content/Tower_Heist/Materials/Test_Emissive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "BF3FD97E-48847491-872E91AD-8C1F8B0C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Colour",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.094589,
+            "B": 0.045,
+            "A": 0.0,
+            "Hex": "FF573C"
+          },
+          "ExpressionGUID": "E5D6E0B6-4A656887-8E33808E-83957F1B"
+        }
+      ]
+    }
+  }
+}

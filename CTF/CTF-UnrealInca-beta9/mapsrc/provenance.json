@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 145,
+  "bundle_files": 42,
+  "exports": 2050,
+  "external_packages": 23,
+  "materials": 11
+ },
+ "exported_utc": "2026-12-25T05:42:28Z",
+ "map": "CTF-UnrealInca-beta9",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ab89d8e1fa08732f0a99d3dcf58b5d48",
+  "name": "CTF-UnrealInca-beta9-WindowsNoEditor.pak",
+  "sha256": "f5324fe27e67ee18b32c277809937f4aae09e3237b1aaad08454e35b6b5d375e"
+ },
+ "source_url": "https://utcustomcontent.com/version/815/file",
+ "title": "CTF-UnrealInca",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

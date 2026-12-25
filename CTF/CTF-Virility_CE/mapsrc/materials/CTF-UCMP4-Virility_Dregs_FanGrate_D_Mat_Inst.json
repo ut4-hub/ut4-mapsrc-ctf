@@ -1,0 +1,95 @@
+{
+  "name": "CTF-UCMP4-Virility_Dregs_FanGrate_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_FanGrate_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_FanGrate_D.CTF-UCMP4-Virility_Dregs_FanGrate_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CTF-UCMP4-Virility_Dregs_FanGrate_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_EmissiveMask'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_EmissiveMask.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base2 Multiply",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "4F01A893-4D212C1A-77F574B4-662A98C6"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 1.06,
+          "ExpressionGUID": "C5AEBE8A-45394594-E8969589-C8057F97"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DC5129A8-4F2A4A63-8F5146B8-43FD5590"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Opacity Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_Dregs_FanGrate_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_FanGrate_D.0"
+          },
+          "ExpressionGUID": "A75456B0-44E5682A-FDF83FB7-3357E410"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_Dregs_FanGrate_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_FanGrate_D.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "A",
+        "value": false,
+        "overridden": true,
+        "guid": "2DCA7C874D4EA020DF4EA29AD029DFCC"
+      },
+      {
+        "name": "B",
+        "value": false,
+        "overridden": true,
+        "guid": "139EAA72426F4B324BA586B9548A3E13"
+      },
+      {
+        "name": "G",
+        "value": false,
+        "overridden": true,
+        "guid": "4CC4747A45A8BB88E802DFB5D0E38FA7"
+      },
+      {
+        "name": "R",
+        "value": false,
+        "overridden": true,
+        "guid": "B5973C724E55CC3CF03DADA0DDC82D2D"
+      },
+      {
+        "name": "UseOpacityTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "6F2172E849C407951E763C9162CAEA67"
+      }
+    ],
+    "componentMasks": []
+  }
+}

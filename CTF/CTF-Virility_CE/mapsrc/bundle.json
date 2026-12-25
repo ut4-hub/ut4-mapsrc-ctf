@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Virility_CE.mapsrc-bundle.tar.gz",
+ "files": 381,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f461046a93f0f3c0610dcc3fc0d691954e6995ff2c737e3c415a38c35c39443c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-virility_ce-v1"
+ },
+ "sha256": "16991f50cdbf42f34f2d2f1d6402b589172540271dcf01707d9db3d4f5bcc511",
+ "size": 75820242
+}

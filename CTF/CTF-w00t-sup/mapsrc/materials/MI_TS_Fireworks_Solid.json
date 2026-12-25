@@ -1,0 +1,29 @@
+{
+  "name": "MI_TS_Fireworks_Solid",
+  "target": "/Game/TS_Fireworks/Materials/MI_TS_Fireworks_Solid",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_TS_Fireworks_Solid",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TS_FireworksSimple'",
+        "ObjectPath": "UnrealTournament/Content/TS_Fireworks/Materials/M_TS_FireworksSimple.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FlickerAmount",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "646735E8-4ECB3FF5-F088F4A1-F8D1A9EE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

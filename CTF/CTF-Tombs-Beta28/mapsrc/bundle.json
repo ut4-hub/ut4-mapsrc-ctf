@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Tombs-Beta28.mapsrc-bundle.tar.gz",
+ "files": 496,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:69468bc946cbf32f4c20a8372efd90c415371c11998e21ffd104e80455de6aba",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-tombs-beta28-v1"
+ },
+ "sha256": "60296751a0e2375cf96daeada5dd1813769f098426c8cf2b04094489ea304d04",
+ "size": 438202347
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Tower_Heist_Itteration_E2.mapsrc-bundle.tar.gz",
+ "files": 44,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:dbb0c39e064facf376f6e07024761b3b375f40654ef28044da85e45ddedc0ef3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-tower_heist_itteration_e2-v1"
+ },
+ "sha256": "bd364cd915b37ed0ea3f9d84755e92d34e6d219a01ac3307b00be27bf9be0b35",
+ "size": 22444703
+}

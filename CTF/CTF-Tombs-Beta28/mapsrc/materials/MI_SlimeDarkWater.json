@@ -1,0 +1,181 @@
+{
+  "name": "MI_SlimeDarkWater",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Vortex/MI_SlimeDarkWater",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Materials/Background/Overcast02_LDR.Overcast02_LDR"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_SlimeDarkWater",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TubaWater'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_TubaWater"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Bottom Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "94F474E9-444EA63B-FBF45899-3600388C"
+        },
+        {
+          "ParameterName": "Large Wave Speed",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "EF6DDA06-441FCF35-AE832C96-E0EFBF52"
+        },
+        {
+          "ParameterName": "Large Wave World Scale",
+          "ParameterValue": 700.0,
+          "ExpressionGUID": "2A559BF5-4F0C5D78-20B6A08C-D5601386"
+        },
+        {
+          "ParameterName": "Noise Speed",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "27523A2C-4018500C-5868B7BF-390A01A2"
+        },
+        {
+          "ParameterName": "Noise World Scale",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "6830DEE7-4B352A85-45296F8D-C07A91EA"
+        },
+        {
+          "ParameterName": "Reflection Multiply",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "39F34844-429A4BD4-D7409588-6FF002DD"
+        },
+        {
+          "ParameterName": "Refraction High",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "76F4E8AC-4CF3C946-8A942D81-99304EEE"
+        },
+        {
+          "ParameterName": "Refraction Low",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A8BA12A2-406F722B-DC453ABE-5759FCBB"
+        },
+        {
+          "ParameterName": "Ripple Speed",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "1DBA1DB3-488C2BF3-E41634A1-BB558307"
+        },
+        {
+          "ParameterName": "Ripple World Scale",
+          "ParameterValue": 1024.0,
+          "ExpressionGUID": "CB2CF315-4E736214-FC2A9087-7796AAD7"
+        },
+        {
+          "ParameterName": "Roughness High",
+          "ParameterValue": 1.1,
+          "ExpressionGUID": "E6AC1405-493D4FB5-937941BE-A298DF91"
+        },
+        {
+          "ParameterName": "Roughness Low",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "67366F2D-4C654FDB-5F9D8082-98990BED"
+        },
+        {
+          "ParameterName": "Shore Depth Far",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "53250996-456452DA-EA93DE88-4821BB3D"
+        },
+        {
+          "ParameterName": "Shore Depth Near",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0832EBFD-4FE64349-8B70AAAE-DCBA5C8F"
+        },
+        {
+          "ParameterName": "Shore Noise Speed",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C1465B68-4A00CFE7-CDED6385-F70A0DF9"
+        },
+        {
+          "ParameterName": "Shore Noise World Scale",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "088B409E-457DF4D7-9A4F2A9A-BD84CB43"
+        },
+        {
+          "ParameterName": "Shore Power",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A750B3E5-47AB1515-ADF0C18F-A1D64CE5"
+        },
+        {
+          "ParameterName": "Small Wave Speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "EEA19523-41E760FC-1F11F09F-767EE9C0"
+        },
+        {
+          "ParameterName": "Small Wave World Scale",
+          "ParameterValue": 1024.0,
+          "ExpressionGUID": "B2B67F0F-4D96A624-CB554481-CABE92CA"
+        },
+        {
+          "ParameterName": "Top Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "67348C17-4761995F-34800FA9-9F12E5B2"
+        },
+        {
+          "ParameterName": "Variation Speed",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "B05E8809-49125F8A-BACA678E-9EF44B88"
+        },
+        {
+          "ParameterName": "Variation World Scale",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "C0EA772D-4E98C0A9-1F30C5BF-B30EED3C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Reflection Cube",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Overcast02_LDR'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Background/Overcast02_LDR"
+          },
+          "ExpressionGUID": "1B9CB477-485F2420-9C4AE1BD-BC4B1650"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Underwater Color",
+          "ParameterValue": {
+            "R": 0.3813,
+            "G": 0.62,
+            "B": 0.438845,
+            "A": 0.0,
+            "Hex": "A6CFB1"
+          },
+          "ExpressionGUID": "74A45F49-469E7F41-6BF53CB7-52DF622F"
+        },
+        {
+          "ParameterName": "Water Color A",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.885,
+            "B": 0.120673,
+            "A": 0.0,
+            "Hex": "00F261"
+          },
+          "ExpressionGUID": "595EF8AA-47E90D48-AB52C6AB-BEB1EA01"
+        },
+        {
+          "ParameterName": "Water Color B",
+          "ParameterValue": {
+            "R": 0.368541,
+            "G": 0.465,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "A4B600"
+          },
+          "ExpressionGUID": "263E5DAE-4D68A0E1-C8794C81-94F2E694"
+        }
+      ]
+    }
+  }
+}

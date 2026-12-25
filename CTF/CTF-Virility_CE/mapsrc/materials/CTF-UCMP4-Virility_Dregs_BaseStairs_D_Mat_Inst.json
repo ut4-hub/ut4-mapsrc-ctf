@@ -1,0 +1,61 @@
+{
+  "name": "CTF-UCMP4-Virility_Dregs_BaseStairs_D_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_BaseStairs_D_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_BaseStairs_D-flipped.CTF-UCMP4-Virility_Dregs_BaseStairs_D-flipped"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CTF-UCMP4-Virility_Dregs_BaseStairs_D_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_Base2Alt'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_Base2Alt.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base2 Multiply",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "4F01A893-4D212C1A-77F574B4-662A98C6"
+        },
+        {
+          "ParameterName": "NewScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DE9CF956-4EE5C313-06CD8F97-1A6528D7"
+        },
+        {
+          "ParameterName": "Scale Fine Tune",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "433C5E78-4E59DEBC-9DA25B98-A9EAA490"
+        },
+        {
+          "ParameterName": "U",
+          "ParameterValue": 11.139482,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 11.519802,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_Dregs_BaseStairs_D-flipped'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_BaseStairs_D-flipped.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  }
+}

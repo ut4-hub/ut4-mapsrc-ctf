@@ -1,0 +1,17 @@
+{
+  "name": "Concrete_FlatSurface",
+  "target": "/Game/GTFreeMaterials/Materials/Concrete_FlatSurface",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Concrete_FlatSurface",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MasterMaterial'",
+        "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/MasterMaterial.0"
+      }
+    }
+  }
+}

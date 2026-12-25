@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 186,
+  "bundle_files": 164,
+  "exports": 2371,
+  "external_packages": 33,
+  "materials": 41
+ },
+ "exported_utc": "2026-12-25T05:44:53Z",
+ "map": "CTF-W00T-Beta20",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2e84988a12b37a77ed47b9973f75cbf9",
+  "name": "CTF-W00T-Beta20-WindowsNoEditor.pak",
+  "sha256": "472a8c6d6b66228b40026228fe9c9ec39aeec4f2db61fcb63bdf77352aa5797b"
+ },
+ "source_url": "https://utcustomcontent.com/version/7251/file",
+ "title": "W00T Beta20",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

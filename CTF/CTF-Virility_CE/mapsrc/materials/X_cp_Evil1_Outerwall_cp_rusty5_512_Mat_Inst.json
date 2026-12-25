@@ -1,0 +1,36 @@
+{
+  "name": "X_cp_Evil1_Outerwall_cp_rusty5_512_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/X_cp_Evil1_Outerwall_cp_rusty5_512_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/X_cp_Evil1_Outerwall_cp_rusty5_512.X_cp_Evil1_Outerwall_cp_rusty5_512"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "X_cp_Evil1_Outerwall_cp_rusty5_512_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'X_cp_Evil1_Outerwall_cp_rusty5_512'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/X_cp_Evil1_Outerwall_cp_rusty5_512.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  }
+}

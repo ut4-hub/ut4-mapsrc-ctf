@@ -1,0 +1,17 @@
+{
+  "name": "M_Stars2_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Space/Materials/M_Stars2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Stars2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Stars2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_Stars2.0"
+      }
+    }
+  }
+}

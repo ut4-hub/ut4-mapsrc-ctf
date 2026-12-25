@@ -1,0 +1,47 @@
+{
+  "name": "Glass_Inst",
+  "target": "/Game/Tower_Heist/Materials/Glass_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Glass_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Glass'",
+        "ObjectPath": "UnrealTournament/Content/Glass.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Not-Smoothness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "D4890890-41D96179-AFCAD1AB-CC737CEF"
+        },
+        {
+          "ParameterName": "Reflection",
+          "ParameterValue": 0.944954,
+          "ExpressionGUID": "FF1F0D2F-4D9D10BE-83FB3C9B-7BF94108"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": {
+            "R": 0.4,
+            "G": 0.7,
+            "B": 1.0,
+            "A": 0.716951,
+            "Hex": "B7AADAFF"
+          },
+          "ExpressionGUID": "93630B04-46ED5644-9035FAB4-9818B226"
+        }
+      ]
+    }
+  }
+}

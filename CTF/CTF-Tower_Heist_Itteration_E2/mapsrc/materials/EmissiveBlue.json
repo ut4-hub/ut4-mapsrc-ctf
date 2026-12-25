@@ -1,0 +1,42 @@
+{
+  "name": "EmissiveBlue",
+  "target": "/Game/Tower_Heist/Materials/EmissiveBlue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "EmissiveBlue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'EmissiveBase'",
+        "ObjectPath": "UnrealTournament/Content/Tower_Heist/Materials/EmissiveBase.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emission",
+          "ParameterValue": 25.0,
+          "ExpressionGUID": "8009A95F-4C55A36A-46D54AA2-9117D55F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Colour",
+          "ParameterValue": {
+            "R": 0.079784,
+            "G": 0.125022,
+            "B": 0.6,
+            "A": 1.0,
+            "Hex": "5063CC"
+          },
+          "ExpressionGUID": "892E210E-4647FCF7-F1A7FB94-936A3D07"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "M_Tut_PanelLight_Inst",
+  "target": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_PanelLight_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_PanelLight_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_PanelLight'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_PanelLight"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.575,
+            "G": 0.286334,
+            "B": 0.158304,
+            "A": 255.0,
+            "Hex": "C8926F"
+          },
+          "ExpressionGUID": "8906D78F-42D71D92-B0797480-BE016E50"
+        }
+      ]
+    }
+  }
+}

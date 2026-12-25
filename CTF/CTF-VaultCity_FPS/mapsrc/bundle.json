@@ -1,0 +1,13 @@
+{
+ "file": "CTF-VaultCity_FPS.mapsrc-bundle.tar.gz",
+ "files": 136,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:61a32f6f46ba820c779a3dd6681c65f46b116efc33a1649ffbfbc4bbfe2aef49",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-vaultcity_fps-v1"
+ },
+ "sha256": "9b65f69c2ab978a14e3d915c7dc028dd9ab50531f0f5ba9c00925ff5805effc0",
+ "size": 44701678
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 362,
+  "bundle_files": 155,
+  "exports": 3695,
+  "external_packages": 26,
+  "materials": 31
+ },
+ "exported_utc": "2026-12-25T05:42:33Z",
+ "map": "CTF-UnrealSprinta-beta21",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "11a5a8053cd66ae659699db766a67aa6",
+  "name": "CTF-UnrealSprinta-beta21-WindowsNoEditor.pak",
+  "sha256": "d71b5e35b76e39807d0572f6b624b678deba9dffb6e02573ad2eaea1d8fe2ad1"
+ },
+ "source_url": "https://utcustomcontent.com/version/7273/file",
+ "title": "UnrealSprinta-Beta 21",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

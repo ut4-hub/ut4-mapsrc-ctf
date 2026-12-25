@@ -1,0 +1,33 @@
+{
+  "name": "NewMaterial",
+  "target": "/Game/RestrictedAssets/NewMaterial",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "NewMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BD4DD7FC-43AB8655-CBF825A7-E665FDB2"
+    }
+  }
+}

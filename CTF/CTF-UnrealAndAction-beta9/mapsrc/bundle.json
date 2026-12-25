@@ -1,0 +1,13 @@
+{
+ "file": "CTF-UnrealAndAction-beta9.mapsrc-bundle.tar.gz",
+ "files": 45,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:6f18109be66130fc9040f6ac9d1900011e7589d880fb0f35b3d6841a12cb913d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-unrealandaction-beta9-v1"
+ },
+ "sha256": "fec6e63f842e53f37b26e9df1c274c293e404a3f4283a383c39c91d0bab031b2",
+ "size": 10149242
+}

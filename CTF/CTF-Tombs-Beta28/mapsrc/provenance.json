@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 3722,
+  "bundle_files": 496,
+  "exports": 21055,
+  "external_packages": 120,
+  "materials": 108
+ },
+ "exported_utc": "2026-12-25T05:39:24Z",
+ "map": "CTF-Tombs-Beta28",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d6c263d3e3f266f46f1780bd5b399802",
+  "name": "CTF-Tombs-Beta28-WindowsNoEditor.pak",
+  "sha256": "f8ee64249ea86cf62518bfa18c983c2ea50a93fb367bfe22e2e69e8f7ccae8dd"
+ },
+ "source_url": "https://utcustomcontent.com/version/7279/file",
+ "title": "Tombs-Beta28",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

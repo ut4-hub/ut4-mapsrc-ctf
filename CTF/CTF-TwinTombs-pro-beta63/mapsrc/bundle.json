@@ -1,0 +1,13 @@
+{
+ "file": "CTF-TwinTombs-pro-beta63.mapsrc-bundle.tar.gz",
+ "files": 557,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:8f1ccfbfa1717746be91697495d6635798e8cb231d4fadf18fc2e54a1c67f6bc",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-twintombs-pro-beta63-v1"
+ },
+ "sha256": "a0a7e9488c4fbf81f37bd62096843704805d45b9133a54f0a391253d7f7b429e",
+ "size": 542959260
+}

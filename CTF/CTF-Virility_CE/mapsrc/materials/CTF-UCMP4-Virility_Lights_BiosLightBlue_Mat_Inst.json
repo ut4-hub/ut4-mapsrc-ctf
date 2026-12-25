@@ -1,0 +1,91 @@
+{
+  "name": "CTF-UCMP4-Virility_Lights_BiosLightBlue_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Lights_BiosLightBlue_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Lights_BiosLightBlue.CTF-UCMP4-Virility_Lights_BiosLightBlue",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Lights_BiosLightBlue_Emissive.CTF-UCMP4-Virility_Lights_BiosLightBlue_Emissive"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CTF-UCMP4-Virility_Lights_BiosLightBlue_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_EmissiveMask'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_EmissiveMask.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emmisive Boost",
+          "ParameterValue": 33.152668,
+          "ExpressionGUID": "1CFB3C56-4C2F48C8-BDB4D8B1-5F4A4075"
+        },
+        {
+          "ParameterName": "NewScale",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "DE9CF956-4EE5C313-06CD8F97-1A6528D7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Emissive Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_Lights_BiosLightBlue_Emissive'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Lights_BiosLightBlue_Emissive.0"
+          },
+          "ExpressionGUID": "42053B20-4B6344D6-2D34B683-F65BCB8C"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_Lights_BiosLightBlue'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Lights_BiosLightBlue.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "A",
+        "value": true,
+        "overridden": true,
+        "guid": "2DCA7C874D4EA020DF4EA29AD029DFCC"
+      },
+      {
+        "name": "B",
+        "value": true,
+        "overridden": true,
+        "guid": "139EAA72426F4B324BA586B9548A3E13"
+      },
+      {
+        "name": "G",
+        "value": true,
+        "overridden": true,
+        "guid": "4CC4747A45A8BB88E802DFB5D0E38FA7"
+      },
+      {
+        "name": "R",
+        "value": true,
+        "overridden": true,
+        "guid": "B5973C724E55CC3CF03DADA0DDC82D2D"
+      },
+      {
+        "name": "Use Emissive Mask",
+        "value": true,
+        "overridden": true,
+        "guid": "D75F36FD445B4086E65D10AA9331F23F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

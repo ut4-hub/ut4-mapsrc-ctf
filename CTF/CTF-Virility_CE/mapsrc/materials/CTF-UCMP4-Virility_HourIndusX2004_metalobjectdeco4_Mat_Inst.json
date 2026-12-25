@@ -1,0 +1,41 @@
+{
+  "name": "CTF-UCMP4-Virility_HourIndusX2004_metalobjectdeco4_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_HourIndusX2004_metalobjectdeco4_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_HourIndusX2004_metalobjectdeco4.CTF-UCMP4-Virility_HourIndusX2004_metalobjectdeco4"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CTF-UCMP4-Virility_HourIndusX2004_metalobjectdeco4_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_Base2Alt'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_Base2Alt.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base2 Multiply",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "4F01A893-4D212C1A-77F574B4-662A98C6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_HourIndusX2004_metalobjectdeco4'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_HourIndusX2004_metalobjectdeco4.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  }
+}

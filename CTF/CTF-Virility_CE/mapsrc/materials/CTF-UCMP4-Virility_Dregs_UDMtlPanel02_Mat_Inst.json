@@ -1,0 +1,96 @@
+{
+  "name": "CTF-UCMP4-Virility_Dregs_UDMtlPanel02_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_UDMtlPanel02_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_UDMtlPanel02.CTF-UCMP4-Virility_Dregs_UDMtlPanel02"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CTF-UCMP4-Virility_Dregs_UDMtlPanel02_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_Base2Alt'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_Base2Alt.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base2 Multiply",
+          "ParameterValue": 128.0,
+          "ExpressionGUID": "4F01A893-4D212C1A-77F574B4-662A98C6"
+        },
+        {
+          "ParameterName": "Desauration",
+          "ParameterValue": 0.043119,
+          "ExpressionGUID": "0C78C198-42BDAC43-BBC795BA-9D9780B7"
+        },
+        {
+          "ParameterName": "Metallic Multi",
+          "ParameterValue": 0.540367,
+          "ExpressionGUID": "4D4100B1-4589B692-E634BEBB-DFAABC7A"
+        },
+        {
+          "ParameterName": "NewScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DE9CF956-4EE5C313-06CD8F97-1A6528D7"
+        },
+        {
+          "ParameterName": "Specular Mult",
+          "ParameterValue": 0.04,
+          "ExpressionGUID": "ACFAD422-40F94B57-5AD15095-D836C001"
+        },
+        {
+          "ParameterName": "U",
+          "ParameterValue": 7.6875,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 10.25,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_Dregs_UDMtlPanel02'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_Dregs_UDMtlPanel02.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "0000FF"
+          },
+          "ExpressionGUID": "9A2D1559-4194148A-F3F85A98-17C62B28"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseNormalTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "B13212994706A2BB7EC2799FE8E4BA06"
+      }
+    ],
+    "componentMasks": []
+  }
+}

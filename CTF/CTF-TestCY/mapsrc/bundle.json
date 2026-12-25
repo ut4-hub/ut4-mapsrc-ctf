@@ -1,0 +1,13 @@
+{
+ "file": "CTF-TestCY.mapsrc-bundle.tar.gz",
+ "files": 32,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:9f83669893cb9c03b179d2436c63e27339daff646d87cf46afd5e8a68982d935",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-testcy-v1"
+ },
+ "sha256": "9feb4c38f289ee424aa35b6b5c9f398077be01a316424546d2ffc9970cbcea14",
+ "size": 12319843
+}

@@ -1,0 +1,67 @@
+{
+  "name": "X_cp_Evil2_basewall_cp_Evilalpha2_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/X_cp_Evil2_basewall_cp_Evilalpha2_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/X_cp_Evil2_basewall_cp_Evilalpha2.X_cp_Evil2_basewall_cp_Evilalpha2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "X_cp_Evil2_basewall_cp_Evilalpha2_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4720F2CD-40B8B786-13B5AB86-DCFAB124"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Opacity Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'X_cp_Evil2_basewall_cp_Evilalpha2'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/X_cp_Evil2_basewall_cp_Evilalpha2.0"
+          },
+          "ExpressionGUID": "A75456B0-44E5682A-FDF83FB7-3357E410"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'X_cp_Evil2_basewall_cp_Evilalpha2'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/X_cp_Evil2_basewall_cp_Evilalpha2.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseOpacityTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "6F2172E849C407951E763C9162CAEA67"
+      }
+    ],
+    "componentMasks": []
+  }
+}

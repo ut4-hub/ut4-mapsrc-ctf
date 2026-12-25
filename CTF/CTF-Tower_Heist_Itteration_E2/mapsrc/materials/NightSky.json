@@ -1,0 +1,47 @@
+{
+  "name": "NightSky",
+  "target": "/Game/Tower_Heist/Materials/NightSky",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Tower_Heist/Materials/RvBSPACE.RvBSPACE"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NightSky",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameterCube_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "EditorX": 384,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'NightSky:MaterialExpressionTextureSampleParameterCube_1'",
+          "ObjectPath": "UnrealTournament/Content/Tower_Heist/Materials/NightSky.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F4202AE8-4FB88144-3D17D99D-D2C42BE9"
+    }
+  }
+}

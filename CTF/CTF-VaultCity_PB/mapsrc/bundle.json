@@ -1,0 +1,13 @@
+{
+ "file": "CTF-VaultCity_PB.mapsrc-bundle.tar.gz",
+ "files": 260,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1261aacdb13074ea552cce33be4121eec1cb16198e528a21868a3dc31f2abbf3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-vaultcity_pb-v1"
+ },
+ "sha256": "9518032e5048998f751f01a8b2612bbc31c0cdbee342d031fa14e9284d21e1d6",
+ "size": 104143380
+}

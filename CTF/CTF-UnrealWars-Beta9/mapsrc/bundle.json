@@ -1,0 +1,13 @@
+{
+ "file": "CTF-UnrealWars-Beta9.mapsrc-bundle.tar.gz",
+ "files": 53,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f6cebea9ca54caacceac627a625443254d8342e71f463ecd1b545a9d1d9a3e75",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-unrealwars-beta9-v1"
+ },
+ "sha256": "85bd859599104909c2e3fb3ac77b3e92feb34f18d3ca35912f86067eb0fd7281",
+ "size": 42443337
+}

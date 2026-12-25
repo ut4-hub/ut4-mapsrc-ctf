@@ -1,0 +1,13 @@
+{
+ "file": "CTF-UnrealInca-beta9.mapsrc-bundle.tar.gz",
+ "files": 42,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f2107a848b99564ddfeeacda7e6f4a39505ace44ff98887bce988d527bd51c90",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-unrealinca-beta9-v1"
+ },
+ "sha256": "f4e50714e905659e6f9d76f81f5413e7ef295fd675e525b908d0985ebac108ec",
+ "size": 30766050
+}

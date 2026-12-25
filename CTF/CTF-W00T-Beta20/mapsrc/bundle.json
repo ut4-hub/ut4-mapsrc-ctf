@@ -1,0 +1,13 @@
+{
+ "file": "CTF-W00T-Beta20.mapsrc-bundle.tar.gz",
+ "files": 164,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a87b83d30676be434e3a487cee8c6b1a9fb6fbcb5c25288c55e8f5c11e369937",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-w00t-beta20-v1"
+ },
+ "sha256": "1a627a96a23c3baf0dd4bc0050b7378852515684b3337f0350c3b66306773d53",
+ "size": 188413650
+}

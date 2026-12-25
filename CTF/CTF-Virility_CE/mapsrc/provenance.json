@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 2295,
+  "bundle_files": 381,
+  "exports": 10371,
+  "external_packages": 22,
+  "materials": 62
+ },
+ "exported_utc": "2026-12-25T05:44:47Z",
+ "map": "CTF-Virility_CE",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "6c7202b443dbf91ae02be3415bc476c2",
+  "name": "CTF-Virility_CE-WindowsNoEditor.pak",
+  "sha256": "557e15d048e8f7c81789d862168bd717d41064ce0d33e7387ec9771f2d126096"
+ },
+ "source_url": "https://utcustomcontent.com/version/2269/file",
+ "title": "Virility_CE",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

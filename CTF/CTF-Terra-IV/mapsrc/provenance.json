@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 750,
+  "bundle_files": 124,
+  "exports": 4404,
+  "external_packages": 58,
+  "materials": 33
+ },
+ "exported_utc": "2026-12-25T05:39:07Z",
+ "map": "CTF-Terra-IV",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "fce1778d627b6705f266269afd2a4170",
+  "name": "CTF-Terra-IV-WindowsNoEditor.pak",
+  "sha256": "cc00380665b3df8ad3392dca9c1aeefb704a8f485164269a363cd96a38497e15"
+ },
+ "source_url": "https://utcustomcontent.com/version/6075/file",
+ "title": "CTF-Terra-IV",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "HumanoidArchitecture_Bases_bas05bHA_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/HumanoidArchitecture_Bases_bas05bHA_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/HumanoidArchitecture_Bases_bas05bHA.HumanoidArchitecture_Bases_bas05bHA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "HumanoidArchitecture_Bases_bas05bHA_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic Multi",
+          "ParameterValue": 0.742202,
+          "ExpressionGUID": "4D4100B1-4589B692-E634BEBB-DFAABC7A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'HumanoidArchitecture_Bases_bas05bHA'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/HumanoidArchitecture_Bases_bas05bHA.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Color",
+          "ParameterValue": {
+            "R": 0.229358,
+            "G": 0.211009,
+            "B": 0.568807,
+            "A": 0.0,
+            "Hex": "847FC7"
+          },
+          "ExpressionGUID": "9A2D1559-4194148A-F3F85A98-17C62B28"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseNormalTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "B13212994706A2BB7EC2799FE8E4BA06"
+      }
+    ],
+    "componentMasks": []
+  }
+}

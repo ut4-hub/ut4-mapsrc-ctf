@@ -1,0 +1,13 @@
+{
+ "file": "CTF-UnrealSprinta-beta21.mapsrc-bundle.tar.gz",
+ "files": 155,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f4adc2dd2b2b61ecb8aa293963ca70dbfd3705520795f6bc9f75ee9a0286609f",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-unrealsprinta-beta21-v1"
+ },
+ "sha256": "d4d2d66b334de76564fc2547afae167ddec7f65b545436c35361a0d474c51075",
+ "size": 156894667
+}

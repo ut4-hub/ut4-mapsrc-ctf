@@ -1,0 +1,62 @@
+{
+  "name": "M_VertPaint_CastleFloor_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_CastleFloor_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_VertPaint_CastleFloor_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_VertPaint_CastleFloor'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_CastleFloor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "GrassTiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "686FFA56-40CA0704-A95E80B9-8E2018E5"
+        },
+        {
+          "ParameterName": "Stone Heightmap Multi",
+          "ParameterValue": 2.876945,
+          "ExpressionGUID": "503E85BB-44841B5B-43DB7A8A-697EEBEE"
+        },
+        {
+          "ParameterName": "Stone01_Roughness_MIN",
+          "ParameterValue": -0.73,
+          "ExpressionGUID": "DC2164E2-4CCDBE03-CAC912A1-9CB8977A"
+        },
+        {
+          "ParameterName": "Stone01_RoughnessMAX",
+          "ParameterValue": 0.013394,
+          "ExpressionGUID": "727230CF-4B8DA527-F7C5A68F-FE9A6318"
+        },
+        {
+          "ParameterName": "StoneBlendSharpness",
+          "ParameterValue": -0.701299,
+          "ExpressionGUID": "5747448B-49CB21CD-C432FE9C-D1E7498A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "F521266E-4A9E7C00-49D26EA2-AB0DDF0F"
+        }
+      ]
+    }
+  }
+}

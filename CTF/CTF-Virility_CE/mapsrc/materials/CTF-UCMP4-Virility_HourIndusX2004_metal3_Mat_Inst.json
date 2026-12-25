@@ -1,0 +1,51 @@
+{
+  "name": "CTF-UCMP4-Virility_HourIndusX2004_metal3_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_HourIndusX2004_metal3_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_HourIndusX2004_metal3.CTF-UCMP4-Virility_HourIndusX2004_metal3"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CTF-UCMP4-Virility_HourIndusX2004_metal3_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desauration",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0C78C198-42BDAC43-BBC795BA-9D9780B7"
+        },
+        {
+          "ParameterName": "Metallic Multi",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "4D4100B1-4589B692-E634BEBB-DFAABC7A"
+        },
+        {
+          "ParameterName": "Specular Mult",
+          "ParameterValue": 0.04,
+          "ExpressionGUID": "ACFAD422-40F94B57-5AD15095-D836C001"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-UCMP4-Virility_HourIndusX2004_metal3'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-UCMP4-Virility-UT2004/CTF-UCMP4-Virility_HourIndusX2004_metal3.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  }
+}
