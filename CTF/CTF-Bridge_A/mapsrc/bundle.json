@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Bridge_A.mapsrc-bundle.tar.gz",
+ "files": 65,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a98062d7d0e5b05133d682ca2638468fad8c20b43087358ec4484eb3faf5fc91",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-bridge_a-v1"
+ },
+ "sha256": "0f91d18854f56a45c5565db5bd65b7089ec1a4436ad3095459d6480ad4fcec8b",
+ "size": 42565020
+}

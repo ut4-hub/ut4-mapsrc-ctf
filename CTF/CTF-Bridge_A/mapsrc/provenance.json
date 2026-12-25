@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "pajamaman992",
+ "counts": {
+  "actors": 719,
+  "bundle_files": 65,
+  "exports": 5996,
+  "external_packages": 48,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-25T05:12:02Z",
+ "map": "CTF-Bridge_A",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "43e078e384a97006ec4e8eac51901f4c",
+  "name": "CTF-Bridge_A-WindowsNoEditor.pak",
+  "sha256": "dfb5b84754c20495cc998b3e7c67239d23bae9784cb1669b9a338e74ef7264a7"
+ },
+ "source_url": "https://utcustomcontent.com/version/1648/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}
