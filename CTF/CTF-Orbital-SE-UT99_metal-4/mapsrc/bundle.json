@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Orbital-SE-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 165,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:750dd733a7fc66dc43516e30a3dda4e460641543ce47559424874e3138c4298d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-orbital-se-ut99_metal-4-v1"
+ },
+ "sha256": "4ee8f11a511911e386c749ac3a37cebca742af54af411abc3007d9fc3dc27574",
+ "size": 20882285
+}

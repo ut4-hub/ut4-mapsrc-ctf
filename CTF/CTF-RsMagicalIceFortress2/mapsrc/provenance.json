@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "FrankTheTank",
+ "counts": {
+  "actors": 159,
+  "bundle_files": 28,
+  "exports": 685,
+  "external_packages": 14,
+  "materials": 3
+ },
+ "exported_utc": "2026-12-24T06:01:07Z",
+ "map": "CTF-RsMagicalIceFortress2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a99ff1496b5bf83822dde6ddcd3c0161",
+  "name": "CTF-RsMagicalIceFortress2-WindowsNoEditor.pak",
+  "sha256": "fcf42305d3dacf26e42eb9bdc9dc36df734a8f184331aa27afa89e3cee8d0491"
+ },
+ "source_url": "https://utcustomcontent.com/version/4287/file",
+ "title": "R's Magical Ice Fortress",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-NovemberCE-Xaer0__utcc1268.mapsrc-bundle.tar.gz",
+ "files": 105,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:17ad301012a8d264bcab6d40c4a2795998bec10f5f089578a43fbed33eba0348",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-novemberce-xaer0__utcc1268-v1"
+ },
+ "sha256": "86afe8f204b13435d54f5f43597ae1b462db2460a67b24edf435e347f5195bad",
+ "size": 98014787
+}

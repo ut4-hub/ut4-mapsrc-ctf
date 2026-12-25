@@ -1,0 +1,43 @@
+{
+  "name": "JWSky_sky_HAZE_Mat",
+  "target": "/Game/UT99/JWSky_sky_HAZE_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/JWSky_sky_HAZE.JWSky_sky_HAZE"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "JWSky_sky_HAZE_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JWSky_sky_HAZE_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/JWSky_sky_HAZE_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F5143E8C-4C7446CC-1FC2A898-37E4F6B0"
+    }
+  }
+}

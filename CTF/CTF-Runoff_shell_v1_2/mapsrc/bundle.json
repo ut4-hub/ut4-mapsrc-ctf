@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Runoff_shell_v1_2.mapsrc-bundle.tar.gz",
+ "files": 121,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a12b9054513528c9c3260bdbc247df589934e8b09823253a5be5d0a867a3c717",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-runoff_shell_v1_2-v1"
+ },
+ "sha256": "93c6e4ad537ba3eb6958a3ac111c37d55aa5cecfeba19fe7df914b0ee6cbb2bb",
+ "size": 22353468
+}

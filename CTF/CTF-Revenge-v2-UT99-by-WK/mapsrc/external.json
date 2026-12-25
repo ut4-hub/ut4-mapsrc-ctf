@@ -1,0 +1,15 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Generic_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Lift/Meshes/SM_GenericLift"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Effects/Atmos/Flares/Particles/P_LensFlare"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Glass_E"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/M_WR_Glass_Master"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/SM_Sheet_500"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ThighPads"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagBase_BLUE"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

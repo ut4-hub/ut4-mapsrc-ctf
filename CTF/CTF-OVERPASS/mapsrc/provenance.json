@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 399,
+  "bundle_files": 86,
+  "exports": 23508,
+  "external_packages": 28,
+  "materials": 8
+ },
+ "exported_utc": "2026-12-24T05:59:43Z",
+ "map": "CTF-OVERPASS",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0853ed6d950b20b589e83df8bcedb9fe",
+  "name": "CTF-OVERPASS-WindowsNoEditor.pak",
+  "sha256": "cac19cd1f5ff5fd20ddb3182cc11bd9d896a5e5dc07c3958bc10519f044c1ba2"
+ },
+ "source_url": "https://utcustomcontent.com/version/3914/file",
+ "title": "OVERPASS",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

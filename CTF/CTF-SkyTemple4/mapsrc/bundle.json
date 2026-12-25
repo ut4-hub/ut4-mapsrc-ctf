@@ -1,0 +1,13 @@
+{
+ "file": "CTF-SkyTemple4.mapsrc-bundle.tar.gz",
+ "files": 55,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:46c12a50e20aff7f97cf7014b9610e7d3e5270bc2f19c6b39eed2a6afa33ab2c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-skytemple4-v1"
+ },
+ "sha256": "ec061250272f65ba62473abb50d5247237b7565ab37f6d8547fb26c74fc1f5aa",
+ "size": 6783356
+}

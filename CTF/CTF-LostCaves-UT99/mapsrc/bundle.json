@@ -1,0 +1,13 @@
+{
+ "file": "CTF-LostCaves-UT99.mapsrc-bundle.tar.gz",
+ "files": 55,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a82565dbed2b18fab2076fbd2da4b3868622df1cc7dfb2ea3517f7fa5b194193",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-lostcaves-ut99-v1"
+ },
+ "sha256": "90e0364af1141740754135b4f95468c19f114b5fc069e8b5f6369dfb929d7a10",
+ "size": 2827423
+}

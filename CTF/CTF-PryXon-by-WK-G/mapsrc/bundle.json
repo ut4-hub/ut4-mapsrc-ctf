@@ -1,0 +1,13 @@
+{
+ "file": "CTF-PryXon-by-WK-G.mapsrc-bundle.tar.gz",
+ "files": 157,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:9fb9705f24a4f3abe29e4094a73ec7f14a8f7d0b2c070b7f59b390d2fa5d7a90",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-pryxon-by-wk-g-v1"
+ },
+ "sha256": "34c9f051239b742a016751a75498164214326602fa2abd994cf6b758d85c0694",
+ "size": 7410445
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Relic_Final_Iteration2.mapsrc-bundle.tar.gz",
+ "files": 34,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a97483834a858ec50746a5b7a8e8ea0dcefa2e5eb8a628296d7bdf100930adc5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-relic_final_iteration2-v1"
+ },
+ "sha256": "ecc72866bad788769dbdd480dd6a87aa0221ec8afb3f0e48783ceca8398b9018",
+ "size": 25218384
+}

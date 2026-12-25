@@ -1,0 +1,53 @@
+{
+  "name": "LightEmissiveMat_Inst",
+  "target": "/Game/UT99/Lucius/LightEmissiveMat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "LightEmissiveMat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'LightEmissiveMat'",
+        "ObjectPath": "UnrealTournament/Content/UT99/Lucius/LightEmissiveMat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive_Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "9CA4B694-449038AA-4D67B6B8-2D5269F2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "AE6D2C4A-466018B1-6099788B-DFC2AE25"
+        },
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "4C3EB3F1-45C53FA1-313AF990-B71A0FCC"
+        }
+      ]
+    }
+  }
+}

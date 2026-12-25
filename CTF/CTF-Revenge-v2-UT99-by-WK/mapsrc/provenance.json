@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Waterkater",
+ "counts": {
+  "actors": 767,
+  "bundle_files": 141,
+  "exports": 1895,
+  "external_packages": 11,
+  "materials": 57
+ },
+ "exported_utc": "2026-12-25T04:59:09Z",
+ "map": "CTF-Revenge-v2-UT99-by-WK",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f5fd96c92770a20f675a3d9b4f5ae37e",
+  "name": "CTF-Revenge-v2-UT99-by-WK-WindowsNoEditor.pak",
+  "sha256": "87702863ada6ec71d06461a88b04f99ca3a06bce3ebc90c407c75f9f73f0ba12"
+ },
+ "source_url": "https://utcustomcontent.com/version/1370/file",
+ "title": "Revenge",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Nitro",
+ "counts": {
+  "actors": 279,
+  "bundle_files": 91,
+  "exports": 1033,
+  "external_packages": 17,
+  "materials": 32
+ },
+ "exported_utc": "2026-12-24T06:00:28Z",
+ "map": "CTF-PryXon-v02",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f0434e5101100421930367405dc143b9",
+  "name": "CTF-PryXon-v02-WindowsNoEditor.pak",
+  "sha256": "866a98b0db0146a8317bdbcf7949ab40d71c992b2c40fd3102a6d74b083424b9"
+ },
+ "source_url": "https://utcustomcontent.com/version/8067/file",
+ "title": "CTF-Pryxon-v02",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

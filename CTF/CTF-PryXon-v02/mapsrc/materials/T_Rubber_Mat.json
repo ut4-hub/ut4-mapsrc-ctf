@@ -1,0 +1,64 @@
+{
+  "name": "T_Rubber_Mat",
+  "target": "/Game/RestrictedAssets/Textures/T_Rubber_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Rubber_D.T_Rubber_D",
+    "/Game/RestrictedAssets/Textures/T_Rubber_N.T_Rubber_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Rubber_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Rubber_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Rubber_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Rubber_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Rubber_Mat.2"
+        }
+      ],
+      "StateId": "EA0F76EF-4990C3A6-A1292F87-328241B1"
+    }
+  }
+}

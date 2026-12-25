@@ -1,0 +1,47 @@
+{
+  "name": "RedGlow2",
+  "target": "/Game/_CTF-Sanctum/RedGlow2",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "RedGlow2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RedGlow2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_CTF-Sanctum/RedGlow2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RedGlow2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_CTF-Sanctum/RedGlow2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F7C4A333-4808F5D6-B3BF0895-119BD313"
+    }
+  }
+}

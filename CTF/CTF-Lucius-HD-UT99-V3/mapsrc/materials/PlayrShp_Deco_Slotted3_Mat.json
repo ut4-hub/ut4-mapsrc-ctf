@@ -1,0 +1,106 @@
+{
+  "name": "PlayrShp_Deco_Slotted3_Mat",
+  "target": "/Game/UT99/PlayrShp_Deco_Slotted3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/PlayrShp_Deco_Slotted3.PlayrShp_Deco_Slotted3",
+    "/Game/UT99/PlayrShp_Deco_Slotted3_n.PlayrShp_Deco_Slotted3_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PlayrShp_Deco_Slotted3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_34",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlayrShp_Deco_Slotted3_Mat:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/UT99/PlayrShp_Deco_Slotted3_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlayrShp_Deco_Slotted3_Mat:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/UT99/PlayrShp_Deco_Slotted3_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "24A6CA46-4D0A1CCB-73C8EA9B-D6F15ADE"
+    }
+  }
+}

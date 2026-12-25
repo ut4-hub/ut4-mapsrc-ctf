@@ -1,0 +1,13 @@
+{
+ "file": "CTF-SpaceLego-beta8.mapsrc-bundle.tar.gz",
+ "files": 86,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:16c8928c2ae679e7892be9fdec3ed714fdd130f527d04568225e7b026c8c7e4d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-spacelego-beta8-v1"
+ },
+ "sha256": "ac72f1086240d4d9eac3d1238e341eacad292bf0edc730626aaa6bee15f3b58f",
+ "size": 44831520
+}

@@ -1,0 +1,40 @@
+{
+  "name": "T_Leather_Mat",
+  "target": "/Game/RestrictedAssets/Textures/T_Leather_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Leather_N.T_Leather_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Leather_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Leather_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Leather_Mat.1"
+        }
+      ],
+      "StateId": "634CD5EC-4EFE4F87-31BDF4A8-5D83C55B"
+    }
+  }
+}

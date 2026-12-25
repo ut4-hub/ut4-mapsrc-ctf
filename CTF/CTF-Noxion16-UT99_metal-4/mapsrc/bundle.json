@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Noxion16-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 181,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:70cbef9916fb215a822bd8a7885ee83aeac29e451cd2185fb2fb39c93a7c4535",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-noxion16-ut99_metal-4-v1"
+ },
+ "sha256": "f6272f8d7ab9dad606754803103be40f2c43d088d7cb4b818627c18a1ce3463a",
+ "size": 15594409
+}

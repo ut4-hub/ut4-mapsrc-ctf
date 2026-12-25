@@ -1,0 +1,42 @@
+{
+  "name": "CTF_PlayrShp_AJW_Wal2_Mat",
+  "target": "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/CTF_PlayrShp_AJW_Wal2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/CTF_PlayrShp_AJW_Wal2.CTF_PlayrShp_AJW_Wal2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF_PlayrShp_AJW_Wal2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF_PlayrShp_AJW_Wal2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-PryXon-SA-RE3-UT99/Textures/CTF_PlayrShp_AJW_Wal2_Mat.1"
+        }
+      ],
+      "StateId": "A408420E-4FE93577-B94FECB4-7CB08A5B"
+    }
+  }
+}

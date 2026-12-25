@@ -1,0 +1,13 @@
+{
+ "file": "CTF-ObsidianRuins.mapsrc-bundle.tar.gz",
+ "files": 83,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:efbced367f00b173dc8768fbe4d3137c46ca0e4071405379a93509ec7a10b3a6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-obsidianruins-v1"
+ },
+ "sha256": "bb1a5bd1c1b696c1faceeb397d40ff57ebd3413e74e34b1456d299bc19fbc262",
+ "size": 14714063
+}

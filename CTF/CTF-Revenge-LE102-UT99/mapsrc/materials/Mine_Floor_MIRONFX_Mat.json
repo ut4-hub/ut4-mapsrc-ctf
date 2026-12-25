@@ -1,0 +1,43 @@
+{
+  "name": "Mine_Floor_MIRONFX_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Mine_Floor_MIRONFX_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Mine_Floor_MIRONFX.Mine_Floor_MIRONFX"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mine_Floor_MIRONFX_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mine_Floor_MIRONFX_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Mine_Floor_MIRONFX_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E79F8231-41A6D987-4E4F5797-19630C14"
+    }
+  }
+}

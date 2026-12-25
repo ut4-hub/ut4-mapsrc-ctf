@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Nucleus-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 74,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e5de862e0cd79ba5eef718585ebd9aabe00da0fd843ff5deafd971b0a9a401a1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-nucleus-ut99_metal-4-v1"
+ },
+ "sha256": "e23c6f94ec76594ee5aadf5927356b5306211dd9a3250fd009c5bb2dc1bfcf4d",
+ "size": 9229350
+}

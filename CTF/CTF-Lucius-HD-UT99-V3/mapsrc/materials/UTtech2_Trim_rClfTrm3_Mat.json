@@ -1,0 +1,43 @@
+{
+  "name": "UTtech2_Trim_rClfTrm3_Mat",
+  "target": "/Game/UT99/UTtech2_Trim_rClfTrm3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/UTtech2_Trim_rClfTrm3.UTtech2_Trim_rClfTrm3"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTtech2_Trim_rClfTrm3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech2_Trim_rClfTrm3_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/UTtech2_Trim_rClfTrm3_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D5CF2786-4D420B3E-89DAB589-333DB08D"
+    }
+  }
+}

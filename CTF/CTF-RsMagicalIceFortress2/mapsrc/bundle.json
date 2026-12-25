@@ -1,0 +1,13 @@
+{
+ "file": "CTF-RsMagicalIceFortress2.mapsrc-bundle.tar.gz",
+ "files": 28,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c7ebb7d15b174214e20f5855d4b8393b37a0263a68ad75e7c04fa8a6e05abc1b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-rsmagicalicefortress2-v1"
+ },
+ "sha256": "eb1ec361c697e8df1572dfcc9bdae352e161c46a5fce021a3607fa3b12e31299",
+ "size": 13397180
+}

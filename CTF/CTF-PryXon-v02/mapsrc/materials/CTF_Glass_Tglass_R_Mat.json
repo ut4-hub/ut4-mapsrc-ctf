@@ -1,0 +1,42 @@
+{
+  "name": "CTF_Glass_Tglass_R_Mat",
+  "target": "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/CTF_Glass_Tglass_R_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/CTF_Glass_Tglass_R.CTF_Glass_Tglass_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF_Glass_Tglass_R_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF_Glass_Tglass_R_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-PryXon-SA-RE3-UT99/Textures/CTF_Glass_Tglass_R_Mat.1"
+        }
+      ],
+      "StateId": "6DB24B8B-4C46D8DF-3CA0939B-AB4A14FB"
+    }
+  }
+}

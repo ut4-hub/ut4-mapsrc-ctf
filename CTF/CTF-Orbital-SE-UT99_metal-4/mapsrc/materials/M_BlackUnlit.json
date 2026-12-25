@@ -1,0 +1,17 @@
+{
+  "name": "M_BlackUnlit",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Orbital-UT99/M_BlackUnlit",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BlackUnlit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E935E5ED-4C9AD7CC-6C15A29F-EB33EDEC"
+    }
+  }
+}

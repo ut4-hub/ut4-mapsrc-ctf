@@ -1,0 +1,42 @@
+{
+  "name": "T_Metal_02_Mat",
+  "target": "/Game/RestrictedAssets/Textures/T_Metal_02_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Metal_02_D.T_Metal_02_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Metal_02_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Metal_02_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Metal_02_Mat.1"
+        }
+      ],
+      "StateId": "A317E00D-453D5793-9D58CCBB-16C8DEFE"
+    }
+  }
+}

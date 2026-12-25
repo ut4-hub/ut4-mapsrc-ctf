@@ -1,0 +1,43 @@
+{
+  "name": "PlayrShp_Deco_pHullD2a_Mat",
+  "target": "/Game/UT99/PlayrShp_Deco_pHullD2a_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/PlayrShp_Deco_pHullD2a.PlayrShp_Deco_pHullD2a"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PlayrShp_Deco_pHullD2a_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlayrShp_Deco_pHullD2a_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/PlayrShp_Deco_pHullD2a_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BDC85DDF-4721EF6B-22EC0889-4E98C781"
+    }
+  }
+}

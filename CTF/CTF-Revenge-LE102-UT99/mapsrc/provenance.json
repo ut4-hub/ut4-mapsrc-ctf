@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "firebird",
+ "counts": {
+  "actors": 869,
+  "bundle_files": 178,
+  "exports": 3384,
+  "external_packages": 24,
+  "materials": 61
+ },
+ "exported_utc": "2026-12-25T04:59:06Z",
+ "map": "CTF-Revenge-LE102-UT99",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "35840533dd9d72128512a9916b320fc8",
+  "name": "CTF-Revenge-LE102-UT99-WindowsNoEditor.pak",
+  "sha256": "dcc3e1cff74438ab9be02a2379792dbcd50d6517d1aea6c86f1072e809192b54"
+ },
+ "source_url": "https://utcustomcontent.com/version/621/file",
+ "title": "CTF-Revenge-UT99",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

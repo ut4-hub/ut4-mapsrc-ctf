@@ -1,0 +1,32 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/EditorMeshes/MatineeCam_SM"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Generic_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Effects/Atmos/Flares/Particles/P_LensFlare"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/MI_HDR_Sky_BT"},
+  {"class":"TextureCube","path":"/Game/RestrictedAssets/Environments/Liandri/Textures/T_Dark_Sky_RK"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Glass"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_Chest"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ThighPads"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Powerups/BP_UDamage"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Flak/BP_FlakCannon"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/LinkGun/BP_LinkGun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Minigun/BP_Minigun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/RocketLauncher/BP_RocketLauncher"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/ShockRifle/ShockRifle"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Sniper/BP_Sniper"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"SoundCue","path":"/Game/UT99/AmbModern_Looping_hum1_Cue"},
+  {"class":"SoundCue","path":"/Game/UT99/AmbModern_Looping_hum60_Cue"},
+  {"class":"SoundCue","path":"/Game/UT99/AmbModern_Looping_machine2_Cue"},
+  {"class":"SoundCue","path":"/Game/UT99/AmbModern_Looping_wpipes4_Cue"},
+  {"class":"SoundCue","path":"/Game/UT99/DoorsMod_General_md6end_Cue"},
+  {"class":"SoundCue","path":"/Game/UT99/DoorsMod_General_md6loop_Cue"},
+  {"class":"SoundCue","path":"/Game/UT99/DoorsMod_General_md6start_Cue"},
+  {"class":"TextureRenderTargetCube","path":"/Game/UT99/Lucius/NewTextureRenderTargetCube"},
+  {"class":"SoundWave","path":"/Game/UT99/Music/Run_Run"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CTF-PythonTass.mapsrc-bundle.tar.gz",
+ "files": 58,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:9f6e7492c8368ca6384056d7c0c18da90bdef8a0d5987b6a276874b7f5e9d535",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-pythontass-v1"
+ },
+ "sha256": "275f85fac1b901817aaf52c4a902c89c40d9d77f0f8bc528ac276291aa99a523",
+ "size": 13023876
+}

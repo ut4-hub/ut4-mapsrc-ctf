@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Revenge-LE102-UT99.mapsrc-bundle.tar.gz",
+ "files": 178,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bf219adeec9c2c700edc606e912a8dc84fba3321acc5b83012a3c2f8214ea736",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-revenge-le102-ut99-v1"
+ },
+ "sha256": "479f5147ee32ebad07126a7866c5dd0883033b0d0938912239ffb31805fe32b6",
+ "size": 12480909
+}

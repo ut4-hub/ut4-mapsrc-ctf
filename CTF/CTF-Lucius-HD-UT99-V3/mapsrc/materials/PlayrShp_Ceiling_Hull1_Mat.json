@@ -1,0 +1,43 @@
+{
+  "name": "PlayrShp_Ceiling_Hull1_Mat",
+  "target": "/Game/UT99/PlayrShp_Ceiling_Hull1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/PlayrShp_Ceiling_Hull1.PlayrShp_Ceiling_Hull1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PlayrShp_Ceiling_Hull1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlayrShp_Ceiling_Hull1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/PlayrShp_Ceiling_Hull1_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "04CF7E07-4AFE5E74-D0DCDABB-74223E4D"
+    }
+  }
+}

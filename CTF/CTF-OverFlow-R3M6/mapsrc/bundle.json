@@ -1,0 +1,13 @@
+{
+ "file": "CTF-OverFlow-R3M6.mapsrc-bundle.tar.gz",
+ "files": 46,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cfe5f0c26c068915f64867e412418fee8af76be3b141834bdb9b10ef14cb3321",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-overflow-r3m6-v1"
+ },
+ "sha256": "bbd417f39db19b0695254be495e4b110f99d5b3d13a8e6e8fc7c3104ddde1695",
+ "size": 21773238
+}

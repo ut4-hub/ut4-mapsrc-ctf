@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "supsun",
+ "counts": {
+  "actors": 385,
+  "bundle_files": 200,
+  "exports": 1325,
+  "external_packages": 17,
+  "materials": 46
+ },
+ "exported_utc": "2026-12-25T04:59:00Z",
+ "map": "CTF-Ranel-JE-v4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f41d34c6d390fecd8ccd513473edee71",
+  "name": "CTF-Ranel-JE-v4-WindowsNoEditor.pak",
+  "sha256": "22c4670326832c1f2fe5ad6657f7ab5f1eaad79a9d8542ab30c2ccbecf45b431"
+ },
+ "source_url": "https://utcustomcontent.com/version/1373/file",
+ "title": "CTF-Ranel-JE-v4",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

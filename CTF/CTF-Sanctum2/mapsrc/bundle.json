@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Sanctum2.mapsrc-bundle.tar.gz",
+ "files": 155,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c38355c43718932ddb9427f33a5b4698edc3d3e582e59d567ed2796e9b3ab757",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-sanctum2-v1"
+ },
+ "sha256": "6d656e190b4c723345a36fe992e1bcf1002a4baa817e036f93c32a7bc7996534",
+ "size": 54118259
+}

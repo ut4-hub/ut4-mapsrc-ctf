@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "unrealxtx",
+ "counts": {
+  "actors": 502,
+  "bundle_files": 148,
+  "exports": 5450,
+  "external_packages": 28,
+  "materials": 49
+ },
+ "exported_utc": "2026-12-25T04:58:58Z",
+ "map": "CTF-Lucius-HD-UT99-V3",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f12afb23ff984ee12c16f7c7dda39fe8",
+  "name": "CTF-Lucius-HD-UT99-V3-WindowsNoEditor.pak",
+  "sha256": "1e7f47876ce1a16a75ce765a9a9f8967dc3fadb56aea721a43d92eeea39257a9"
+ },
+ "source_url": "https://utcustomcontent.com/version/5266/file",
+ "title": "Lucius-HD-UT99-V3",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

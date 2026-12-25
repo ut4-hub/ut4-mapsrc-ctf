@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Revenge-v2-UT99-by-WK.mapsrc-bundle.tar.gz",
+ "files": 141,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:8277fe9100cacce3fd12a2d2d4f4a76b3872a44fb86ab7ad798907339f27efeb",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-revenge-v2-ut99-by-wk-v1"
+ },
+ "sha256": "f376257c2dec87598fb147810119d8bbbcb490605e2457886c92f1286f882333",
+ "size": 13401597
+}

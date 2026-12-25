@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 134,
+  "bundle_files": 47,
+  "exports": 6489,
+  "external_packages": 24,
+  "materials": 1
+ },
+ "exported_utc": "2026-12-24T05:59:23Z",
+ "map": "CTF-NodemapWeek7-1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7b2bc69a39facfb83b8ee7bca7e18d82",
+  "name": "CTF-NodemapWeek7-1-WindowsNoEditor.pak",
+  "sha256": "2d4fcb3dfe2f58612ce9eb96f7b8ee1092e1aeee6e85d4225ba512c7df7ae69c"
+ },
+ "source_url": "https://utcustomcontent.com/version/3853/file",
+ "title": "CTF-Nodemap",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

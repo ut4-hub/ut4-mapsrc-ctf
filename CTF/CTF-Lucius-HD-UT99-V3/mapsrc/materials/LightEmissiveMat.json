@@ -1,0 +1,117 @@
+{
+  "name": "LightEmissiveMat",
+  "target": "/Game/UT99/Lucius/LightEmissiveMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/UTtech1_Light_Xlight2.UTtech1_Light_Xlight2",
+    "/Game/UT99/UTtech1_Light_Xlight2_n.UTtech1_Light_Xlight2_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LightEmissiveMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'LightEmissiveMat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Lucius/LightEmissiveMat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LightEmissiveMat:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Lucius/LightEmissiveMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LightEmissiveMat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Lucius/LightEmissiveMat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'LightEmissiveMat:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Lucius/LightEmissiveMat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LightEmissiveMat:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Lucius/LightEmissiveMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LightEmissiveMat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Lucius/LightEmissiveMat.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3B1F7185-4407B420-EF4CCC8C-DFBE9847"
+    }
+  }
+}

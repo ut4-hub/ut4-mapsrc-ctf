@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 243,
+  "bundle_files": 34,
+  "exports": 8075,
+  "external_packages": 29,
+  "materials": 13
+ },
+ "exported_utc": "2026-12-25T04:08:35Z",
+ "map": "CTF-Relic_Final_Iteration2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "fb1491edccca7c6fbda48db1aa1af355",
+  "name": "CTF-Relic_Final_Iteration2-WindowsNoEditor.pak",
+  "sha256": "0939c6eec96479dab20eb45631ac72f8af487757d60a3c3648fece121e73e295"
+ },
+ "source_url": "https://utcustomcontent.com/version/3882/file",
+ "title": "CTF-Relic ",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "fdc444a",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

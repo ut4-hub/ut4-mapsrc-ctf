@@ -1,0 +1,13 @@
+{
+ "file": "CTF-November-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 177,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7e7642a010a4ff66dc0b89ff547321d04583f6e1fa3958a4ce99f542db106f2d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-november-ut99_metal-4-v1"
+ },
+ "sha256": "efa2cd884bd5ac83ffc39fb398deb3c20f640e47e8783c63d98bfc6964dd843d",
+ "size": 15612111
+}

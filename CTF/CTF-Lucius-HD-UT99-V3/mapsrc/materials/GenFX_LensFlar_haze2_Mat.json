@@ -1,0 +1,43 @@
+{
+  "name": "GenFX_LensFlar_haze2_Mat",
+  "target": "/Game/UT99/GenFX_LensFlar_haze2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/GenFX_LensFlar_haze2.GenFX_LensFlar_haze2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenFX_LensFlar_haze2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenFX_LensFlar_haze2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/GenFX_LensFlar_haze2_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6A3653C8-4867A689-66CC0794-DDBEB03E"
+    }
+  }
+}

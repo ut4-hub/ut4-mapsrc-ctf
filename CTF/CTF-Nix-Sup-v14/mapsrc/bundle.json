@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Nix-Sup-v14.mapsrc-bundle.tar.gz",
+ "files": 145,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:3e3b6178ded2bed84a5eee7a8fac8782fd1b1a349108a2d70336b9e1e432cdac",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-nix-sup-v14-v1"
+ },
+ "sha256": "4604a9cfe26876e2f80323f30061fbedba3f77393c0ec6176a13d1d9699a9fca",
+ "size": 51215576
+}

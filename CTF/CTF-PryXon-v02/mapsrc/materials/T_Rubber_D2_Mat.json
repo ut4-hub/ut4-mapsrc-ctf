@@ -1,0 +1,42 @@
+{
+  "name": "T_Rubber_D2_Mat",
+  "target": "/Game/RestrictedAssets/Textures/T_Rubber_D2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Rubber_D2.T_Rubber_D2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Rubber_D2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Rubber_D2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Rubber_D2_Mat.1"
+        }
+      ],
+      "StateId": "8FA458C3-49247A6A-8F3F37B2-3992C175"
+    }
+  }
+}

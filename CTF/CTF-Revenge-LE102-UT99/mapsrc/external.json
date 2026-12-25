@@ -1,0 +1,28 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Generic_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Effects/Atmos/Flares/Particles/P_LensFlare"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/AmbCity_Looping_Ambr02a"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/AmbOutside_Looping_wind21"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Ambancient_Looping_trickle1"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Ambmodern_Looping_boiler2"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Ambmodern_Looping_fan3"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Ambmodern_Looping_hum31"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Maps/WIP/CTF-Revenge-LE102-UT99/Ambmodern_Looping_machine9"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_Chest"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ShieldBelt"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ThighPads"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Powerups/BP_UDamage"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Flak/BP_FlakCannon"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/LinkGun/BP_LinkGun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Minigun/BP_Minigun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/RocketLauncher/BP_RocketLauncher"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/ShockRifle/ShockRifle"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Sniper/BP_Sniper"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

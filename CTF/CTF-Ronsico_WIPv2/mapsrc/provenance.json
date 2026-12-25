@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 418,
+  "bundle_files": 81,
+  "exports": 1569,
+  "external_packages": 72,
+  "materials": 10
+ },
+ "exported_utc": "2026-12-24T06:01:06Z",
+ "map": "CTF-Ronsico_WIPv2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "221211f40acec2b0caa232aecef29285",
+  "name": "CTF-Ronsico_WIPv2-WindowsNoEditor.pak",
+  "sha256": "ed046cf9d545e1190fea755407e51e86a6aac58c300c14db058b32ff3266f20d"
+ },
+ "source_url": "https://utcustomcontent.com/version/939/file",
+ "title": "Ronsico",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

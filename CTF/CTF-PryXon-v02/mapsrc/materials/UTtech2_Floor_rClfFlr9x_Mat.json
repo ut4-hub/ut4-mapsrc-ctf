@@ -1,0 +1,42 @@
+{
+  "name": "UTtech2_Floor_rClfFlr9x_Mat",
+  "target": "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/UTtech2_Floor_rClfFlr9x_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/UTtech2_Floor_rClfFlr9x.UTtech2_Floor_rClfFlr9x"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTtech2_Floor_rClfFlr9x_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech2_Floor_rClfFlr9x_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-PryXon-SA-RE3-UT99/Textures/UTtech2_Floor_rClfFlr9x_Mat.1"
+        }
+      ],
+      "StateId": "82BEE89B-454036CD-2568E6B3-0B1E880C"
+    }
+  }
+}

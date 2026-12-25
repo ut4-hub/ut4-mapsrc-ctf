@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Lucius-HD-UT99-V3.mapsrc-bundle.tar.gz",
+ "files": 148,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:08273302e6c6183750470d4bfa1aeea8fcce237126352bd29bbe0071112dbf34",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-lucius-hd-ut99-v3-v1"
+ },
+ "sha256": "1e7008c8217a0f9dea8fee799217721d42ce36a0ebdfabc64e10b0ec65a4d5f0",
+ "size": 148011840
+}

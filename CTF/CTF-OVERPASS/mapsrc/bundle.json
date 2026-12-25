@@ -1,0 +1,13 @@
+{
+ "file": "CTF-OVERPASS.mapsrc-bundle.tar.gz",
+ "files": 86,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:179bb6a2fcf783d8de1a060104b6bea9282a9c4ea308e6895b312da4473be2ae",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-overpass-v1"
+ },
+ "sha256": "7f2818d8a026cf021223882ba931dfbad5021e2c5345618304af513d20f73411",
+ "size": 10096441
+}

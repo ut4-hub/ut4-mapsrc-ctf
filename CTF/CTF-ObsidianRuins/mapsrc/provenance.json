@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 89,
+  "bundle_files": 83,
+  "exports": 7980,
+  "external_packages": 23,
+  "materials": 1
+ },
+ "exported_utc": "2026-12-24T05:59:56Z",
+ "map": "CTF-ObsidianRuins",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "e5547d079457d0ed7f44eb604e72b4f7",
+  "name": "CTF-ObsidianRuins-WindowsNoEditor.pak",
+  "sha256": "08e4d34e4849763a0e828b61897668329f9ff4502091af9aa3e0a7f2ec5e7b46"
+ },
+ "source_url": "https://utcustomcontent.com/version/3908/file",
+ "title": "CTF-ObsidianRuins",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

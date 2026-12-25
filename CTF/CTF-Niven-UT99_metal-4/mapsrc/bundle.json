@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Niven-UT99_metal-4.mapsrc-bundle.tar.gz",
+ "files": 202,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e52533891da6b9fc8470eb163b44d8543c04857fc2e464e586171cbfd82fa76d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-niven-ut99_metal-4-v1"
+ },
+ "sha256": "e042319d37cb80287a12856283cd48302a659ec7565d276caa91668760e84bee",
+ "size": 13314030
+}

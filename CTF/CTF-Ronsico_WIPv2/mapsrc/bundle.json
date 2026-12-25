@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Ronsico_WIPv2.mapsrc-bundle.tar.gz",
+ "files": 81,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:64a6ed8c3285da0b68dbbbe94d310db6a158ad18429c19b81954e35e4c2f56eb",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-ronsico_wipv2-v1"
+ },
+ "sha256": "32bd9ba2e496a88d9518914c56435bffa08167d72420040c6b2523ba318ad66d",
+ "size": 12256411
+}

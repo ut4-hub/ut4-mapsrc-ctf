@@ -1,0 +1,42 @@
+{
+  "name": "GenIn_Deco_vScr2_Mat",
+  "target": "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/GenIn_Deco_vScr2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-PryXon-SA-RE3-UT99/Textures/GenIn_Deco_vScr2.GenIn_Deco_vScr2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenIn_Deco_vScr2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenIn_Deco_vScr2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-PryXon-SA-RE3-UT99/Textures/GenIn_Deco_vScr2_Mat.1"
+        }
+      ],
+      "StateId": "2B40EB14-475DD576-470EB08A-0DF38346"
+    }
+  }
+}

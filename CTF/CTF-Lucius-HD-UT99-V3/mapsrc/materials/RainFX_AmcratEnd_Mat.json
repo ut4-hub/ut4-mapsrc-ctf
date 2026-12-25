@@ -1,0 +1,43 @@
+{
+  "name": "RainFX_AmcratEnd_Mat",
+  "target": "/Game/UT99/RainFX_AmcratEnd_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/RainFX_AmcratEnd.RainFX_AmcratEnd"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RainFX_AmcratEnd_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RainFX_AmcratEnd_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/RainFX_AmcratEnd_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2FFB8C94-43A42013-2F243580-5F5C8FFF"
+    }
+  }
+}

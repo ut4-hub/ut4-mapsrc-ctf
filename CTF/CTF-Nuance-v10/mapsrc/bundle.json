@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Nuance-v10.mapsrc-bundle.tar.gz",
+ "files": 146,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ef97e6dfa8f1080a019a31cd8bf31a90ccb40086e0cf07de73342f258964389a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-nuance-v10-v1"
+ },
+ "sha256": "8f6f5612b4387c3f6fe076490a92058b61ec1da7c53ff0c76bd713008fa1f134",
+ "size": 100678522
+}

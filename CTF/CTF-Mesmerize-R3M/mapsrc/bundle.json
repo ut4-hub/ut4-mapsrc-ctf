@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Mesmerize-R3M.mapsrc-bundle.tar.gz",
+ "files": 19,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bb02c61027402214f657720fbb4e755f7ba6592e067aa4b924ff4fc4561a3257",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-mesmerize-r3m-v1"
+ },
+ "sha256": "e29c4067b59eb1dc2d1ac6e698f02c89db88003661d925f0d96d62e577cc9ee6",
+ "size": 7514256
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 993,
+  "bundle_files": 165,
+  "exports": 5115,
+  "external_packages": 35,
+  "materials": 40
+ },
+ "exported_utc": "2026-12-24T06:00:01Z",
+ "map": "CTF-Orbital-SE-UT99_metal-4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "be6c378d38e42ec56715a3ab0a04391b",
+  "name": "CTF-Orbital-SE-UT99_metal-4-WindowsNoEditor.pak",
+  "sha256": "9fe2da430278ad15b35042429c7cbd5507239a8ead64caa5b3d1f0560b4d1c9f"
+ },
+ "source_url": "https://utcustomcontent.com/version/1266/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}
