@@ -1,0 +1,79 @@
+{
+  "name": "M_BaseDecals",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_BaseDecals",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiCity/Textures/T_BaseDecals01_MSK.T_BaseDecals01_MSK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BaseDecals",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseDecals:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_BaseDecals.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseDecals:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_BaseDecals.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "521D4220-4ED374EC-5CCB338C-6B91F2FF"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Shiptech_Bases_bas36CS_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Anfractuous2-UT2004/Shiptech_Bases_bas36CS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Anfractuous2-UT2004/Shiptech_Bases_bas36CS.Shiptech_Bases_bas36CS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Shiptech_Bases_bas36CS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech_Bases_bas36CS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Anfractuous2-UT2004/Shiptech_Bases_bas36CS_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "42E900E4-49247BA5-0784F5AD-B1862A61"
+    }
+  }
+}

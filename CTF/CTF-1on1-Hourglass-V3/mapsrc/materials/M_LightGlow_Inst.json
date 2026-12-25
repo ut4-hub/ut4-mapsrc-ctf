@@ -1,0 +1,37 @@
+{
+  "name": "M_LightGlow_Inst",
+  "target": "/Game/scifi_kitbash/materials/M_LightGlow_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LightGlow_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LightGlow'",
+        "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_LightGlow.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "color",
+          "ParameterValue": {
+            "R": 1.189015,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "4469C505-4E06D99A-B762F586-FE2A1C63"
+        }
+      ]
+    }
+  }
+}

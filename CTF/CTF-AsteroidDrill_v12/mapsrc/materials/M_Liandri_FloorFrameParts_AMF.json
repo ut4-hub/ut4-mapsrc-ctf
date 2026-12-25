@@ -1,0 +1,106 @@
+{
+  "name": "M_Liandri_FloorFrameParts_AMF",
+  "target": "/Game/RestrictedAssets/Maps/CTF-AstMinFacCustom/M_Liandri_FloorFrameParts_AMF",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_DoorFrameParts_M.T_Liandri_DoorFrameParts_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_DoorFrameParts_N.T_Liandri_DoorFrameParts_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_FloorFrameParts_AMF",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "56C76CE4-4BD4545C-AA0FF9A2-2368399E"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DoorFrameParts_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_DoorFrameParts_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DoorFrameParts_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_DoorFrameParts_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.147656,
+            "G": 0.142969,
+            "B": 0.15,
+            "A": 1.0,
+            "Hex": "6B6A6C"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.255,
+            "G": 0.241075,
+            "B": 0.21675,
+            "A": 1.0,
+            "Hex": "8A8780"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "EmissiveON-OFF",
+        "value": true,
+        "overridden": true,
+        "guid": "F0F7383943C6D09BB9DA74948FF27B78"
+      }
+    ],
+    "componentMasks": []
+  }
+}

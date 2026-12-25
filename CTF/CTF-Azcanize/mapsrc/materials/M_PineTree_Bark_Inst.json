@@ -1,0 +1,57 @@
+{
+  "name": "M_PineTree_Bark_Inst",
+  "target": "/Game/Azcanize/Materials/M_PineTree_Bark_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PineTree_Bark_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_PineTree_Bark'",
+        "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ScaleDetail",
+          "ParameterValue": 1.56482,
+          "ExpressionGUID": "9C127A57-4F9A2BDE-5C5FBAB2-CD0636CF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBark",
+          "ParameterValue": {
+            "R": 0.205,
+            "G": 0.205,
+            "B": 0.205,
+            "A": 1.0,
+            "Hex": "7D7D7D"
+          },
+          "ExpressionGUID": "14C81858-4E57C9A2-E723F5A4-EFC1D410"
+        },
+        {
+          "ParameterName": "ScaleProportion",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 2.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "A741B5FD-4DDC84FF-26D82BA7-052B091B"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "ShadingModel": "MSM_Subsurface"
+      }
+    }
+  }
+}

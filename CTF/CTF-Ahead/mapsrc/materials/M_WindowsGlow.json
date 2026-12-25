@@ -1,0 +1,53 @@
+{
+  "name": "M_WindowsGlow",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_WindowsGlow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiCity/Textures/T_BaseDecals01_MSK.T_BaseDecals01_MSK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WindowsGlow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowsGlow:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_WindowsGlow.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WindowsGlow:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_WindowsGlow.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WindowsGlow:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_WindowsGlow.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "003D266C-4709D66C-A5A071B0-B4D30AFA"
+    }
+  }
+}

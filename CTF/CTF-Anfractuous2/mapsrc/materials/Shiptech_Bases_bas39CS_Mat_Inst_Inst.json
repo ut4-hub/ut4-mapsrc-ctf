@@ -1,0 +1,76 @@
+{
+  "name": "Shiptech_Bases_bas39CS_Mat_Inst_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Bases_bas39CS_Mat_Inst_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Bases_bas39CS.Shiptech_Bases_bas39CS"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Shiptech_Bases_bas39CS_Mat_Inst_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Hardness",
+          "ParameterValue": 0.125,
+          "ExpressionGUID": "B8DAAF94-4746B7CC-ECD212A5-FD8F418E"
+        },
+        {
+          "ParameterName": "Min DistFade Alpha",
+          "ParameterValue": 0.275229,
+          "ExpressionGUID": "2E3365A0-43918825-B19692AB-758D9987"
+        },
+        {
+          "ParameterName": "Radius",
+          "ParameterValue": 9000.0,
+          "ExpressionGUID": "3DC74C47-4C91E6AC-F9AC93A9-3E3AFF47"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Shiptech_Bases_bas39CS'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Bases_bas39CS.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Solid Color to Fade To",
+          "ParameterValue": {
+            "R": 0.13,
+            "G": 0.13,
+            "B": 0.13,
+            "A": 1.0,
+            "Hex": "656565"
+          },
+          "ExpressionGUID": "7AFB2C72-41E48D26-F69A7AB4-EA778403"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Dist Fade",
+        "value": true,
+        "overridden": true,
+        "guid": "E441EB6A47990B2EF609F5BA4671C18E"
+      }
+    ],
+    "componentMasks": []
+  }
+}

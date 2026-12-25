@@ -1,0 +1,265 @@
+{
+  "name": "M_AzcanizeMASTER",
+  "target": "/Game/Azcanize/Materials/M_AzcanizeMASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4Brick_SharpBrown_pbr_Ambient_Occlusion.UE4Brick_SharpBrown_pbr_Ambient_Occlusion",
+    "/Game/Azcanize/Textures/UE4Brick_SharpBrown_pbr_Base_Color.UE4Brick_SharpBrown_pbr_Base_Color",
+    "/Game/Azcanize/Textures/UE4Brick_SharpBrown_pbr_Emissive.UE4Brick_SharpBrown_pbr_Emissive",
+    "/Game/Azcanize/Textures/UE4Brick_SharpBrown_pbr_Height.UE4Brick_SharpBrown_pbr_Height",
+    "/Game/Azcanize/Textures/UE4Brick_SharpBrown_pbr_Metallic.UE4Brick_SharpBrown_pbr_Metallic",
+    "/Game/Azcanize/Textures/UE4Brick_SharpBrown_pbr_Normal.UE4Brick_SharpBrown_pbr_Normal",
+    "/Game/Azcanize/Textures/UE4Brick_SharpBrown_pbr_Roughness.UE4Brick_SharpBrown_pbr_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_AzcanizeMASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 1056,
+      "EditorY": 336,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AzcanizeMASTER:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AzcanizeMASTER:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AzcanizeMASTER:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AzcanizeMASTER:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AzcanizeMASTER:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.17"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5C8DF99B-4251AAE6-464F29BC-A9C1EDEF"
+    }
+  }
+}

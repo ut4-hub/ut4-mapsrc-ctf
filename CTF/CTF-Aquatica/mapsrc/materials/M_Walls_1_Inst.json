@@ -1,0 +1,37 @@
+{
+  "name": "M_Walls_1_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Walls_1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Walls_1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Walls_1'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Walls_1"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.26,
+            "G": 0.26,
+            "B": 0.26,
+            "A": 1.0,
+            "Hex": "8B8B8B"
+          },
+          "ExpressionGUID": "DB15B406-4715D14F-856019BC-DADAFFA0"
+        }
+      ]
+    }
+  }
+}

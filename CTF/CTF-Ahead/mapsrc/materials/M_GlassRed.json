@@ -1,0 +1,47 @@
+{
+  "name": "M_GlassRed",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_GlassRed",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GlassRed",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass01'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_Glass01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "44E975E3-447229EF-7F91ECB8-4C2EF97E"
+        },
+        {
+          "ParameterName": "Refraction",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5A30410E-4ADA6FFE-ED34CA87-C55D3AA5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.45,
+            "G": 0.38,
+            "B": 0.36,
+            "A": 1.0,
+            "Hex": "B3A6A2"
+          },
+          "ExpressionGUID": "4F883012-472AA3C2-961FC680-FA2A07C4"
+        }
+      ]
+    }
+  }
+}

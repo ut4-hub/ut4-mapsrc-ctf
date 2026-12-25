@@ -1,0 +1,37 @@
+{
+  "name": "M_Liandri_Ramp_Clean01_Inst3",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Liandri_Ramp_Clean01_Inst3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Ramp_Clean01_Inst3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Liandri_Ramp_Clean01'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Liandri_Ramp_Clean01"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.157048,
+            "B": 0.59,
+            "A": 0.85,
+            "Hex": "D9006ECA"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "name": "UE4Metal_WireRopeMesh",
+  "target": "/Game/Azcanize/Materials/UE4Metal_WireRopeMesh",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/Metal_WireRopeMesh_2k_t.Metal_WireRopeMesh_2k_t",
+    "/Game/Azcanize/Textures/UE4Metal_WireRopeMesh_pbr_Ambient_Occlusion.UE4Metal_WireRopeMesh_pbr_Ambient_Occlusion",
+    "/Game/Azcanize/Textures/UE4Metal_WireRopeMesh_pbr_Base_Color.UE4Metal_WireRopeMesh_pbr_Base_Color",
+    "/Game/Azcanize/Textures/UE4Metal_WireRopeMesh_pbr_Metallic.UE4Metal_WireRopeMesh_pbr_Metallic",
+    "/Game/Azcanize/Textures/UE4Metal_WireRopeMesh_pbr_Normal.UE4Metal_WireRopeMesh_pbr_Normal",
+    "/Game/Azcanize/Textures/UE4Metal_WireRopeMesh_pbr_Roughness.UE4Metal_WireRopeMesh_pbr_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UE4Metal_WireRopeMesh",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_131",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_130",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_127",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 2368,
+      "EditorY": -368,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_WireRopeMesh:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_WireRopeMesh.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_WireRopeMesh:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_WireRopeMesh.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_WireRopeMesh:MaterialExpressionTextureSample_131'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_WireRopeMesh.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_WireRopeMesh:MaterialExpressionTextureSample_130'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_WireRopeMesh.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_WireRopeMesh:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_WireRopeMesh.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_WireRopeMesh:MaterialExpressionTextureSample_127'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_WireRopeMesh.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'UE4Metal_WireRopeMesh:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_WireRopeMesh.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "83436D79-40C6EDBE-8F24F0A2-DF51E119",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsAroundPoint'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsAroundPoint.1"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "StateId": "BE78F1D1-470BDF67-354E5D85-462F11F9"
+    }
+  }
+}

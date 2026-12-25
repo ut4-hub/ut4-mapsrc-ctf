@@ -1,0 +1,42 @@
+{
+  "name": "M_WindowsGlow06",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_WindowsGlow06",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WindowsGlow06",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WindowsGlow'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_WindowsGlow.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "A7D3123D-48833F09-86E7D0B7-BE143559"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.239188,
+            "G": 0.463087,
+            "B": 0.994792,
+            "A": 1.0,
+            "Hex": "86B5FF"
+          },
+          "ExpressionGUID": "6217C919-42EC14CB-BE5C29A3-27C66155"
+        }
+      ]
+    }
+  }
+}

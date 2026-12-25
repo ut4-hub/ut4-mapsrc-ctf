@@ -1,0 +1,13 @@
+{
+ "file": "CTF-AsteroidDrill_v12.mapsrc-bundle.tar.gz",
+ "files": 611,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:0857adcac33918961732ffecd7a64f64c61a1c56398c94aa2c66d7fb8723d072",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-asteroiddrill_v12-v1"
+ },
+ "sha256": "8184690b638ee15a9332dee4fb4696e580e567b661d9c4fdc432ff6f015e9fd3",
+ "size": 147502304
+}

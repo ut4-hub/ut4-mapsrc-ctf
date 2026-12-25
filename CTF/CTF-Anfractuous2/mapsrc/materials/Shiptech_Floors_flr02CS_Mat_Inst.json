@@ -1,0 +1,91 @@
+{
+  "name": "Shiptech_Floors_flr02CS_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Floors_flr02CS_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Floors_flr02CS-sb1.Shiptech_Floors_flr02CS-sb1"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Shiptech_Floors_flr02CS_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Radius",
+          "ParameterValue": 10500.0,
+          "ExpressionGUID": "3DC74C47-4C91E6AC-F9AC93A9-3E3AFF47"
+        },
+        {
+          "ParameterName": "Rotation Angle",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "97C7CBBC-4A6F5336-FE08B584-0FBC3CBF"
+        },
+        {
+          "ParameterName": "U",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 0.834862,
+          "ExpressionGUID": "C5AEBE8A-45394594-E8969589-C8057F97"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DC5129A8-4F2A4A63-8F5146B8-43FD5590"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Shiptech_Floors_flr02CS-sb1'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Floors_flr02CS-sb1.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Solid Color to Fade To",
+          "ParameterValue": {
+            "R": 0.069,
+            "G": 0.069,
+            "B": 0.069,
+            "A": 1.0,
+            "Hex": "4A4A4A"
+          },
+          "ExpressionGUID": "7AFB2C72-41E48D26-F69A7AB4-EA778403"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Dist Fade",
+        "value": true,
+        "overridden": true,
+        "guid": "E441EB6A47990B2EF609F5BA4671C18E"
+      }
+    ],
+    "componentMasks": []
+  }
+}

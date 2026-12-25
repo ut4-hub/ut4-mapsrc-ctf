@@ -1,0 +1,81 @@
+{
+  "name": "CTF-FP-Anfractuous2_Support_2nd_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/CTF-FP-Anfractuous2_Support_2nd_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/CTF-FP-Anfractuous2_Support_2nd-sb1.CTF-FP-Anfractuous2_Support_2nd-sb1"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CTF-FP-Anfractuous2_Support_2nd_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Hardness",
+          "ParameterValue": 0.125,
+          "ExpressionGUID": "B8DAAF94-4746B7CC-ECD212A5-FD8F418E"
+        },
+        {
+          "ParameterName": "Radius",
+          "ParameterValue": 10500.0,
+          "ExpressionGUID": "3DC74C47-4C91E6AC-F9AC93A9-3E3AFF47"
+        },
+        {
+          "ParameterName": "U",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-FP-Anfractuous2_Support_2nd-sb1'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/CTF-FP-Anfractuous2_Support_2nd-sb1.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Solid Color to Fade To",
+          "ParameterValue": {
+            "R": 0.055,
+            "G": 0.055,
+            "B": 0.055,
+            "A": 1.0,
+            "Hex": "424242"
+          },
+          "ExpressionGUID": "7AFB2C72-41E48D26-F69A7AB4-EA778403"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Dist Fade",
+        "value": true,
+        "overridden": true,
+        "guid": "E441EB6A47990B2EF609F5BA4671C18E"
+      }
+    ],
+    "componentMasks": []
+  }
+}

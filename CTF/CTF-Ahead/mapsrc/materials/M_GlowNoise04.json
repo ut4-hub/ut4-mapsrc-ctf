@@ -1,0 +1,42 @@
+{
+  "name": "M_GlowNoise04",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_GlowNoise04",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GlowNoise04",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GlowNoise'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_GlowNoise.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "B1DA02C6-4C4FFD0A-4830F685-6B361E73"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.583333,
+            "G": 0.263552,
+            "B": 0.060729,
+            "A": 1.0,
+            "Hex": "C98C45"
+          },
+          "ExpressionGUID": "6D8B14CA-4761B8AD-7EA5A197-76647953"
+        }
+      ]
+    }
+  }
+}

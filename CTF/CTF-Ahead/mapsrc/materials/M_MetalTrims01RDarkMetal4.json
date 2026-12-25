@@ -1,0 +1,96 @@
+{
+  "name": "M_MetalTrims01RDarkMetal4",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_MetalTrims01RDarkMetal4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_MetalTrims01RDarkMetal4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MetalTrims01_Base'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_MetalTrims01_Base.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dust Color Level",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "90E73749-4481813B-C7383081-74C6E1B7"
+        },
+        {
+          "ParameterName": "Dust Level",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "939D9DD3-42935184-CD75EB9C-334EDE07"
+        },
+        {
+          "ParameterName": "Dust Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "B5C8B235-4346AF5A-C9B18683-84A52A7F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 0.025,
+            "G": 0.025,
+            "B": 0.025,
+            "A": 1.0,
+            "Hex": "2B2B2B"
+          },
+          "ExpressionGUID": "909612BA-46E9B821-B5DE3495-767962D3"
+        },
+        {
+          "ParameterName": "Dust Color",
+          "ParameterValue": {
+            "R": 0.0625,
+            "G": 0.0625,
+            "B": 0.0625,
+            "A": 1.0,
+            "Hex": "464646"
+          },
+          "ExpressionGUID": "DB3EAA2A-4CFED8D1-C2E1DB83-BCC96625"
+        },
+        {
+          "ParameterName": "Metalness",
+          "ParameterValue": {
+            "R": 0.625,
+            "G": 0.625,
+            "B": 0.625,
+            "A": 1.0,
+            "Hex": "CFCFCF"
+          },
+          "ExpressionGUID": "25A792C2-49FC7A39-29BBE58A-59D657FE"
+        },
+        {
+          "ParameterName": "Metalness_1",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.7,
+            "B": 0.7,
+            "A": 1.0,
+            "Hex": "DADADA"
+          },
+          "ExpressionGUID": "A7BA20FA-43C1778E-A0FB7DA5-9F23C021"
+        },
+        {
+          "ParameterName": "Roughness Level",
+          "ParameterValue": {
+            "R": 0.25,
+            "G": 0.25,
+            "B": 0.25,
+            "A": 1.0,
+            "Hex": "898989"
+          },
+          "ExpressionGUID": "A862B445-4F8D74CE-BBEF51B1-2008F1EB"
+        }
+      ]
+    }
+  }
+}

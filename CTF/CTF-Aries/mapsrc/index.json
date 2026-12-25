@@ -1,0 +1,105 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [
+   "BP_CTFFlagBase2",
+   "BP_CTFFlagBase_2"
+  ],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [
+  "Base_Front",
+  "Base_InsideBot",
+  "Base_InsideTop",
+  "Gevangenpoort_Front",
+  "Gevangenpoort_Inside",
+  "Overview",
+  "PickupTower_Outside",
+  "Walkway_Back",
+  "Walkway_Side",
+  "Walkway_Top"
+ ],
+ "class_counts": {
+  "ArmorBase_C": 2,
+  "AtmosphericFog": 1,
+  "BP_CTFFlagBase_C": 2,
+  "BP_Sky_Sphere_C": 1,
+  "BP_TeamDeco_Banner_C": 4,
+  "BP_TeamDeco_C": 2,
+  "BaseJumpPad_C": 9,
+  "CTF-Aries_C": 1,
+  "CameraActor": 10,
+  "DirectionalLight": 1,
+  "Generic_Lift_C": 1,
+  "Health_Medium_C": 2,
+  "Health_Small_C": 4,
+  "InstancedFoliageActor": 1,
+  "KillZVolume": 1,
+  "LightmassImportanceVolume": 1,
+  "NavMeshBoundsVolume": 2,
+  "PowerupBase_C": 2,
+  "SkyLight": 1,
+  "UTTeamPlayerStart": 6,
+  "UTWorldSettings": 1,
+  "WeaponBase_C": 8
+ },
+ "fog_sky": [
+  "AtmosphericFog_1",
+  "SkySphere"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad2",
+  "BaseJumpPad3_368",
+  "BaseJumpPad4",
+  "BaseJumpPad5_260",
+  "BaseJumpPad6_4013",
+  "BaseJumpPad7",
+  "BaseJumpPad8",
+  "BaseJumpPad9",
+  "BaseJumpPad_374",
+  "Generic_Lift_140"
+ ],
+ "lights": [
+  "LightSource",
+  "SkyLight_1"
+ ],
+ "pickups": [
+  "ArmorBase2_824",
+  "ArmorBase_125",
+  "Health_Medium3_242",
+  "Health_Medium4_537",
+  "Health_Small2",
+  "Health_Small3",
+  "Health_Small4",
+  "Health_Small_374",
+  "PowerupBase2_2183",
+  "PowerupBase_938",
+  "WeaponBase10",
+  "WeaponBase11",
+  "WeaponBase12",
+  "WeaponBase13",
+  "WeaponBase14",
+  "WeaponBase7",
+  "WeaponBase8",
+  "WeaponBase9"
+ ],
+ "player_starts": [
+  "UTTeamPlayerStart2",
+  "UTTeamPlayerStart3",
+  "UTTeamPlayerStart4",
+  "UTTeamPlayerStart5",
+  "UTTeamPlayerStart6",
+  "UTTeamPlayerStart_1"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 0,
+ "volumes": [
+  "KillZVolume_1",
+  "LightmassImportanceVolume_1",
+  "NavMeshBoundsVolume2",
+  "NavMeshBoundsVolume_1"
+ ]
+}

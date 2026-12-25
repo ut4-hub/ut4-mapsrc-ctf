@@ -1,0 +1,17 @@
+{
+  "name": "M_Sky_Stars",
+  "target": "/Game/Polar/Materials/Vista_Materials/Sky_Materials/M_Sky_Stars",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Sky_Stars",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'_M_Master_Stars'",
+        "ObjectPath": "UnrealTournament/Content/Polar/Materials/Vista_Materials/Sky_Materials/_M_Master_Stars.0"
+      }
+    }
+  }
+}

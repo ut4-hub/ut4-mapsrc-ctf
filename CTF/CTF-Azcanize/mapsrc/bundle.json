@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Azcanize.mapsrc-bundle.tar.gz",
+ "files": 742,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:433cfe51b5cfd36037de4935205a7f593b07317ad2399b71d945d2015bace5f8",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-azcanize-v1"
+ },
+ "sha256": "8c56e094cfdceb1cdd81d5a2adc69795be00583a177d7c77e2fc56e4cfce8037",
+ "size": 257251049
+}

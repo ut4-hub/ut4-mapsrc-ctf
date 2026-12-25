@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 692,
+  "bundle_files": 742,
+  "exports": 5268,
+  "external_packages": 37,
+  "materials": 44
+ },
+ "exported_utc": "2026-12-25T05:07:59Z",
+ "map": "CTF-Azcanize",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "127631a44d1d9b87dbaf5ee0bce11a7c",
+  "name": "CTF-Azcanize-WindowsNoEditor.pak",
+  "sha256": "615c5ba7fe39ce615e106616b2ffa5578ee606b9c79f5aa15609fd0d25415f77"
+ },
+ "source_url": "https://utcustomcontent.com/version/420/file",
+ "title": "Azcanize v24",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

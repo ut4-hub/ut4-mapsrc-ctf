@@ -1,0 +1,50 @@
+{
+  "name": "M_Concrete_Tiles_Inst",
+  "target": "/Game/Assets/Materials/M_Concrete_Tiles_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Concrete_Tiles_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Concrete_Tiles'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rough Max",
+          "ParameterValue": 0.82047,
+          "ExpressionGUID": "39C82915-41DE59EA-90B7A29C-45DB067E"
+        },
+        {
+          "ParameterName": "Rough Min",
+          "ParameterValue": 0.475091,
+          "ExpressionGUID": "B908163C-43F753D6-4A7264A1-CF995852"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.19,
+            "G": 0.19,
+            "B": 0.19,
+            "A": 1.0,
+            "Hex": "797979"
+          },
+          "ExpressionGUID": "8CD8B080-4F4451C1-C473998A-DA469D7F"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

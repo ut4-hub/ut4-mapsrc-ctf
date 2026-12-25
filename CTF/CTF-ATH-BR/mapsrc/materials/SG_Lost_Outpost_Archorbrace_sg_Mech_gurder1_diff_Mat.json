@@ -1,0 +1,85 @@
+{
+  "name": "SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-ATH/SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/CarbonFiber/T_CarbonFiber_Twill_R.T_CarbonFiber_Twill_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "ShadingModel": "MSM_ClearCoat",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 288,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-ATH/SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-ATH/SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-ATH/SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-ATH/SG_Lost_Outpost_Archorbrace_sg_Mech_gurder1_diff_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2DA18AFF-445C3854-F7E61EB5-0EAB3E43"
+    }
+  }
+}

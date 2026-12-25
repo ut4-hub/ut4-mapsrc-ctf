@@ -1,0 +1,92 @@
+{
+  "name": "M_Liandri_Hose_Rubber_2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Liandri_Hose_Rubber_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Rubber_Hose_M.T_Liandri_Rubber_Hose_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Rubber_Hose_N.T_Liandri_Rubber_Hose_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Hose_Rubber_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Rubber'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Rubber"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metal01 Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5092BDD7-48524DD3-475B2285-D95A9E50"
+        },
+        {
+          "ParameterName": "MEtal01 Roughness Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "FC4DDD25-4C7CA05E-95D6CAA0-0EBA4456"
+        },
+        {
+          "ParameterName": "Metal01 Roughness Min",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "7A1C4211-4DD7902D-498F8FB4-F667C131"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "78A0E063-48048F99-878268BE-D7E93F5F"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Min",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C06ADCC6-468EB80F-0C0FABB4-F044121D"
+        },
+        {
+          "ParameterName": "TileMainN",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "C8D92909-42F48369-F18624A0-B743B1C0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Rubber_Hose_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Rubber_Hose_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Rubber_Hose_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Rubber_Hose_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.103704,
+            "G": 0.102407,
+            "B": 0.105,
+            "A": 0.85,
+            "Hex": "D95A5A5B"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

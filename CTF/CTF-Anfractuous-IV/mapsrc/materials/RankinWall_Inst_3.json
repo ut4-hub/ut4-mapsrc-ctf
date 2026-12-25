@@ -1,0 +1,83 @@
+{
+  "name": "RankinWall_Inst_3",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Bleak-V/ZZZ/RankinWall_Inst_3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Bleak-V/ZZZ/_4x_4xBox__TexturesCom_Brick_BlocksBare_1K_albedo._4x_4xBox__TexturesCom_Brick_BlocksBare_1K_albedo",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Bleak-V/ZZZ/TexturesCom_Brick_BlocksBare_1K_height.TexturesCom_Brick_BlocksBare_1K_height"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RankinWall_Inst_3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RankinWall'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Bleak-V/ZZZ/RankinWall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 1.3,
+          "ExpressionGUID": "EDBB0DEB-45508908-3DE5E38A-003D0BF0"
+        },
+        {
+          "ParameterName": "NormalPower",
+          "ParameterValue": 1.8,
+          "ExpressionGUID": "FF5708C9-4F0E3EDB-19A599BA-FF117098"
+        },
+        {
+          "ParameterName": "RoughnessPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FCD1B458-4C37771E-8E4DA6B8-DFD02B18"
+        },
+        {
+          "ParameterName": "UVScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "940890F0-4DCD1141-EA69A99A-C81C2C7B"
+        },
+        {
+          "ParameterName": "HeightOffset",
+          "ParameterValue": 0.001,
+          "ExpressionGUID": "1A84880D-40716BD5-BAA44691-AEC9C850"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'_4x_4xBox__TexturesCom_Brick_BlocksBare_1K_albedo'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Bleak-V/ZZZ/_4x_4xBox__TexturesCom_Brick_BlocksBare_1K_albedo.0"
+          },
+          "ExpressionGUID": "D62C88D6-476E2F3A-1BF91BAF-74BEB9F6"
+        },
+        {
+          "ParameterName": "HeightMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Brick_BlocksBare_1K_height'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Bleak-V/ZZZ/TexturesCom_Brick_BlocksBare_1K_height.0"
+          },
+          "ExpressionGUID": "B8ABF149-403EDE4B-7CFC6496-5F6A7738"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffuseTint",
+          "ParameterValue": {
+            "R": 4.0,
+            "G": 4.0,
+            "B": 4.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "DB6AF26A-46068BD4-1F8018BE-9B8A1A25"
+        }
+      ]
+    }
+  }
+}

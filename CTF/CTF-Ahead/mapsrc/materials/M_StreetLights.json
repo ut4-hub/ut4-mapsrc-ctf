@@ -1,0 +1,124 @@
+{
+  "name": "M_StreetLights",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_StreetLights",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiCity/Textures/T_StreetLights_M.T_StreetLights_M",
+    "/Game/_DenysR/SciFiCity/Textures/T_StreetLights_M2.T_StreetLights_M2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StreetLights",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StreetLights:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StreetLights:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StreetLights:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StreetLights:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StreetLights:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StreetLights:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StreetLights:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StreetLights:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StreetLights:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StreetLights:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StreetLights:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StreetLights:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StreetLights:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StreetLights:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5CE6F4A4-47369358-2CFFEEBC-B72577E7"
+    }
+  }
+}

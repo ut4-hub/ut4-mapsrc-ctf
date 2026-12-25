@@ -1,0 +1,97 @@
+{
+  "name": "Floor_test",
+  "target": "/Game/Azcanize/Materials/Floor_test",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color.UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color",
+    "/Game/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal.UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal",
+    "/Game/Azcanize/Textures/UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2.UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Floor_test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floor_test:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Floor_test.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floor_test:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Floor_test.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floor_test:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Floor_test.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "06460E2F-4439BD7B-AF7E8492-122DFC05"
+    }
+  }
+}

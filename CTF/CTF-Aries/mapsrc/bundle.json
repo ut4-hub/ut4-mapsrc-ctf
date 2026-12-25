@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Aries.mapsrc-bundle.tar.gz",
+ "files": 53,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a512a4041b16d047f25ca48ec876f972759b06bceaedfb821591f1450c9bc57d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-aries-v1"
+ },
+ "sha256": "d7b728afe93dedba6e6ed796a3d082f48cc2e2527128e5dc43051cfa107dea1f",
+ "size": 32652148
+}

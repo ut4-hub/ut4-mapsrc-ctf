@@ -1,0 +1,49 @@
+{
+  "name": "Skybox_Mat",
+  "target": "/Game/CTF_Whatever/Skybox_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CTF_Whatever/PurpleNebula.PurpleNebula"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Skybox_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "EditorX": 176,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'Skybox_Mat:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/CTF_Whatever/Skybox_Mat.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4F27908B-4F046045-0AC79A8A-697F7866"
+    }
+  }
+}

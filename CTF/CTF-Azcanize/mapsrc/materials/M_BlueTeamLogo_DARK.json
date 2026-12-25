@@ -1,0 +1,37 @@
+{
+  "name": "M_BlueTeamLogo_DARK",
+  "target": "/Game/Azcanize/Decals/M_BlueTeamLogo_DARK",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BlueTeamLogo_DARK",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BlueTeamLogo'",
+        "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_BlueTeamLogo.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.000262,
+            "B": 0.005,
+            "A": 1.0,
+            "Hex": "00000F"
+          },
+          "ExpressionGUID": "3C4160E9-455DB15B-09DA94AF-1BC53FEB"
+        }
+      ]
+    }
+  }
+}

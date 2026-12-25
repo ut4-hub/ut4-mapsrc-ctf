@@ -1,0 +1,32 @@
+{
+  "name": "MAPTOP",
+  "target": "/Game/Azcanize/Materials/MAPTOP",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAPTOP",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null
+      ],
+      "StateId": "428CA412-4447E477-CC9BD782-059A2B98"
+    }
+  }
+}

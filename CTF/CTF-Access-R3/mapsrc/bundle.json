@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Access-R3.mapsrc-bundle.tar.gz",
+ "files": 997,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5878a74d297b851bfb13ea21838de1d37efe5e46e553680cf24b317dc561035b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-access-r3-v1"
+ },
+ "sha256": "248c0def096d70a1a1402bb0f18b80819c0029e7e0a4210650b815b0d5aa70eb",
+ "size": 362246136
+}

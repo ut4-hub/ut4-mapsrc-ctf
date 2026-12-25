@@ -1,0 +1,37 @@
+{
+  "name": "UE4ceiling_officeceilingwithlightsderelict_BLUE",
+  "target": "/Game/Azcanize/Materials/UE4ceiling_officeceilingwithlightsderelict_BLUE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "UE4ceiling_officeceilingwithlightsderelict_BLUE",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'UE4ceiling_officeceilingwithlightsderelict'",
+        "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4ceiling_officeceilingwithlightsderelict.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.115361,
+            "B": 0.64,
+            "A": 0.85,
+            "Hex": "D9005FD2"
+          },
+          "ExpressionGUID": "F9B3ACAA-40880CD3-B48A3A8C-C24773E5"
+        }
+      ]
+    }
+  }
+}

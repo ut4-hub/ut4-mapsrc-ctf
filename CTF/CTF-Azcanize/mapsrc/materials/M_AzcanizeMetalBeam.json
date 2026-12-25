@@ -1,0 +1,84 @@
+{
+  "name": "M_AzcanizeMetalBeam",
+  "target": "/Game/Azcanize/Materials/M_AzcanizeMetalBeam",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Base_Color-noscrewsnoborders.UE4Metal_CorrugatedMetalVerticalColumns_pbr_Base_Color-noscrewsnoborders",
+    "/Game/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Height.UE4Metal_CorrugatedMetalVerticalColumns_pbr_Height",
+    "/Game/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Metallic.UE4Metal_CorrugatedMetalVerticalColumns_pbr_Metallic",
+    "/Game/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Normal-noscrewsnoborders.UE4Metal_CorrugatedMetalVerticalColumns_pbr_Normal-noscrewsnoborders",
+    "/Game/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Roughness.UE4Metal_CorrugatedMetalVerticalColumns_pbr_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_AzcanizeMetalBeam",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_AzcanizeMASTER'",
+        "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_CorrugatedMetalVerticalColumns_pbr_Base_Color-noscrewsnoborders'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Base_Color-noscrewsnoborders.0"
+          },
+          "ExpressionGUID": "0CCEBC40-4513F45C-888D6694-807C0D92"
+        },
+        {
+          "ParameterName": "MetallicTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_CorrugatedMetalVerticalColumns_pbr_Metallic'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Metallic.0"
+          },
+          "ExpressionGUID": "FF266F74-425AE90A-ACA1E784-D5581F3D"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_CorrugatedMetalVerticalColumns_pbr_Normal-noscrewsnoborders'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Normal-noscrewsnoborders.0"
+          },
+          "ExpressionGUID": "51611B13-46BE599E-0BC82680-DC6A5DFE"
+        },
+        {
+          "ParameterName": "ParalaxTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_CorrugatedMetalVerticalColumns_pbr_Height'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Height.0"
+          },
+          "ExpressionGUID": "50225DD0-4842BCBC-74DAB3B6-D3F07446"
+        },
+        {
+          "ParameterName": "RoughnessTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Metal_CorrugatedMetalVerticalColumns_pbr_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4Metal_CorrugatedMetalVerticalColumns_pbr_Roughness.0"
+          },
+          "ExpressionGUID": "2351B913-435ECE19-3F829DB0-7CE2CC0D"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseMetallicTex",
+        "value": true,
+        "overridden": true,
+        "guid": "3DB2F8304FE9EE61F3A03DAA0D891EE7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

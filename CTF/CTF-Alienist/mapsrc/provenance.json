@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 456,
+  "bundle_files": 117,
+  "exports": 6756,
+  "external_packages": 57,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-24T05:51:22Z",
+ "map": "CTF-Alienist",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "5d87610ae21be8252563712d1f050d2e",
+  "name": "CTF-Alienist-WindowsNoEditor.pak",
+  "sha256": "4a5e21e4cf12a78b4c9cc0f159d54898542de27212bcfaa7ac2ff0d2db129637"
+ },
+ "source_url": "https://utcustomcontent.com/version/3917/file",
+ "title": "Alienist",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

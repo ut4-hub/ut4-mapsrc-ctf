@@ -1,0 +1,57 @@
+{
+  "name": "M_StreetLights_InSkyWalk2",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_StreetLights_InSkyWalk2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_StreetLights_InSkyWalk2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_StreetLights'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_StreetLights.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "E63BCA4F-4205050F-F393F7AD-EDB0D6EC"
+        },
+        {
+          "ParameterName": "Head Light Bright Spot",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "20642A2A-48BDD4BA-7EF60BBA-E227EB26"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "B7B4AEB8-4FD3AF08-FC6356A2-3103DB54"
+        },
+        {
+          "ParameterName": "Time Offset",
+          "ParameterValue": 21500.0,
+          "ExpressionGUID": "6336AD1D-441ECC2D-1E27AF8E-76EC93FF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tail Light Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.05,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF3F00"
+          },
+          "ExpressionGUID": "5A2B9950-4B391D07-514545A4-F2993618"
+        }
+      ]
+    }
+  }
+}

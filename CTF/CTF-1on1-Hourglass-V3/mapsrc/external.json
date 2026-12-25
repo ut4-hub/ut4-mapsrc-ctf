@@ -1,0 +1,15 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/M_CTF_FlagBase_BLUE"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Proto/UT3_Pickups/Flag/UTRedFlag2"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/TextMaterial_Tut"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/LinkGun/BP_LinkGun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/RocketLauncher/BP_RocketLauncher"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Sniper/BP_Sniper"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

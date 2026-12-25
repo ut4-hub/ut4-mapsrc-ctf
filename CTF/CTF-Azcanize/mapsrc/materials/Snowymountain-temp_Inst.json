@@ -1,0 +1,91 @@
+{
+  "name": "Snowymountain-temp_Inst",
+  "target": "/Game/Azcanize/Materials/Snowymountain-temp_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Snowymountain-temp_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Snowymountain-temp'",
+        "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "DF9C81A1-47B688DD-E0D4D7A4-E56CE106"
+        },
+        {
+          "ParameterName": "MossTiling",
+          "ParameterValue": 5.485677,
+          "ExpressionGUID": "EE5DFEAC-47339D00-E750CEBF-497482A2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CavityTint",
+          "ParameterValue": {
+            "R": 0.01,
+            "G": 0.01,
+            "B": 0.01,
+            "A": 1.0,
+            "Hex": "191919"
+          },
+          "ExpressionGUID": "D605F017-450CBF35-C058049D-26FFA575"
+        },
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.125,
+            "G": 0.125,
+            "B": 0.125,
+            "A": 1.0,
+            "Hex": "636363"
+          },
+          "ExpressionGUID": "80215DC0-44754687-A25B3AA6-DB64A530"
+        },
+        {
+          "ParameterName": "Moss Fresnel Power",
+          "ParameterValue": {
+            "R": 0.63245,
+            "G": 0.643871,
+            "B": 0.695,
+            "A": 1.0,
+            "Hex": "D1D2DA"
+          },
+          "ExpressionGUID": "B0A994D1-42D2770F-F8657695-32A06FEA"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.06,
+            "G": 0.06,
+            "B": 0.06,
+            "A": 1.0,
+            "Hex": "454545"
+          },
+          "ExpressionGUID": "BB88131B-4E157188-97E54086-57E7C8B6"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.56,
+            "G": 0.56,
+            "B": 0.56,
+            "A": 1.0,
+            "Hex": "C6C6C6"
+          },
+          "ExpressionGUID": "BD721526-43E9ED19-49E67189-A3B5ED6B"
+        }
+      ]
+    }
+  }
+}

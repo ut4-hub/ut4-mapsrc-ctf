@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 2916,
+  "bundle_files": 398,
+  "exports": 13203,
+  "external_packages": 55,
+  "materials": 30
+ },
+ "exported_utc": "2026-12-25T05:07:03Z",
+ "map": "CTF-Aquatica",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "6592c7ee520666714a74b4616e3485e9",
+  "name": "CTF-Aquatica-WindowsNoEditor.pak",
+  "sha256": "a9670e63e92890d0732f8fe8ca588a7a6baf3c799e249a2e4507c95cbd0c4e55"
+ },
+ "source_url": "https://utcustomcontent.com/version/3970/file",
+ "title": "Aqua",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

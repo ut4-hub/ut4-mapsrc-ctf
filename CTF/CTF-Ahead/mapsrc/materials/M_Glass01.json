@@ -1,0 +1,77 @@
+{
+  "name": "M_Glass01",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_Glass01",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass01:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_Glass01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass01:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_Glass01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass01:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_Glass01.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3F372D31-42D2E47B-E431A38D-4395DFF7"
+    }
+  }
+}

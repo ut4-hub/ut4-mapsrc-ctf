@@ -1,0 +1,43 @@
+{
+  "name": "CTF-UCMP-Aquatica_Sjosz_Aquatica_TrimRed_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Aquatica/CTF-UCMP-Aquatica_Sjosz_Aquatica_TrimRed_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Aquatica/CTF-UCMP-Aquatica_Sjosz_Aquatica_TrimRed.CTF-UCMP-Aquatica_Sjosz_Aquatica_TrimRed"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF-UCMP-Aquatica_Sjosz_Aquatica_TrimRed_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-UCMP-Aquatica_Sjosz_Aquatica_TrimRed_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Aquatica/CTF-UCMP-Aquatica_Sjosz_Aquatica_TrimRed_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "283179B9-4B347209-8887AEB0-6B8D5F4A"
+    }
+  }
+}

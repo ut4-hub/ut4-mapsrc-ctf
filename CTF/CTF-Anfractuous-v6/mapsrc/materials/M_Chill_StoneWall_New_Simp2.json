@@ -1,0 +1,68 @@
+{
+  "name": "M_Chill_StoneWall_New_Simp2",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Wall/M_Chill_StoneWall_New_Simp2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall01_C.T_Chill_StoneWall01_C"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Chill_StoneWall_New_Simp2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Chill_StoneWall_New_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Wall/M_Chill_StoneWall_New_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base Color Pow",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FD2E38F6-4B34F5A5-F0E3A18A-61EF228A"
+        },
+        {
+          "ParameterName": "SpecMultiply",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "656B2A1B-4CBEC189-EBDCE09B-1AE28C92"
+        },
+        {
+          "ParameterName": "WallScale",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "B7F8C328-4C941E7B-FAAF3F8D-B13F2AED"
+        },
+        {
+          "ParameterName": "WorldOffset",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "12BF2B15-45C3AE07-C5B84492-7DECD788"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt1Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_StoneWall01_C'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall01_C"
+          },
+          "ExpressionGUID": "4C647513-490B8463-22AB3798-D76ED90A"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

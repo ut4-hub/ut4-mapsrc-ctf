@@ -1,0 +1,47 @@
+{
+  "name": "M_LightrodBlue",
+  "target": "/Game/CTF_Whatever/M_LightrodBlue",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightrodBlue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightrodBlue:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/CTF_Whatever/M_LightrodBlue.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightrodBlue:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/CTF_Whatever/M_LightrodBlue.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2FC8F8F0-4B65A346-E48B06AA-E954F6F7"
+    }
+  }
+}

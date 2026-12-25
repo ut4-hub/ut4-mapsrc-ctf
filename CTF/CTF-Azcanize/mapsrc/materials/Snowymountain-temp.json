@@ -1,0 +1,372 @@
+{
+  "name": "Snowymountain-temp",
+  "target": "/Game/Azcanize/Materials/Snowymountain-temp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4Ground_ClumpySnow_2k_TGA_Ambient_Occlusion.UE4Ground_ClumpySnow_2k_TGA_Ambient_Occlusion",
+    "/Game/Azcanize/Textures/UE4Ground_ClumpySnow_2k_TGA_Base_Color.UE4Ground_ClumpySnow_2k_TGA_Base_Color",
+    "/Game/Azcanize/Textures/UE4Ground_ClumpySnow_2k_TGA_Normal.UE4Ground_ClumpySnow_2k_TGA_Normal",
+    "/Game/Azcanize/Textures/UE4Ground_SnowDunes_2k_TGA_Base_Color.UE4Ground_SnowDunes_2k_TGA_Base_Color",
+    "/Game/Azcanize/Textures/UE4Ground_SnowDunes_2k_TGA_Normal.UE4Ground_SnowDunes_2k_TGA_Normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_MungeRock01.T_MungeRock01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock01_A.T_Rock01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock01_N.T_Rock01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_CliffFace01_normals.T_Rock_CliffFace01_normals",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Shale01_M.T_Rock_Shale01_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Snowymountain-temp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_60",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_15",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1280,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Snowymountain-temp:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Snowymountain-temp:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Snowymountain-temp:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Snowymountain-temp:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Snowymountain-temp:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Snowymountain-temp:MaterialExpressionStaticSwitchParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_40'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_41'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_95'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Snowymountain-temp:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_96'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_42'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_43'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_99'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_44'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.33"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_100'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Snowymountain-temp:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_101'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_45'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_46'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_107'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Snowymountain-temp:MaterialExpressionTextureSampleParameter2D_47'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_111'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.44"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Snowymountain-temp:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_112'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Snowymountain-temp:MaterialExpressionScalarParameter_113'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.45"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Snowymountain-temp:MaterialExpressionVectorParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/Snowymountain-temp.46"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C4DB711E-46C130AC-B0044CA6-CF490DA9"
+    }
+  }
+}

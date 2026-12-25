@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 3663,
+  "bundle_files": 563,
+  "exports": 11582,
+  "external_packages": 147,
+  "materials": 36
+ },
+ "exported_utc": "2026-12-25T05:07:51Z",
+ "map": "CTF-Azcanice",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2e15b100ab16d777f5542f6a66f27c24",
+  "name": "CTF-Azcanice-WindowsNoEditor.pak",
+  "sha256": "12e7b1c7cde6c7f29c44b6b765947bf728b6c14c459719276434f05ea893255e"
+ },
+ "source_url": "https://utcustomcontent.com/version/6140/file",
+ "title": "Azcanice",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "M_DemoWall_MattPlastic",
+  "target": "/Game/VectorFields/DemoRoom/Materials/M_DemoWall_MattPlastic",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DemoWall_MattPlastic",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_DemoWall_Inst'",
+        "ObjectPath": "UnrealTournament/Content/VectorFields/DemoRoom/Materials/M_DemoWall_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A465706B-4D5D5D67-B53B2095-62E23C41"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.514035,
+          "ExpressionGUID": "8162294B-44B92053-82AB6EA8-2B680A8D"
+        },
+        {
+          "ParameterName": "RefractionBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.053098,
+            "G": 0.053098,
+            "B": 0.053098,
+            "A": 1.0,
+            "Hex": "414141"
+          },
+          "ExpressionGUID": "04902F04-467B4D93-958FC2A5-51437716"
+        }
+      ]
+    }
+  }
+}

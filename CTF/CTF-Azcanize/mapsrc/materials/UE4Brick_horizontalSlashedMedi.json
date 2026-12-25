@@ -1,0 +1,126 @@
+{
+  "name": "UE4Brick_horizontalSlashedMedi",
+  "target": "/Game/Azcanize/Materials/UE4Brick_horizontalSlashedMedi",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4Brick_horizontalSlashedMedi_2k_TGA_Ambient_Occlusion.UE4Brick_horizontalSlashedMedi_2k_TGA_Ambient_Occlusion",
+    "/Game/Azcanize/Textures/UE4Brick_horizontalSlashedMedi_2k_TGA_Base_Color.UE4Brick_horizontalSlashedMedi_2k_TGA_Base_Color",
+    "/Game/Azcanize/Textures/UE4Brick_horizontalSlashedMedi_2k_TGA_Height.UE4Brick_horizontalSlashedMedi_2k_TGA_Height",
+    "/Game/Azcanize/Textures/UE4Brick_horizontalSlashedMedi_2k_TGA_Metallic.UE4Brick_horizontalSlashedMedi_2k_TGA_Metallic",
+    "/Game/Azcanize/Textures/UE4Brick_horizontalSlashedMedi_2k_TGA_Normal.UE4Brick_horizontalSlashedMedi_2k_TGA_Normal",
+    "/Game/Azcanize/Textures/UE4Brick_horizontalSlashedMedi_2k_TGA_Roughness.UE4Brick_horizontalSlashedMedi_2k_TGA_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UE4Brick_horizontalSlashedMedi",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Brick_horizontalSlashedMedi:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Brick_horizontalSlashedMedi.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Brick_horizontalSlashedMedi:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Brick_horizontalSlashedMedi.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Brick_horizontalSlashedMedi:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Brick_horizontalSlashedMedi.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Brick_horizontalSlashedMedi:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Brick_horizontalSlashedMedi.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Brick_horizontalSlashedMedi:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Brick_horizontalSlashedMedi.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Brick_horizontalSlashedMedi:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Brick_horizontalSlashedMedi.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CDB5CCBB-4CEC933E-49937E98-019CC9B8"
+    }
+  }
+}

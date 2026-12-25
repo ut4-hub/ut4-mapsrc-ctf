@@ -1,0 +1,44 @@
+{
+  "name": "WindowTile_Mat_Inst2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/WindowTile_Mat_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "WindowTile_Mat_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'WindowTile_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/WindowTile_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U",
+          "ParameterValue": 2.685023,
+          "ExpressionGUID": "F4DE0576-433CF2FB-BE0B059E-34871595"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 4.092038,
+          "ExpressionGUID": "5B1BCB7E-4B0F38CF-881574A9-008C46A2"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 0.201835,
+          "ExpressionGUID": "7C089300-404D8980-75C27A86-3F403C84"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9F1EDD55-475D0A65-C3BE1DAE-EB6583A9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

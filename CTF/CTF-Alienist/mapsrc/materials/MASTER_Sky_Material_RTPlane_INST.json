@@ -1,0 +1,47 @@
+{
+  "name": "MASTER_Sky_Material_RTPlane_INST",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Blueprints/Assets/SkySystem/Materials/MASTER_Sky_Material_RTPlane_INST",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MASTER_Sky_Material_RTPlane_INST",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'SkySimple'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Blueprints/Assets/SkySystem/Materials/SkySimple.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "contrast",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "9A70B8E0-41E87BD8-01EC2197-2B2BFEC5"
+        },
+        {
+          "ParameterName": "HDR Brightness",
+          "ParameterValue": 40.0,
+          "ExpressionGUID": "73726F03-48A4BD67-983E69B5-3D994DD3"
+        },
+        {
+          "ParameterName": "HdrOffset",
+          "ParameterValue": 0.08,
+          "ExpressionGUID": "6B659BEF-4AAA9245-05EB6EA4-C1623E66"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DarkColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "320854B7-4781AAE4-6C2E07BE-8121C6D0"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "M_DemoWall_Inst",
+  "target": "/Game/VectorFields/DemoRoom/Materials/M_DemoWall_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DemoWall_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'Rubber'",
+        "ObjectPath": "UnrealTournament/Content/VectorFields/Materials/Physical_Materials/Rubber.0"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_DemoWall'",
+        "ObjectPath": "UnrealTournament/Content/VectorFields/DemoRoom/Materials/M_DemoWall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.295351,
+          "ExpressionGUID": "A465706B-4D5D5D67-B53B2095-62E23C41"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.491903,
+          "ExpressionGUID": "8162294B-44B92053-82AB6EA8-2B680A8D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.185841,
+            "G": 0.185841,
+            "B": 0.185841,
+            "A": 1.0,
+            "Hex": "777777"
+          },
+          "ExpressionGUID": "04902F04-467B4D93-958FC2A5-51437716"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

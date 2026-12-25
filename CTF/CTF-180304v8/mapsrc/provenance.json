@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 660,
+  "bundle_files": 189,
+  "exports": 10945,
+  "external_packages": 73,
+  "materials": 17
+ },
+ "exported_utc": "2026-12-25T05:03:03Z",
+ "map": "CTF-180304v8",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a9d58b29d2e35aaf3e3d326eeaf410aa",
+  "name": "CTF-180304v8-WindowsNoEditor.pak",
+  "sha256": "273f041916f78909790e9c03836ac5011440f9da7b208afbf0ca42773046ffaf"
+ },
+ "source_url": "https://utcustomcontent.com/version/3995/file",
+ "title": "CTF-Mesopolis",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

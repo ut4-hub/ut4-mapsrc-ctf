@@ -1,0 +1,60 @@
+{
+  "name": "M_MetalPanelWall",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/M_MetalPanelWall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/CTF-FP-Anfractuous2_brdr_10.CTF-FP-Anfractuous2_brdr_10"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_MetalPanelWall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U",
+          "ParameterValue": 37.295544,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 25.007883,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 1.083474,
+          "ExpressionGUID": "C5AEBE8A-45394594-E8969589-C8057F97"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 2.502812,
+          "ExpressionGUID": "DC5129A8-4F2A4A63-8F5146B8-43FD5590"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CTF-FP-Anfractuous2_brdr_10'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/CTF-FP-Anfractuous2_brdr_10.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "M_StoneWall",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/M_StoneWall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/ArboreaArchitecture_Walls_wal44arsb1.ArboreaArchitecture_Walls_wal44arsb1",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/ArboreaArchitecture_Walls_wal44arsbzb1.ArboreaArchitecture_Walls_wal44arsbzb1"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_StoneWall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Hardness",
+          "ParameterValue": 0.125,
+          "ExpressionGUID": "B8DAAF94-4746B7CC-ECD212A5-FD8F418E"
+        },
+        {
+          "ParameterName": "Radius",
+          "ParameterValue": 10500.0,
+          "ExpressionGUID": "3DC74C47-4C91E6AC-F9AC93A9-3E3AFF47"
+        },
+        {
+          "ParameterName": "Max Alpha",
+          "ParameterValue": 0.440367,
+          "ExpressionGUID": "36F18659-47FFDCAC-EDA0CB94-519D4854"
+        },
+        {
+          "ParameterName": "U",
+          "ParameterValue": 70.0,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 95.0,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C5AEBE8A-45394594-E8969589-C8057F97"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DC5129A8-4F2A4A63-8F5146B8-43FD5590"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture to Fade to",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ArboreaArchitecture_Walls_wal44arsbzb1'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/ArboreaArchitecture_Walls_wal44arsbzb1.0"
+          },
+          "ExpressionGUID": "5C47C745-494CF54A-6A0090B6-CB3F894F"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ArboreaArchitecture_Walls_wal44arsb1'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/ArboreaArchitecture_Walls_wal44arsb1.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Dist Fade",
+        "value": true,
+        "overridden": true,
+        "guid": "E441EB6A47990B2EF609F5BA4671C18E"
+      },
+      {
+        "name": "Fade to Texture?",
+        "value": true,
+        "overridden": true,
+        "guid": "211428F94D3D51071D8AB6A4F45E7614"
+      }
+    ],
+    "componentMasks": []
+  }
+}

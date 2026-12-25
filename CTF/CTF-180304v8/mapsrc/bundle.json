@@ -1,0 +1,13 @@
+{
+ "file": "CTF-180304v8.mapsrc-bundle.tar.gz",
+ "files": 189,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:266f1acc067435e308e3180045f1855298bb69fb3aafc3ec108889fba4dabbdd",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-180304v8-v1"
+ },
+ "sha256": "81b1904f1a096bcbf8b140dcb98f68d15fd123e1636b873d79c4a377b2dc21c9",
+ "size": 132672770
+}

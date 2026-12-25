@@ -1,0 +1,42 @@
+{
+  "name": "Decal_RK_Puddle1_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/Decal_RK_Puddle1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_RK_Puddle1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'Decal_RK_Puddle1'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/Decal_RK_Puddle1"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rough",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "B84593A2-41D8B1F4-35D97AA1-682A912D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.107696,
+            "G": 0.119296,
+            "B": 0.135,
+            "A": 1.0,
+            "Hex": "5C6167"
+          },
+          "ExpressionGUID": "A15CCC53-417F2511-760A7986-F58660B8"
+        }
+      ]
+    }
+  }
+}

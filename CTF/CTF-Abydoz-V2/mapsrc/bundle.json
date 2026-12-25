@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Abydoz-V2.mapsrc-bundle.tar.gz",
+ "files": 127,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4d9042450c748216bdb5c8f2e1187aaaf4ddbd875d16d5b157f9c6d08e3dc36a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-abydoz-v2-v1"
+ },
+ "sha256": "03a996a86efb032bb8ebda2940c0057211be70ebb9296106dcd9090723ddf7fa",
+ "size": 15255428
+}

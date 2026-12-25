@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Azcanice.mapsrc-bundle.tar.gz",
+ "files": 563,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7c6db089abd999f8ff4278c7c50deb28d05f2b9e3566151074d248b83d29e9c1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-azcanice-v1"
+ },
+ "sha256": "4af8d0cc7ea28293ee6a6ba6a86cd8e6db0242d50297e4710517932ddc9f258f",
+ "size": 141118622
+}

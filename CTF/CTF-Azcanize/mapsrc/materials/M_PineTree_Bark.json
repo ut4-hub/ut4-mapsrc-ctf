@@ -1,0 +1,144 @@
+{
+  "name": "M_PineTree_Bark",
+  "target": "/Game/Azcanize/Materials/M_PineTree_Bark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/T_Bark_D.T_Bark_D",
+    "/Game/Azcanize/Textures/T_Bark_N.T_Bark_N",
+    "/Game/Azcanize/Textures/T_BarkDetail_D.T_BarkDetail_D",
+    "/Game/Azcanize/Textures/T_BarkDetail_M.T_BarkDetail_M",
+    "/Game/Azcanize/Textures/T_BarkDetail_N.T_BarkDetail_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PineTree_Bark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "bFullyRough": true,
+      "EditorX": -272,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PineTree_Bark:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PineTree_Bark:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PineTree_Bark:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PineTree_Bark:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PineTree_Bark:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PineTree_Bark:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PineTree_Bark:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PineTree_Bark:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PineTree_Bark:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_PineTree_Bark.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C438122A-4C46E2A1-C8EE8091-4CA764E8"
+    }
+  }
+}

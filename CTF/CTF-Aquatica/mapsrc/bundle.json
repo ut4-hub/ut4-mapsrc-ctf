@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Aquatica.mapsrc-bundle.tar.gz",
+ "files": 398,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c0c76c28154d879e1992ea5d173cd56cc96fdcb7852ff664a495d6fc99e95357",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-aquatica-v1"
+ },
+ "sha256": "bb9657f3d23ecbe67bd42d1743ced31e445bdcf40d864f6fe83cc11734f3821d",
+ "size": 92140184
+}

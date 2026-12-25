@@ -1,0 +1,47 @@
+{
+  "name": "M_LightNeutral",
+  "target": "/Game/CTF_Whatever/M_LightNeutral",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightNeutral",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightNeutral:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/CTF_Whatever/M_LightNeutral.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightNeutral:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/CTF_Whatever/M_LightNeutral.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A3B56B9F-41141171-34900681-23B2B991"
+    }
+  }
+}

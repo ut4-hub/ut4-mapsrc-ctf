@@ -1,0 +1,110 @@
+{
+  "name": "M_MetalBaseWall",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/M_MetalBaseWall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Walls_Wal20CS.Shiptech_Walls_Wal20CS",
+    "/Game/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/BarrensArchitecture_Base_bas03BA-blur.BarrensArchitecture_Base_bas03BA-blur"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_MetalBaseWall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER_DistFade'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER_DistFade.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Hardness",
+          "ParameterValue": -1.901292,
+          "ExpressionGUID": "B8DAAF94-4746B7CC-ECD212A5-FD8F418E"
+        },
+        {
+          "ParameterName": "Radius",
+          "ParameterValue": 71240060.0,
+          "ExpressionGUID": "3DC74C47-4C91E6AC-F9AC93A9-3E3AFF47"
+        },
+        {
+          "ParameterName": "U",
+          "ParameterValue": 44.739216,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 37.864906,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 1.13505,
+          "ExpressionGUID": "C5AEBE8A-45394594-E8969589-C8057F97"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DC5129A8-4F2A4A63-8F5146B8-43FD5590"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture to Fade to",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BarrensArchitecture_Base_bas03BA-blur'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/BarrensArchitecture_Base_bas03BA-blur.0"
+          },
+          "ExpressionGUID": "5C47C745-494CF54A-6A0090B6-CB3F894F"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Shiptech_Walls_Wal20CS'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/Shiptech_Walls_Wal20CS.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Solid Color to Fade To",
+          "ParameterValue": {
+            "R": 0.025187,
+            "G": 0.022174,
+            "B": 0.025187,
+            "A": 1.0,
+            "Hex": "2C292C"
+          },
+          "ExpressionGUID": "7AFB2C72-41E48D26-F69A7AB4-EA778403"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Dist Fade",
+        "value": true,
+        "overridden": true,
+        "guid": "E441EB6A47990B2EF609F5BA4671C18E"
+      },
+      {
+        "name": "Fade to Texture?",
+        "value": false,
+        "overridden": true,
+        "guid": "211428F94D3D51071D8AB6A4F45E7614"
+      }
+    ],
+    "componentMasks": []
+  }
+}

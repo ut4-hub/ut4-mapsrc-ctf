@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Anfractuous-IV.mapsrc-bundle.tar.gz",
+ "files": 365,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f35dbfe24ab29dc3224631014857ef62f13fe6ee19370f258c6997d52d8c05e9",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-anfractuous-iv-v1"
+ },
+ "sha256": "9c2b8cdf952eaa5c6616aee48fc6b6b7a05f5165d309a786b5f4de4696d89428",
+ "size": 170365541
+}

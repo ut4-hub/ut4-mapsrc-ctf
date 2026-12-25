@@ -1,0 +1,13 @@
+{
+ "file": "CTF-1on1-Hourglass-V3.mapsrc-bundle.tar.gz",
+ "files": 210,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4e82bbec23b56c9973dfecb5a0f06266a5532c2293c1eb33021b274f452f6d74",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-1on1-hourglass-v3-v1"
+ },
+ "sha256": "876ea04f30a2974c817889b729c57b8f2585274aaa33536490d04a23148c2aeb",
+ "size": 307565302
+}

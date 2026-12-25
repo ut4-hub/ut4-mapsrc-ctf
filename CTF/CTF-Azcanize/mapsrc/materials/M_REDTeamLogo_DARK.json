@@ -1,0 +1,37 @@
+{
+  "name": "M_REDTeamLogo_DARK",
+  "target": "/Game/Azcanize/Decals/M_REDTeamLogo_DARK",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_REDTeamLogo_DARK",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_REDTeamLogo'",
+        "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_REDTeamLogo.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "R": 0.015,
+            "G": 0.00012,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "200000"
+          },
+          "ExpressionGUID": "A305750D-4263435C-252CC8B4-6B78C86D"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "name": "m_moon2",
+  "target": "/Game/Azcanize/Meshes/m_moon2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Meshes/moon_normal.moon_normal",
+    "/Game/Azcanize/Meshes/MoonMap2_2500x1250-dark3.MoonMap2_2500x1250-dark3",
+    "/Game/Azcanize/Meshes/MoonMap2_2500x1250.MoonMap2_2500x1250"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m_moon2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_moon2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Meshes/m_moon2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_moon2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Meshes/m_moon2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_moon2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Meshes/m_moon2.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "05308947-4D444200-5DDDBA82-101F03A3"
+    }
+  }
+}

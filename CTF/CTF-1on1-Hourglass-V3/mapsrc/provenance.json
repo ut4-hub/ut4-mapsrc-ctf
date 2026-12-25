@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "supsun",
+ "counts": {
+  "actors": 253,
+  "bundle_files": 210,
+  "exports": 814,
+  "external_packages": 11,
+  "materials": 37
+ },
+ "exported_utc": "2026-12-25T04:58:34Z",
+ "map": "CTF-1on1-Hourglass-V3",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "07786c27e21812d1a9f6f3ddc266fa97",
+  "name": "CTF-1on1-Hourglass-V3-WindowsNoEditor.pak",
+  "sha256": "9f93105fae1b8588860de256acaa3fd782acda1e06fba26d0ffb486f7060e0af"
+ },
+ "source_url": "https://utcustomcontent.com/version/2962/file",
+ "title": "CTF-1on1-Hourglass",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

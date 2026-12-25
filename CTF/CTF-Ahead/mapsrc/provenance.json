@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Stevelois",
+ "counts": {
+  "actors": 13030,
+  "bundle_files": 1283,
+  "exports": 33109,
+  "external_packages": 32,
+  "materials": 72
+ },
+ "exported_utc": "2026-12-25T05:03:41Z",
+ "map": "CTF-Ahead",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "9c4e34092db8ee92ec285b164c0aa3e6",
+  "name": "CTF-Ahead-WindowsNoEditor.pak",
+  "sha256": "3eb03f956b8b9f55dbb46421d0694b495d283c2672b0e27c3e58fca107e6a511"
+ },
+ "source_url": "https://utcustomcontent.com/version/6336/file",
+ "title": "Ahead",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

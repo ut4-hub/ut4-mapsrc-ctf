@@ -1,0 +1,13 @@
+{
+ "file": "CTF-AW-CastleCourtYard-v7.mapsrc-bundle.tar.gz",
+ "files": 118,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e4a11fb91861ea27dd8ba849bb25951c64d6e17e4820a96ef9ab28fd9d7cec9a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-aw-castlecourtyard-v7-v1"
+ },
+ "sha256": "fe6febf48da7f90f065d7d7a5b368ea80884461f4ac109682c4e1e20152f9cd4",
+ "size": 48272798
+}

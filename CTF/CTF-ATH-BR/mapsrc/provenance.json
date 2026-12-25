@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "UnrealPUGs",
+ "counts": {
+  "actors": 183,
+  "bundle_files": 100,
+  "exports": 535,
+  "external_packages": 18,
+  "materials": 16
+ },
+ "exported_utc": "2026-12-25T05:03:13Z",
+ "map": "CTF-ATH-BR",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "47a8c1e178f9c611948627ba3acef426",
+  "name": "CTF-ATH-BR-WindowsNoEditor.pak",
+  "sha256": "726a27df73d92554d15ad1491652e33c2d0b6ba63bbc8cb7f35511f1fffa24fc"
+ },
+ "source_url": "https://utcustomcontent.com/version/5322/file",
+ "title": "CTF-ATH-BR",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

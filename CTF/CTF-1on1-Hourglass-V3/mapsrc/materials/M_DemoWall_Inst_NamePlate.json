@@ -1,0 +1,42 @@
+{
+  "name": "M_DemoWall_Inst_NamePlate",
+  "target": "/Game/VectorFields/DemoRoom/Materials/M_DemoWall_Inst_NamePlate",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DemoWall_Inst_NamePlate",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_DemoWall_Inst_3'",
+        "ObjectPath": "UnrealTournament/Content/VectorFields/DemoRoom/Materials/M_DemoWall_Inst_3.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.887789,
+          "ExpressionGUID": "8162294B-44B92053-82AB6EA8-2B680A8D"
+        },
+        {
+          "ParameterName": "RefractionBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.079646,
+            "G": 0.079646,
+            "B": 0.079646,
+            "A": 1.0,
+            "Hex": "505050"
+          },
+          "ExpressionGUID": "04902F04-467B4D93-958FC2A5-51437716"
+        }
+      ]
+    }
+  }
+}

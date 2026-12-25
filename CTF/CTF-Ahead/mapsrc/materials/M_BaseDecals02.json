@@ -1,0 +1,37 @@
+{
+  "name": "M_BaseDecals02",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_BaseDecals02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BaseDecals02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BaseDecals'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_BaseDecals.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.661458,
+            "G": 0.033806,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "D53300"
+          },
+          "ExpressionGUID": "255B06DC-42099563-BBC0C2B6-C584DD5E"
+        }
+      ]
+    }
+  }
+}

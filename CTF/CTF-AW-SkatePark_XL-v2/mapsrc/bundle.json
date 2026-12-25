@@ -1,0 +1,13 @@
+{
+ "file": "CTF-AW-SkatePark_XL-v2.mapsrc-bundle.tar.gz",
+ "files": 152,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ddc3ba8531d938eaf411011d1b63273b20f91a22e0c1081c32a08cff15247733",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-aw-skatepark_xl-v2-v1"
+ },
+ "sha256": "0ad986a93c3fbd48b4a202adc6a4a9a044a4eca5a27f122fe07adc7debe230e6",
+ "size": 98979899
+}

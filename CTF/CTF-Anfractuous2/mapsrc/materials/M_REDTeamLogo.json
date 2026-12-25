@@ -1,0 +1,80 @@
+{
+  "name": "M_REDTeamLogo",
+  "target": "/Game/Azcanize/Decals/M_REDTeamLogo",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Decals/T_RedTeamLogo.T_RedTeamLogo"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_REDTeamLogo",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_REDTeamLogo:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_REDTeamLogo.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_REDTeamLogo:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_REDTeamLogo.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_REDTeamLogo:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_REDTeamLogo.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "39B78427-49B90F24-84E2D5A9-4876D562"
+    }
+  }
+}

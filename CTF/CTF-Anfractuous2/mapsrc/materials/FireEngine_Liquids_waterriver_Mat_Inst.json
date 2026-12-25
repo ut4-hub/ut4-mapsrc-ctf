@@ -1,0 +1,44 @@
+{
+  "name": "FireEngine_Liquids_waterriver_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/FireEngine_Liquids_waterriver_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "FireEngine_Liquids_waterriver_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'FireEngine_Liquids_waterriver_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/FireEngine_Liquids_waterriver_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "A7A1AD24-4165D4F6-929ADF83-6F0A910F"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 0.23578,
+          "ExpressionGUID": "C5A7131E-45FCBCB7-C8F52898-2E3BD2D6"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 1.001945,
+          "ExpressionGUID": "930DC368-485868AD-E3EC77BF-30B72190"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 1.039598,
+          "ExpressionGUID": "10BA9BC6-41BA68F9-A9C23585-EC9802ED"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

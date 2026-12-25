@@ -1,0 +1,37 @@
+{
+  "name": "M_Pulse_Emissive_Yellow_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Pulse_Emissive_Yellow_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Pulse_Emissive_Yellow'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.23,
+            "G": 0.217389,
+            "B": 0.055894,
+            "A": 1.0,
+            "Hex": "848043"
+          },
+          "ExpressionGUID": "0294BC2C-481E5D83-856463BD-AB1FF08B"
+        }
+      ]
+    }
+  }
+}

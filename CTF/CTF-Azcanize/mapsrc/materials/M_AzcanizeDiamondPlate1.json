@@ -1,0 +1,98 @@
+{
+  "name": "M_AzcanizeDiamondPlate1",
+  "target": "/Game/Azcanize/Materials/M_AzcanizeDiamondPlate1",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color.UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color",
+    "/Game/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Height.UE4_2_Floor_DiamondPlateFlat_2k_TGA_Height",
+    "/Game/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal.UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal",
+    "/Game/Azcanize/Textures/UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2.UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_AzcanizeDiamondPlate1",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_AzcanizeMASTER'",
+        "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/M_AzcanizeMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "0D61E8EC-415B7528-8038E9B8-074F0428"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AOTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2.0"
+          },
+          "ExpressionGUID": "41ADC8C5-4802EAC6-BB1F948B-E9DF0638"
+        },
+        {
+          "ParameterName": "DiffuseTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color.0"
+          },
+          "ExpressionGUID": "0CCEBC40-4513F45C-888D6694-807C0D92"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal.0"
+          },
+          "ExpressionGUID": "51611B13-46BE599E-0BC82680-DC6A5DFE"
+        },
+        {
+          "ParameterName": "ParalaxTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4_2_Floor_DiamondPlateFlat_2k_TGA_Height'",
+            "ObjectPath": "UnrealTournament/Content/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Height.0"
+          },
+          "ExpressionGUID": "50225DD0-4842BCBC-74DAB3B6-D3F07446"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAOTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "2D83713943B43A05293B8CB62B5C547C"
+      },
+      {
+        "name": "UseNormal",
+        "value": true,
+        "overridden": true,
+        "guid": "7BA6B9BD412352DD8B9FB4BF2E76818A"
+      },
+      {
+        "name": "USeParalax",
+        "value": true,
+        "overridden": true,
+        "guid": "4CFA7F884114CB7477F7ABBB892DA68F"
+      },
+      {
+        "name": "UseRoughnessTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "96D89249447C1C28FCEF879F3012A072"
+      }
+    ],
+    "componentMasks": []
+  }
+}

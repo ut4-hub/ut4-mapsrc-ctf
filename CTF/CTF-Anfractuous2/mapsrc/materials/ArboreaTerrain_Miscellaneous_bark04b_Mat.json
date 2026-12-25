@@ -1,0 +1,44 @@
+{
+  "name": "ArboreaTerrain_Miscellaneous_bark04b_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/ArboreaTerrain_Miscellaneous_bark04b_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/ArboreaTerrain_Miscellaneous_bark04b.ArboreaTerrain_Miscellaneous_bark04b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArboreaTerrain_Miscellaneous_bark04b_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaTerrain_Miscellaneous_bark04b_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/ArboreaTerrain_Miscellaneous_bark04b_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D1CA933D-444AC8E1-C9EEBBA9-AAFDB50F"
+    }
+  }
+}

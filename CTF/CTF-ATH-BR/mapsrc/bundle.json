@@ -1,0 +1,13 @@
+{
+ "file": "CTF-ATH-BR.mapsrc-bundle.tar.gz",
+ "files": 100,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bfcad601fdc39e6a035967a3cb129cd0d1b98ecfee4bed50f92fa493eff2e328",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-ath-br-v1"
+ },
+ "sha256": "6a954badb9b0f82d3a0025c09ce708acf40c20b59cdbf62dc90e519803e59165",
+ "size": 80428174
+}

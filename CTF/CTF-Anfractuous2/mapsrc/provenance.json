@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "cafe",
+ "counts": {
+  "actors": 1382,
+  "bundle_files": 228,
+  "exports": 6192,
+  "external_packages": 28,
+  "materials": 81
+ },
+ "exported_utc": "2026-12-25T05:06:57Z",
+ "map": "CTF-Anfractuous2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "51c62d3a732ab6f1ec5a2dca2b88f1c7",
+  "name": "CTF-Anfractuous2-WindowsNoEditor.pak",
+  "sha256": "50dc4620bb9cf1b566650d184b57c23f4fe18bbf8545aaabd5aa393ff86885bb"
+ },
+ "source_url": "https://utcustomcontent.com/version/418/file",
+ "title": "Anfractuous2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

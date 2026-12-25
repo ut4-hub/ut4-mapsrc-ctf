@@ -1,0 +1,30 @@
+{
+  "name": "M_Security_Camera_Alarm_Flashing_Inst",
+  "target": "/Game/Assets/Materials/M_Security_Camera_Alarm_Flashing_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Security_Camera_Alarm_Flashing_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Security_Camera_Master'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Security_Camera_Master.0"
+      },
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Lens color 1",
+          "ParameterValue": {
+            "R": 0.125113,
+            "G": 2.0,
+            "B": 0.947249,
+            "A": 0.0,
+            "Hex": "63FFF9"
+          },
+          "ExpressionGUID": "B55E035B-400120BB-CE76258A-E054CD4F"
+        }
+      ]
+    }
+  }
+}

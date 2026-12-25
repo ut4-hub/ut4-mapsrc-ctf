@@ -1,0 +1,13 @@
+{
+ "file": "CTF-Acrony-v09.mapsrc-bundle.tar.gz",
+ "files": 306,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f0702ff142f0780aed61f1668bdb429f46f002519be814d43fb5e57fea2c330b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf-acrony-v09-v1"
+ },
+ "sha256": "870117daee05a4ae2550de3c6ade00420a7b475d7bddbdb36343015f738057bb",
+ "size": 263586391
+}

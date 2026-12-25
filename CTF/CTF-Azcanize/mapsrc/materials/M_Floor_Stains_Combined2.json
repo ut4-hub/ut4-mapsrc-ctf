@@ -1,0 +1,205 @@
+{
+  "name": "M_Floor_Stains_Combined2",
+  "target": "/Game/Azcanize/Decals/M_Floor_Stains_Combined2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Decals/T_Floor_Stain_a1.T_Floor_Stain_a1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain.T_Decal_Stain",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain_1.T_Decal_Stain_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain_N.T_Decal_Stain_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Floor_Stain_1_N.T_Floor_Stain_1_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_D.T_Stain_Splatter_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_N.T_Stain_Splatter_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Floor_Stains_Combined2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_64",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_73",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": -624,
+      "EditorY": -912,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Stains_Combined2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor_Stains_Combined2:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Floor_Stains_Combined2:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor_Stains_Combined2:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Floor_Stains_Combined2:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor_Stains_Combined2:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor_Stains_Combined2:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Floor_Stains_Combined2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Stains_Combined2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor_Stains_Combined2:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Floor_Stains_Combined2:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Stains_Combined2:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor_Stains_Combined2:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Floor_Stains_Combined2:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Floor_Stains_Combined2:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Stains_Combined2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Stains_Combined2:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Stains_Combined2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Stains_Combined2:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Decals/M_Floor_Stains_Combined2.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F4583280-476800DE-974D169C-10605265",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Difference'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Difference"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B9F38282-4CD9E37A-646E4394-ED6FBA07"
+    }
+  }
+}

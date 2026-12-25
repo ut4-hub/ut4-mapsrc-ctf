@@ -1,0 +1,54 @@
+{
+  "name": "M_GlowNoise",
+  "target": "/Game/_DenysR/SciFiCity/Materials/M_GlowNoise",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiCity/Textures/T_MetalTrims01_BC.T_MetalTrims01_BC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GlowNoise",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlowNoise:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_GlowNoise.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlowNoise:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_GlowNoise.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GlowNoise:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiCity/Materials/M_GlowNoise.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A4D1EC3D-4E4227F6-4309448B-7E81D8C4"
+    }
+  }
+}

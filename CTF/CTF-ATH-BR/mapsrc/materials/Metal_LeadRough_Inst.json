@@ -1,0 +1,17 @@
+{
+  "name": "Metal_LeadRough_Inst",
+  "target": "/Game/GTFreeMaterials/Materials/Metal_LeadRough_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Metal_LeadRough_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Metal_LeadRough'",
+        "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_LeadRough.0"
+      }
+    }
+  }
+}

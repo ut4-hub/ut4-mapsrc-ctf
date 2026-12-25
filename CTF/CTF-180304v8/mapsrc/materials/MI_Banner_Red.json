@@ -1,0 +1,66 @@
+{
+  "name": "MI_Banner_Red",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Banner/MI_Banner_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Banner_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Rubber'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Rubber"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Banner_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Banner/M_Banner_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5F40B042-4598FC46-8977259B-EC898139"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "14A2FA40-42C9687E-C800F495-770D1341"
+        },
+        {
+          "ParameterName": "WindIntensity",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "55EF8FE9-421D4829-D6C26B9F-53C4AB65"
+        },
+        {
+          "ParameterName": "WindSpeed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "EA87372E-482F57B9-096EABBB-216CA733"
+        },
+        {
+          "ParameterName": "WindWeight",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "BC36FE4E-434F23D5-C8DC9996-D9257953"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "InnerTint",
+          "ParameterValue": {
+            "R": 0.805,
+            "G": 0.037005,
+            "B": 0.02415,
+            "A": 1.0,
+            "Hex": "E8362B"
+          },
+          "ExpressionGUID": "792171D5-4EF18820-21A6BA97-9D58A553"
+        }
+      ]
+    }
+  }
+}

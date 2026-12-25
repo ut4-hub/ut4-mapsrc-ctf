@@ -1,0 +1,125 @@
+{
+  "name": "M_Concrete_Tiles",
+  "target": "/Game/Assets/Materials/M_Concrete_Tiles",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_Concrete_Tiles_D.T_Concrete_Tiles_D",
+    "/Game/Assets/Textures/T_Concrete_Tiles_M.T_Concrete_Tiles_M",
+    "/Game/Assets/Textures/T_Concrete_Tiles_M2.T_Concrete_Tiles_M2",
+    "/Game/Assets/Textures/T_Concrete_Tiles_N.T_Concrete_Tiles_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Concrete_Tiles",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUseLightmapDirectionality": false,
+      "EditorX": 1264,
+      "EditorY": 528,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Tiles:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Tiles:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Tiles:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Tiles:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Tiles:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Concrete_Tiles:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_Tiles:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_Tiles:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Concrete_Tiles.2"
+        },
+        null
+      ],
+      "StateId": "EE9CE0D2-4A0A02CF-F5707289-7C79F9E7"
+    }
+  }
+}

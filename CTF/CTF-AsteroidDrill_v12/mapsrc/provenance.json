@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Metalfist",
+ "counts": {
+  "actors": 6137,
+  "bundle_files": 611,
+  "exports": 22482,
+  "external_packages": 331,
+  "materials": 51
+ },
+ "exported_utc": "2026-12-25T05:07:37Z",
+ "map": "CTF-AsteroidDrill_v12",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ca6e9ebedba442308c4b0c4c92933005",
+  "name": "CTF-AsteroidDrill_v12-WindowsNoEditor.pak",
+  "sha256": "44fd981a52bc04e972dcc1512dbaec7c305b949b19b6b70c2bec5e259e1370ff"
+ },
+ "source_url": "https://utcustomcontent.com/version/406/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}
