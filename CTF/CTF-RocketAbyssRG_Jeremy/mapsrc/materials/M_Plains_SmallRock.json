@@ -1,6 +1,6 @@
 {
   "name": "M_Plains_SmallRock",
-  "target": "/Game/PersonalAssets/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock",
+  "target": "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock",
   "type": "Material",
   "textureRefs": [
     "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Textures/T_Plains_Rock02_D.T_Plains_Rock02_D",
@@ -64,15 +64,38 @@
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Plains_SmallRock:MaterialExpressionTextureSample_12'",
-          "ObjectPath": "UnrealTournament/Content/PersonalAssets/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.1"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.5"
         },
+        null,
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Plains_SmallRock:MaterialExpressionTextureSample_13'",
-          "ObjectPath": "UnrealTournament/Content/PersonalAssets/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.2"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.6"
         },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plains_SmallRock:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plains_SmallRock:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plains_SmallRock:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plains_SmallRock:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_SmallRock.4"
+        },
+        null,
+        null,
         null
       ],
-      "StateId": "1E37DEE2-41D1BB9C-43676FB4-1B096340"
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "989F32D2-46A0ED08-1639B88E-63B91C86"
     }
   }
 }

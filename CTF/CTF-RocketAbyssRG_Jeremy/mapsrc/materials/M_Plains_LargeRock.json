@@ -1,6 +1,6 @@
 {
   "name": "M_Plains_LargeRock",
-  "target": "/Game/PersonalAssets/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_LargeRock",
+  "target": "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_LargeRock",
   "type": "Material",
   "textureRefs": [
     "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Textures/T_Plains_Rock01_D.T_Plains_Rock01_D",
@@ -64,11 +64,11 @@
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Plains_LargeRock:MaterialExpressionTextureSample_3'",
-          "ObjectPath": "UnrealTournament/Content/PersonalAssets/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_LargeRock.2"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_LargeRock.2"
         },
         {
           "ObjectName": "MaterialExpressionTextureSample'M_Plains_LargeRock:MaterialExpressionTextureSample_2'",
-          "ObjectPath": "UnrealTournament/Content/PersonalAssets/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_LargeRock.1"
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Organic/Materials/M_Plains_LargeRock.1"
         },
         null
       ],

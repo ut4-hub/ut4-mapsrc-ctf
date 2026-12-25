@@ -1,6 +1,6 @@
 {
   "name": "M_Plains_Pillars02",
-  "target": "/Game/M_Plains_Pillars02",
+  "target": "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Materials/M_Plains_Pillars02",
   "type": "Material",
   "textureRefs": [
     "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Textures/T_Plains_Ruins_Pillars_02_D.T_Plains_Ruins_Pillars_02_D",
