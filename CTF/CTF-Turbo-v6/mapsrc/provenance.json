@@ -12,7 +12,7 @@
   "external_packages": 24,
   "materials": 31
  },
- "exported_utc": "2026-12-24T06:03:05Z",
+ "exported_utc": "2026-12-25T22:04:24Z",
  "map": "CTF-Turbo-v6",
  "mapsrc_version": 1,
  "origin": "cooked-pak",
@@ -25,7 +25,7 @@
  "title": "CTF-Turbo-v6",
  "tools": {
   "converter": "ut4-hub/ut4-map-converter",
-  "converter_commit": "745ee38",
+  "converter_commit": "dd5cb31",
   "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
  }
 }

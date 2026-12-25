@@ -7,12 +7,12 @@
  "author": "—",
  "counts": {
   "actors": 1278,
-  "bundle_files": 136,
+  "bundle_files": 137,
   "exports": 8629,
   "external_packages": 67,
   "materials": 9
  },
- "exported_utc": "2026-12-25T05:42:41Z",
+ "exported_utc": "2026-12-25T22:04:40Z",
  "map": "CTF-VaultCity_FPS",
  "mapsrc_version": 1,
  "origin": "cooked-pak",
@@ -25,7 +25,7 @@
  "title": "VaultCItyFPS",
  "tools": {
   "converter": "ut4-hub/ut4-map-converter",
-  "converter_commit": "6825c32",
+  "converter_commit": "dd5cb31",
   "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
  }
 }
