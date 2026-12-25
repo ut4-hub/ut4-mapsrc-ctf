@@ -1,10 +1,10 @@
 {
   "name": "M_Antenna_6",
-  "target": "/Game/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_06/M_Antenna_6",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_02/M_Antenna_6",
   "type": "MaterialInstanceConstant",
   "textureRefs": [
-    "/Game/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_06/Antenna_06_M.Antenna_06_M",
-    "/Game/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_06/Antenna_06_normals.Antenna_06_normals",
+    "/Game/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_02/Antena_02_M.Antena_02_M",
+    "/Game/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_02/Antena_02_normals.Antena_02_normals",
     "/Game/RestrictedAssets/Environments/Industrial/Crates/Crate_08/Crate8_AGD.Crate8_AGD",
     "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N.T_Cream_Paint_N"
   ],
@@ -41,17 +41,17 @@
         },
         {
           "ParameterName": "Grime02 Metalness",
-          "ParameterValue": 1.0,
+          "ParameterValue": 0.0,
           "ExpressionGUID": "3DA60DB4-42E667E2-E72CF099-B9FB053A"
         },
         {
           "ParameterName": "Grime02 Roughness Max",
-          "ParameterValue": 0.3,
+          "ParameterValue": 0.5,
           "ExpressionGUID": "CC0411A6-4F5D91A6-6A36E5BC-0AB2294A"
         },
         {
           "ParameterName": "Grime02 Roughness Min",
-          "ParameterValue": 0.2,
+          "ParameterValue": 0.4,
           "ExpressionGUID": "EECF9DAC-4A918892-994F7689-3C0E0257"
         },
         {
@@ -92,16 +92,16 @@
         {
           "ParameterName": "Main Normal Map",
           "ParameterValue": {
-            "ObjectName": "Texture2D'Antenna_06_normals'",
-            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_06/Antenna_06_normals.0"
+            "ObjectName": "Texture2D'Antena_02_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_02/Antena_02_normals.0"
           },
           "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
         },
         {
           "ParameterName": "Paint/Metal Edge Mask",
           "ParameterValue": {
-            "ObjectName": "Texture2D'Antenna_06_M'",
-            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_06/Antenna_06_M.0"
+            "ObjectName": "Texture2D'Antena_02_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Crates/Antennae/Antenna_02/Antena_02_M.0"
           },
           "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
         },
@@ -118,11 +118,11 @@
         {
           "ParameterName": "Diffuse Tint",
           "ParameterValue": {
-            "R": 0.575,
-            "G": 0.575,
-            "B": 0.575,
+            "R": 0.315517,
+            "G": 0.32,
+            "B": 0.29152,
             "A": 0.85,
-            "Hex": "D9C8C8C8"
+            "Hex": "D9989993"
           },
           "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
         },
@@ -140,22 +140,22 @@
         {
           "ParameterName": "Grime02 Diffuse Tint",
           "ParameterValue": {
-            "R": 0.26,
-            "G": 0.26,
-            "B": 0.26,
+            "R": 0.64,
+            "G": 0.594743,
+            "B": 0.422949,
             "A": 1.0,
-            "Hex": "8B8B8B"
+            "Hex": "D2CBAE"
           },
           "ExpressionGUID": "7FAEFADA-4B436371-427073A4-69E7D2F1"
         },
         {
           "ParameterName": "Metal01 Diffuse Tint",
           "ParameterValue": {
-            "R": 0.729377,
+            "R": 0.69377,
             "G": 0.735,
-            "B": 0.693767,
+            "B": 0.720019,
             "A": 1.0,
-            "Hex": "DEDFD9"
+            "Hex": "D9DFDD"
           },
           "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
         }
