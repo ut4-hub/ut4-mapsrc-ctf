@@ -1,6 +1,6 @@
 {
   "name": "blinn1",
-  "target": "/Game/UT4CustomMeshes/ufo/blinn1",
+  "target": "/Game/blinn1",
   "type": "Material",
   "textureRefs": [],
   "properties": {
@@ -28,12 +28,11 @@
         }
       },
       "bUsedWithStaticLighting": true,
-      "bUsedWithInstancedStaticMeshes": true,
       "Expressions": [
         null
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "9F998600-406662FF-885C0A99-8640FD07"
+      "StateId": "F238D0CB-4868F8B5-3CF38188-8F80784D"
     }
   }
 }

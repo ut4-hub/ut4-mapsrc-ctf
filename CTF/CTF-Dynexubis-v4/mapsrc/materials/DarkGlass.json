@@ -1,6 +1,6 @@
 {
   "name": "DarkGlass",
-  "target": "/Game/UT4CustomMeshes/ufo/DarkGlass",
+  "target": "/Game/DarkGlass",
   "type": "Material",
   "textureRefs": [],
   "properties": {
@@ -28,12 +28,11 @@
         }
       },
       "bUsedWithStaticLighting": true,
-      "bUsedWithInstancedStaticMeshes": true,
       "Expressions": [
         null
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "1286379C-4A5307FD-4499AF87-F543BA60"
+      "StateId": "A30414CA-4D65D490-6155D284-0CB29BC6"
     }
   }
 }

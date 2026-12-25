@@ -1,6 +1,6 @@
 {
   "name": "blinn3",
-  "target": "/Game/UT4CustomMeshes/NewFolder/blinn3",
+  "target": "/Game/UT4CustomMeshes/Egypt/blinn3",
   "type": "Material",
   "textureRefs": [],
   "properties": {
@@ -31,7 +31,7 @@
         null
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "6B27ABD2-43147743-B335F3AD-83132490"
+      "StateId": "61EC5209-40DDED4A-7022C988-9DBA6B30"
     }
   }
 }

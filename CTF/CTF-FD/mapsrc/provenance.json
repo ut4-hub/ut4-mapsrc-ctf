@@ -12,7 +12,7 @@
   "external_packages": 20,
   "materials": 62
  },
- "exported_utc": "2026-12-25T05:23:14Z",
+ "exported_utc": "2026-12-25T21:53:36Z",
  "map": "CTF-FD",
  "mapsrc_version": 1,
  "origin": "cooked-pak",
@@ -25,7 +25,7 @@
  "title": "CTF-FantasyDungeon",
  "tools": {
   "converter": "ut4-hub/ut4-map-converter",
-  "converter_commit": "6825c32",
+  "converter_commit": "dd5cb31",
   "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
  }
 }

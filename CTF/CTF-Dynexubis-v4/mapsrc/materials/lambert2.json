@@ -1,8 +1,10 @@
 {
   "name": "lambert2",
-  "target": "/Game/UT4CustomMeshes/ufo/lambert2",
+  "target": "/Game/lambert2",
   "type": "Material",
-  "textureRefs": [],
+  "textureRefs": [
+    "/Game/Speaker/LautsprecherBaseColor.LautsprecherBaseColor"
+  ],
   "properties": {
     "Type": "Material",
     "Name": "lambert2",
@@ -17,7 +19,7 @@
         "MaskG": 1,
         "MaskB": 1,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "ExpressionName": "MaterialExpressionTextureSample_0",
         "UseConstant": false,
         "Constant": {
           "B": 128,
@@ -28,12 +30,14 @@
         }
       },
       "bUsedWithStaticLighting": true,
-      "bUsedWithInstancedStaticMeshes": true,
       "Expressions": [
-        null
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lambert2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Speaker/lambert2.1"
+        }
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "D61E0EA1-4C68C40A-91093198-ECD9A1B7"
+      "StateId": "C74F7B37-45155525-BB1D9E93-86D1D547"
     }
   }
 }

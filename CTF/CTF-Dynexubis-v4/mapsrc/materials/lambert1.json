@@ -1,6 +1,6 @@
 {
   "name": "lambert1",
-  "target": "/Game/UT4CustomMeshes/ufo/lambert1",
+  "target": "/Game/lambert1",
   "type": "Material",
   "textureRefs": [],
   "properties": {
@@ -27,13 +27,13 @@
           "Hex": "808080"
         }
       },
+      "bUsedWithSkeletalMesh": true,
       "bUsedWithStaticLighting": true,
-      "bUsedWithInstancedStaticMeshes": true,
       "Expressions": [
         null
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "D2C64DD8-4F708C80-4F68C29B-50D17B16"
+      "StateId": "99ECC2D3-4CD45B62-2DD53DA9-469D828E"
     }
   }
 }

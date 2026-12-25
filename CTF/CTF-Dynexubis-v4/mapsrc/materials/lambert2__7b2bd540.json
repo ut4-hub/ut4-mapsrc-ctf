@@ -1,0 +1,43 @@
+{
+  "name": "lambert2",
+  "target": "/Game/Speaker/lambert2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Speaker/LautsprecherBaseColor.LautsprecherBaseColor"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lambert2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lambert2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Speaker/lambert2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C74F7B37-45155525-BB1D9E93-86D1D547"
+    }
+  }
+}

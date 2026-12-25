@@ -1,6 +1,6 @@
 {
   "name": "black",
-  "target": "/Game/FantasyDungeon/Materials/BaseMaterials/black",
+  "target": "/Game/FantasyD/FantasyDungeon/Materials/BaseMaterials/black",
   "type": "Material",
   "textureRefs": [],
   "properties": {

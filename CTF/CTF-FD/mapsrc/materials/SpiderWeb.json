@@ -1,75 +1,145 @@
 {
   "name": "SpiderWeb",
-  "target": "/Game/FantasyDungeon/Materials/SpiderWeb/SpiderWeb",
-  "type": "MaterialInstanceConstant",
+  "target": "/Game/FantasyDungeon/Materials/BaseMaterials/SpiderWeb",
+  "type": "Material",
   "textureRefs": [
-    "/Game/FantasyDungeon/Textures/SpiderWeb/SpiderWeb_D.SpiderWeb_D"
+    "/Game/FantasyDungeon/Textures/BaseTexture/base_gray_d.base_gray_d"
   ],
   "properties": {
-    "Type": "MaterialInstanceConstant",
+    "Type": "Material",
     "Name": "SpiderWeb",
-    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Class": "UScriptClass'Material'",
     "Properties": {
-      "Parent": {
-        "ObjectName": "Material'SpiderWeb'",
-        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.0"
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
       },
-      "ScalarParameterValues": [
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
         {
-          "ParameterName": "Opacity",
-          "ParameterValue": 1.5,
-          "ExpressionGUID": "4EC7FC5B-4C16EFCF-22E725B9-B8336403"
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SpiderWeb:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.8"
         },
         {
-          "ParameterName": "wind intensity",
-          "ParameterValue": 0.5,
-          "ExpressionGUID": "0AEBA5A5-4B87AA1C-4A989D98-30082AA1"
+          "ObjectName": "MaterialExpressionVectorParameter'SpiderWeb:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.9"
         },
         {
-          "ParameterName": "wind speed",
-          "ParameterValue": 0.1,
-          "ExpressionGUID": "CF884D24-460A1E10-AD8373BB-FB1A3C06"
+          "ObjectName": "MaterialExpressionVectorParameter'SpiderWeb:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.10"
         },
         {
-          "ParameterName": "RefractionDepthBias",
-          "ParameterValue": 0.0,
-          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+          "ObjectName": "MaterialExpressionScalarParameter'SpiderWeb:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SpiderWeb:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SpiderWeb:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SpiderWeb:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SpiderWeb:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'SpiderWeb:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'SpiderWeb:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/SpiderWeb.7"
         }
       ],
-      "TextureParameterValues": [
+      "MaterialFunctionInfos": [
         {
-          "ParameterName": "Diffuse",
-          "ParameterValue": {
-            "ObjectName": "Texture2D'SpiderWeb_D'",
-            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/SpiderWeb/SpiderWeb_D.0"
-          },
-          "ExpressionGUID": "009AAF46-499F8E31-C0E5399E-DDD0906C"
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
         }
       ],
-      "VectorParameterValues": [
-        {
-          "ParameterName": "DiffuseColor",
-          "ParameterValue": {
-            "R": 1.0,
-            "G": 1.0,
-            "B": 1.0,
-            "A": 0.0,
-            "Hex": "FFFFFF"
-          },
-          "ExpressionGUID": "73842E25-42F16A6C-3CA8F586-634E4FBC"
-        },
-        {
-          "ParameterName": "EmissiveColor",
-          "ParameterValue": {
-            "R": 0.045,
-            "G": 0.045,
-            "B": 0.045,
-            "A": 0.0,
-            "Hex": "3C3C3C"
-          },
-          "ExpressionGUID": "2EA81869-45C069B0-4020A384-56B50FA0"
-        }
-      ]
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "94F0BB05-4117CFBE-3FB016AD-D6F93F1F"
     }
   }
 }
